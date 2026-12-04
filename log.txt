@@ -2625,3 +2625,2285 @@ LIMITATIONS:
 [+] RUN COMPLETED.
 [+] All output saved to:
 E:\sedf\ue5scripts\stestredlog\log.txt
+
+====================================================================================================
+NEW BF6 DUAL TRACK ANALYSIS
+====================================================================================================
+RUN TIME: 2026-12-04 19:14:58
+EXECUTABLE: D:\SteamLibrary\steamapps\common\Battlefield 6\bf6.exe
+OUTPUT: E:\sedf\ue5scripts\stestredlog\log.txt
+IMAGE BASE: 0x140000000
+FULL ANALYSIS aaa/aaaa: DISABLED
+
+====================================================================================================
+BINARY INFORMATION
+====================================================================================================
+{
+  "core": {
+    "file": "D:\\SteamLibrary\\steamapps\\common\\Battlefield 6\\bf6.exe",
+    "fd": 3,
+    "size": 199434088,
+    "humansz": "190.2M",
+    "iorw": false,
+    "mode": "r-x",
+    "block": 256,
+    "format": "pe64"
+  },
+  "bin": {
+    "arch": "x86",
+    "baddr": 5368709120,
+    "binsz": 199434088,
+    "bintype": "pe",
+    "bits": 64,
+    "class": "PE32+",
+    "cmp.csum": "0x0be3584b",
+    "compiled": "Wed Nov 18 08:41:32 2026 UTC+3:30",
+    "compiler": "Linker 14.41",
+    "dbg_file": "D:\\dev\\TnT\\Local\\Bin\\BattlefieldGame\\Win64\\retail\\BattlefieldGame.Main_Win64_retail.pdb",
+    "endian": "LE",
+    "hdr.csum": "0x0be3584b",
+    "guid": "DAC11FE8E12A4C0AAC76FB88EAAB66A42",
+    "laddr": 0,
+    "lang": "msvc",
+    "machine": "AMD 64",
+    "maxopsz": 16,
+    "minopsz": 1,
+    "os": "windows",
+    "overlay": false,
+    "cc": "ms",
+    "pcalign": 1,
+    "subsys": "Windows GUI",
+    "stripped": false,
+    "havecode": true,
+    "va": true,
+    "static": false,
+    "linenum": false,
+    "lsyms": false,
+    "canary": true,
+    "pie": false,
+    "relrocs": false,
+    "nx": true,
+    "signed": true
+  }
+}
+
+====================================================================================================
+PE SECTIONS
+====================================================================================================
+.text        VA=0x140001000 PA=0x600 SIZE=0x72C0A00 PERM=-r-x
+ctr          VA=0x1472C2000 PA=0x72C1000 SIZE=0x111CA00 PERM=-r-x
+.rdata       VA=0x1483DF000 PA=0x83DDA00 SIZE=0x16EE800 PERM=-r--
+.data        VA=0x149ACE000 PA=0x9ACC200 SIZE=0x64A200 PERM=-rw-
+.pdata       VA=0x14A794000 PA=0xA116400 SIZE=0x738000 PERM=-r--
+typeinfo     VA=0x14AECC000 PA=0xA84E400 SIZE=0x5BEC00 PERM=-rw-
+fieldinf     VA=0x14B48B000 PA=0xAE0D000 SIZE=0x247C00 PERM=-rw-
+RDATA        VA=0x14B6D3000 PA=0xB054C00 SIZE=0x3A400 PERM=-r--
+.rodata      VA=0x14B70E000 PA=0xB08F000 SIZE=0xE00 PERM=-r--
+.rsrc        VA=0x14B70F000 PA=0xB08FE00 SIZE=0x51A00 PERM=-r--
+.reloc       VA=0x14B761000 PA=0xB0E1800 SIZE=0x253A00 PERM=-r--
+.vm_sec      VA=0x14B9B5000 PA=0xB335200 SIZE=0xC200 PERM=-rw-
+.vlizer      VA=0x14B9C2000 PA=0xB341400 SIZE=0xAEE200 PERM=-r-x
+
+====================================================================================================
+BUILD .pdata FUNCTION INDEX
+====================================================================================================
+Function ranges parsed: 0
+Index valid: False
+
+====================================================================================================
+TRACK A - DISPATCHER FORWARD ANALYSIS
+====================================================================================================
+
+====================================================================================================
+DISPATCHER TRACK: DISPATCHER_01 @ 0x140CE0AD0
+====================================================================================================
+STATS:
+{
+  "blocks": 23,
+  "instructions": 124,
+  "direct_calls": 12,
+  "indirect_calls": 7,
+  "indirect_jumps": 1,
+  "conditional_branches": 11,
+  "direct_jumps": 2,
+  "returns": 2,
+  "elapsed": 0.2
+}
+
+INSTRUCTIONS:
+0x140CE0AD0 | acmp     | test rdx, rdx
+0x140CE0AD3 | cjmp     | jz 0x140ce0cb2
+0x140CE0CB2 | ret      | ret
+0x140CE0AD9 | mov      | mov dword [rsp+0x18], r8d
+0x140CE0ADE | mov      | mov qword [rsp+0x08], rcx
+0x140CE0AE3 | rpush    | push rbp
+0x140CE0AE4 | rpush    | push rsi
+0x140CE0AE5 | sub      | sub rsp, 0x48
+0x140CE0AE9 | mov      | mov rbp, rcx
+0x140CE0AEC | mov      | mov qword [rsp+0x40], rbx
+0x140CE0AF1 | mov      | mov qword [rsp+0x30], r14
+0x140CE0AF6 | mov      | mov rcx, rdx
+0x140CE0AF9 | mov      | mov r14d, 0x01
+0x140CE0AFF | mov      | mov rsi, rdx
+0x140CE0B02 | call     | call 0x140cdf400
+0x140CE0B07 | acmp     | test rax, rax
+0x140CE0B0A | cjmp     | jnz 0x140ce0bb3
+0x140CE0BB3 | mov      | mov rbx, qword [rsi-0x08]
+0x140CE0BB7 | xor      | xor r14d, r14d
+0x140CE0BBA | acmp     | test bl, 0x03
+0x140CE0BBD | mov      | mov eax, 0x10
+0x140CE0BC2 | mov      | mov ecx, 0x18
+0x140CE0BC7 | cmov     | cmovz eax, ecx
+0x140CE0BCA | and      | and rbx, 0xfffffffffffffff8
+0x140CE0BCE | sub      | sub rbx, rax
+0x140CE0BD1 | acmp     | test rbx, rbx
+0x140CE0BD4 | cjmp     | jnz 0x140ce0bf7
+0x140CE0B10 | cmp      | cmp byte [rip+0x94ab47f], al
+0x140CE0B16 | cjmp     | jnz 0x140ce0b24
+0x140CE0BF7 | acmp     | test rbp, rbp
+0x140CE0BFA | cjmp     | jnz 0x140ce0c0b
+0x140CE0BD6 | mov      | mov ecx, 0x02
+0x140CE0BDB | ircall   | call qword [rip+0x76ffe27]
+0x140CE0BE1 | mov      | mov rcx, rax
+0x140CE0BE4 | lea      | lea rdx, qword [rip+0x80e6205]
+0x140CE0BEB | call     | call 0x1407ff340
+0x140CE0BF0 | ircall   | call qword [rip+0x76ffda2]
+0x140CE0BF6 | trap     | int3
+0x140CE0B24 | lea      | lea r8, qword [rip+0x805d481]
+0x140CE0B2B | lea      | lea rdx, qword [rip+0x80e623e]
+0x140CE0B32 | lea      | lea rcx, qword [rip+0x997a4d7]
+0x140CE0B39 | call     | call 0x140cbdef0
+0x140CE0B3E | mov      | mov rcx, rax
+0x140CE0B41 | xor      | xor edx, edx
+0x140CE0B43 | call     | call 0x140cb9b20
+0x140CE0B48 | acmp     | test al, al
+0x140CE0B4A | cjmp     | jz 0x140ce0ba2
+0x140CE0B18 | call     | call 0x140cd3e00
+0x140CE0B1D | mov      | mov byte [rip+0x94ab471], r14b
+0x140CE0C0B | mov      | mov ecx, dword [rbp+0x860]
+0x140CE0C11 | ircall   | call qword [rip+0x76febf1]
+0x140CE0C17 | acmp     | test eax, eax
+0x140CE0C19 | cjmp     | jle 0x140ce0c24
+0x140CE0BFC | lea      | lea rcx, qword [rsp+0x60]
+0x140CE0C01 | call     | call 0x140ce03d0
+0x140CE0C06 | mov      | mov rbp, qword [rsp+0x60]
+0x140CE0BA2 | mov      | mov rax, qword [rip+0x95b36c7]
+0x140CE0BA9 | mov      | mov rcx, rsi
+0x140CE0BAC | rcall    | call rax
+0x140CE0BAE | mov      | mov rbx, rax
+0x140CE0BB1 | jmp      | jmp 0x140ce0bd1
+0x140CE0B4C | mov      | mov qword [rsp+0x38], rdi
+0x140CE0B51 | call     | call 0x140cbca50
+0x140CE0B56 | mov      | mov ecx, r14d
+0x140CE0B59 | mov      | mov rbx, rax
+0x140CE0B5C | mov      | mov edi, dword [rax+0x18]
+0x140CE0B5F | ircall   | call qword [rip+0x76ffea3]
+0x140CE0B65 | lea      | lea rcx, qword [rbx+0x21]
+0x140CE0B69 | mov      | mov r9d, edi
+0x140CE0B6C | mov      | mov qword [rsp+0x20], rcx
+0x140CE0B71 | lea      | lea rdx, qword [rip+0x80e6158]
+0x140CE0B78 | mov      | mov rcx, rax
+0x140CE0B7B | mov      | mov r8, rsi
+0x140CE0B7E | call     | call 0x1407ff340
+0x140CE0B83 | mov      | mov rcx, rsi
+0x140CE0B86 | call     | call 0x140cdf4b0
+0x140CE0B8B | mov      | mov ecx, r14d
+0x140CE0B8E | ircall   | call qword [rip+0x76ffe74]
+0x140CE0B94 | mov      | mov rcx, rax
+0x140CE0B97 | ircall   | call qword [rip+0x76ffe63]
+0x140CE0B9D | mov      | mov rdi, qword [rsp+0x38]
+0x140CE0C24 | mov      | mov r9d, eax
+0x140CE0C27 | lea      | lea r8, qword [rsp+0x70]
+0x140CE0C2C | lea      | lea rdx, qword [rsp+0x68]
+0x140CE0C31 | lea      | lea rcx, qword [rsp+0x60]
+0x140CE0C36 | call     | call 0x140ce0400
+0x140CE0C3B | mov      | mov rdx, qword [rsp+0x68]
+0x140CE0C40 | acmp     | test rdx, rdx
+0x140CE0C43 | cjmp     | jz 0x140ce0c79
+0x140CE0C1B | null     | cdqe
+0x140CE0C1D | mov      | mov rdx, qword [rbp+rax*8+0x58]
+0x140CE0C22 | jmp      | jmp 0x140ce0c40
+0x140CE0C79 | acmp     | test r14d, r14d
+0x140CE0C7C | cjmp     | jz 0x140ce0c98
+0x140CE0C45 | acmp     | test r14d, r14d
+0x140CE0C48 | cjmp     | jnz 0x140ce0c7e
+0x140CE0C98 | mov      | mov rdx, rsi
+0x140CE0C9B | xor      | xor ecx, ecx
+0x140CE0C9D | call     | call 0x140cdeba0
+0x140CE0CA2 | mov      | mov rbx, qword [rsp+0x40]
+0x140CE0CA7 | mov      | mov r14, qword [rsp+0x30]
+0x140CE0CAC | add      | add rsp, 0x48
+0x140CE0CB0 | pop      | pop rsi
+0x140CE0CB1 | pop      | pop rbp
+0x140CE0C7E | mov      | mov rcx, rsi
+0x140CE0C81 | mov      | mov rbx, qword [rsp+0x40]
+0x140CE0C86 | mov      | mov r14, qword [rsp+0x30]
+0x140CE0C8B | add      | add rsp, 0x48
+0x140CE0C8F | pop      | pop rsi
+0x140CE0C90 | pop      | pop rbp
+0x140CE0C91 | irjmp    | jmp qword [rip+0x95b35e0]
+0x140CE0C4A | lea      | lea rax, qword [rbx-0x20]
+0x140CE0C4E | cmp      | cmp rax, 0x1ff0
+0x140CE0C54 | cjmp     | jnbe 0x140ce0c98
+0x140CE0C56 | mov      | mov dword [rsp+0x28], r14d
+0x140CE0C5B | mov      | mov r9, rsi
+0x140CE0C5E | mov      | mov qword [rsp+0x20], rbx
+0x140CE0C63 | call     | call 0x140cdfad0
+0x140CE0C68 | mov      | mov rbx, qword [rsp+0x40]
+0x140CE0C6D | mov      | mov r14, qword [rsp+0x30]
+0x140CE0C72 | add      | add rsp, 0x48
+0x140CE0C76 | pop      | pop rsi
+0x140CE0C77 | pop      | pop rbp
+0x140CE0C78 | ret      | ret
+
+DIRECT CALLS:
+0x140CE0B02 -> 0x140CDF400 | call 0x140cdf400
+0x140CE0BEB -> 0x1407FF340 | call 0x1407ff340
+0x140CE0B39 -> 0x140CBDEF0 | call 0x140cbdef0
+0x140CE0B43 -> 0x140CB9B20 | call 0x140cb9b20
+0x140CE0B18 -> 0x140CD3E00 | call 0x140cd3e00
+0x140CE0C01 -> 0x140CE03D0 | call 0x140ce03d0
+0x140CE0B51 -> 0x140CBCA50 | call 0x140cbca50
+0x140CE0B7E -> 0x1407FF340 | call 0x1407ff340
+0x140CE0B86 -> 0x140CDF4B0 | call 0x140cdf4b0
+0x140CE0C36 -> 0x140CE0400 | call 0x140ce0400
+0x140CE0C9D -> 0x140CDEBA0 | call 0x140cdeba0
+0x140CE0C63 -> 0x140CDFAD0 | call 0x140cdfad0
+
+INDIRECT CALLS:
+0x140CE0BDB | call qword [rip+0x76ffe27]
+0x140CE0BF0 | call qword [rip+0x76ffda2]
+0x140CE0C11 | call qword [rip+0x76febf1]
+0x140CE0BAC | call rax
+0x140CE0B5F | call qword [rip+0x76ffea3]
+0x140CE0B8E | call qword [rip+0x76ffe74]
+0x140CE0B97 | call qword [rip+0x76ffe63]
+
+INDIRECT JUMPS:
+0x140CE0C91 | jmp qword [rip+0x95b35e0]
+
+CONDITIONAL BRANCHES:
+0x140CE0AD3 -> 0x140CE0CB2 | fail=0x140CE0AD9 | jz 0x140ce0cb2
+0x140CE0B0A -> 0x140CE0BB3 | fail=0x140CE0B10 | jnz 0x140ce0bb3
+0x140CE0BD4 -> 0x140CE0BF7 | fail=0x140CE0BD6 | jnz 0x140ce0bf7
+0x140CE0B16 -> 0x140CE0B24 | fail=0x140CE0B18 | jnz 0x140ce0b24
+0x140CE0BFA -> 0x140CE0C0B | fail=0x140CE0BFC | jnz 0x140ce0c0b
+0x140CE0B4A -> 0x140CE0BA2 | fail=0x140CE0B4C | jz 0x140ce0ba2
+0x140CE0C19 -> 0x140CE0C24 | fail=0x140CE0C1B | jle 0x140ce0c24
+0x140CE0C43 -> 0x140CE0C79 | fail=0x140CE0C45 | jz 0x140ce0c79
+0x140CE0C7C -> 0x140CE0C98 | fail=0x140CE0C7E | jz 0x140ce0c98
+0x140CE0C48 -> 0x140CE0C7E | fail=0x140CE0C4A | jnz 0x140ce0c7e
+0x140CE0C54 -> 0x140CE0C98 | fail=0x140CE0C56 | jnbe 0x140ce0c98
+
+DIRECT CALL TARGETS:
+0x1407FF340
+0x140CB9B20
+0x140CBCA50
+0x140CBDEF0
+0x140CD3E00
+0x140CDEBA0
+0x140CDF400
+0x140CDF4B0
+0x140CDFAD0
+0x140CE03D0
+0x140CE0400
+
+====================================================================================================
+DISPATCHER TRACK: DISPATCHER_02 @ 0x140CADBC0
+====================================================================================================
+STATS:
+{
+  "blocks": 27,
+  "instructions": 87,
+  "direct_calls": 0,
+  "indirect_calls": 2,
+  "indirect_jumps": 0,
+  "conditional_branches": 16,
+  "direct_jumps": 3,
+  "returns": 3,
+  "elapsed": 0.14
+}
+
+INSTRUCTIONS:
+0x140CADBC0 | lea      | lea r8, qword [rcx+0x20]
+0x140CADBC4 | mov      | mov rax, qword [r8+0x45e0]
+0x140CADBCB | cmp      | cmp qword [r8+0x45d8], rax
+0x140CADBD2 | cjmp     | jz 0x140cadc0a
+0x140CADC0A | lea      | lea r9, qword [r8+0x4648]
+0x140CADC11 | mov      | mov rcx, qword [r9+0x10]
+0x140CADC15 | mov      | mov rax, r9
+0x140CADC18 | acmp     | test rcx, rcx
+0x140CADC1B | cjmp     | jz 0x140cadc47
+0x140CADBD4 | mov      | mov rcx, qword [r8+0xcc0]
+0x140CADBDB | cmp      | cmp rcx, rdx
+0x140CADBDE | cjmp     | jnbe 0x140cadc0a
+0x140CADC47 | mov      | mov rcx, r8
+0x140CADC4A | jmp      | jmp 0x144eb6040
+0x140CADC1D | nop      | nop dword [rax], eax
+0x140CADC20 | cmp      | cmp qword [rcx+0x20], rdx
+0x140CADC24 | cjmp     | jb 0x140cadc2f
+0x140CADBE0 | lea      | lea rax, qword [rcx+0x10000000]
+0x140CADBE7 | cmp      | cmp rdx, rax
+0x140CADBEA | cjmp     | jnb 0x140cadc0a
+0x144EB6040 | mov      | mov qword [rsp+0x08], rbx
+0x144EB6045 | mov      | mov qword [rsp+0x10], rsi
+0x144EB604A | rpush    | push rdi
+0x144EB604B | sub      | sub rsp, 0x20
+0x144EB604F | mov      | mov rbx, qword [rcx+0xba0]
+0x144EB6056 | mov      | mov rdi, rdx
+0x144EB6059 | mov      | mov rsi, rcx
+0x144EB605C | acmp     | test rbx, rbx
+0x144EB605F | cjmp     | jz 0x144eb606a
+0x140CADC2F | mov      | mov rcx, qword [rcx]
+0x140CADC32 | acmp     | test rcx, rcx
+0x140CADC35 | cjmp     | jnz 0x140cadc20
+0x140CADC26 | mov      | mov rax, rcx
+0x140CADC29 | mov      | mov rcx, qword [rcx+0x08]
+0x140CADC2D | jmp      | jmp 0x140cadc32
+0x140CADBEC | mov      | mov rax, rdx
+0x140CADBEF | sub      | sub rax, rcx
+0x140CADBF2 | shr      | shr rax, 0x14
+0x140CADBF6 | cmp      | cmp eax, 0xffffffff
+0x140CADBF9 | cjmp     | jz 0x140cadc0a
+0x144EB606A | mov      | mov rcx, qword [rsi+0xd0]
+0x144EB6071 | acmp     | test rcx, rcx
+0x144EB6074 | cjmp     | jz 0x144eb60a3
+0x144EB6061 | mov      | mov rcx, rbx
+0x144EB6064 | ircall   | call qword [rip+0x35295de]
+0x140CADC37 | cmp      | cmp rax, r9
+0x140CADC3A | cjmp     | jz 0x140cadc47
+0x140CADBFB | null     | cdqe
+0x140CADBFD | mul      | imul rcx, rax, 0x38
+0x140CADC01 | mov      | movsxd rax, dword [rcx+r8*1+0xcd4]
+0x140CADC09 | ret      | ret
+0x144EB60A3 | mov      | mov rdi, 0xffffffffffffffff
+0x144EB60AA | acmp     | test rbx, rbx
+0x144EB60AD | cjmp     | jz 0x144eb60b8
+0x144EB6076 | xor      | xor edx, edx
+0x144EB6078 | mov      | mov rax, rdi
+0x144EB607B | div      | div qword [rsi+0xc8]
+0x144EB6082 | xor      | xor edx, edx
+0x144EB6084 | div      | div qword [rsi+0xd8]
+0x144EB608B | mov      | mov rax, qword [rcx+rdx*8]
+0x144EB608F | acmp     | test rax, rax
+0x144EB6092 | cjmp     | jz 0x144eb60a3
+0x140CADC3C | cmp      | cmp rdx, qword [rax+0x20]
+0x140CADC40 | cjmp     | jb 0x140cadc47
+0x144EB60B8 | mov      | mov rbx, qword [rsp+0x30]
+0x144EB60BD | mov      | mov rax, rdi
+0x144EB60C0 | mov      | mov rsi, qword [rsp+0x38]
+0x144EB60C5 | add      | add rsp, 0x20
+0x144EB60C9 | pop      | pop rdi
+0x144EB60CA | ret      | ret
+0x144EB60AF | mov      | mov rcx, rbx
+0x144EB60B2 | ircall   | call qword [rip+0x3529598]
+0x144EB6094 | cmp      | cmp qword [rax+0x10], rdi
+0x144EB6098 | cjmp     | jz 0x144eb60cb
+0x140CADC42 | mov      | mov rax, qword [rax+0x28]
+0x140CADC46 | ret      | ret
+0x144EB60CB | acmp     | test rax, rax
+0x144EB60CE | cjmp     | jz 0x144eb60a3
+0x144EB609A | mov      | mov rax, qword [rax+0x30]
+0x144EB609E | acmp     | test rax, rax
+0x144EB60A1 | cjmp     | jnz 0x144eb6094
+0x144EB60D0 | mov      | mov rdi, qword [rax+0x08]
+0x144EB60D4 | mov      | mov rcx, 0x7fffffffffffffff
+0x144EB60DE | and      | and rdi, rcx
+0x144EB60E1 | sub      | sub rdi, qword [rax+0x10]
+0x144EB60E5 | add      | add rdi, qword [rax]
+0x144EB60E8 | jmp      | jmp 0x144eb60aa
+
+DIRECT CALLS:
+
+INDIRECT CALLS:
+0x144EB6064 | call qword [rip+0x35295de]
+0x144EB60B2 | call qword [rip+0x3529598]
+
+INDIRECT JUMPS:
+
+CONDITIONAL BRANCHES:
+0x140CADBD2 -> 0x140CADC0A | fail=0x140CADBD4 | jz 0x140cadc0a
+0x140CADC1B -> 0x140CADC47 | fail=0x140CADC1D | jz 0x140cadc47
+0x140CADBDE -> 0x140CADC0A | fail=0x140CADBE0 | jnbe 0x140cadc0a
+0x140CADC24 -> 0x140CADC2F | fail=0x140CADC26 | jb 0x140cadc2f
+0x140CADBEA -> 0x140CADC0A | fail=0x140CADBEC | jnb 0x140cadc0a
+0x144EB605F -> 0x144EB606A | fail=0x144EB6061 | jz 0x144eb606a
+0x140CADC35 -> 0x140CADC20 | fail=0x140CADC37 | jnz 0x140cadc20
+0x140CADBF9 -> 0x140CADC0A | fail=0x140CADBFB | jz 0x140cadc0a
+0x144EB6074 -> 0x144EB60A3 | fail=0x144EB6076 | jz 0x144eb60a3
+0x140CADC3A -> 0x140CADC47 | fail=0x140CADC3C | jz 0x140cadc47
+0x144EB60AD -> 0x144EB60B8 | fail=0x144EB60AF | jz 0x144eb60b8
+0x144EB6092 -> 0x144EB60A3 | fail=0x144EB6094 | jz 0x144eb60a3
+0x140CADC40 -> 0x140CADC47 | fail=0x140CADC42 | jb 0x140cadc47
+0x144EB6098 -> 0x144EB60CB | fail=0x144EB609A | jz 0x144eb60cb
+0x144EB60CE -> 0x144EB60A3 | fail=0x144EB60D0 | jz 0x144eb60a3
+0x144EB60A1 -> 0x144EB6094 | fail=0x144EB60A3 | jnz 0x144eb6094
+
+DIRECT CALL TARGETS:
+
+====================================================================================================
+DISPATCHER TRACK: DISPATCHER_03 @ 0x140857460
+====================================================================================================
+STATS:
+{
+  "blocks": 25,
+  "instructions": 159,
+  "direct_calls": 0,
+  "indirect_calls": 4,
+  "indirect_jumps": 0,
+  "conditional_branches": 12,
+  "direct_jumps": 3,
+  "returns": 2,
+  "elapsed": 0.26
+}
+
+INSTRUCTIONS:
+0x140857460 | mov      | mov qword [rsp+0x20], rbx
+0x140857465 | rpush    | push rbp
+0x140857466 | rpush    | push rsi
+0x140857467 | rpush    | push rdi
+0x140857468 | sub      | sub rsp, 0x30
+0x14085746C | mov      | mov rbx, qword [rcx]
+0x14085746F | mov      | mov rdi, rcx
+0x140857472 | cmp      | cmp edx, 0xffffffff
+0x140857475 | cjmp     | jz 0x140857558
+0x140857558 | mov      | mov rax, qword [rcx+0x08]
+0x14085755C | sub      | sub rax, rbx
+0x14085755F | sar      | sar rax, 0x01
+0x140857562 | cmp      | cmp edx, eax
+0x140857564 | cjmp     | jnb 0x140857570
+0x14085747B | mov      | mov rbp, qword [rcx+0x08]
+0x14085747F | mov      | mov rax, rbp
+0x140857482 | sub      | sub rax, rbx
+0x140857485 | sar      | sar rax, 0x01
+0x140857488 | cmp      | cmp edx, eax
+0x14085748A | cjmp     | jbe 0x14085754e
+0x140857570 | mov      | mov rcx, rdi
+0x140857573 | mov      | mov rbx, qword [rsp+0x68]
+0x140857578 | add      | add rsp, 0x30
+0x14085757C | pop      | pop rdi
+0x14085757D | pop      | pop rsi
+0x14085757E | pop      | pop rbp
+0x14085757F | jmp      | jmp 0x1408578c0
+0x140857566 | mov      | mov eax, edx
+0x140857568 | lea      | lea rcx, qword [rbx+rax*2]
+0x14085756C | mov      | mov qword [rdi+0x08], rcx
+0x14085754E | acmp     | test edx, edx
+0x140857550 | cjmp     | jnz 0x140857558
+0x140857490 | mov      | mov qword [rsp+0x50], r12
+0x140857495 | mov      | mov qword [rsp+0x58], r14
+0x14085749A | xor      | xor r14d, r14d
+0x14085749D | mov      | mov qword [rsp+0x60], r15
+0x1408574A2 | mov      | mov r15d, edx
+0x1408574A5 | acmp     | test edx, edx
+0x1408574A7 | cjmp     | jz 0x1408574cb
+0x1408578C0 | mov      | mov qword [rsp+0x08], rbx
+0x1408578C5 | mov      | mov qword [rsp+0x10], rsi
+0x1408578CA | mov      | mov qword [rsp+0x18], rdi
+0x1408578CF | rpush    | push r14
+0x1408578D1 | sub      | sub rsp, 0x50
+0x1408578D5 | mov      | mov rdx, qword [rcx+0x18]
+0x1408578D9 | mov      | mov rsi, rcx
+0x1408578DC | mov      | mov rdi, qword [rcx+0x08]
+0x1408578E0 | xor      | xor eax, eax
+0x1408578E2 | mov      | mov rbx, qword [rcx]
+0x1408578E5 | xor      | xorps xmm0, xmm0
+0x1408578E8 | mov      | mov rcx, rdi
+0x1408578EB | mov      | mov qword [rsp+0x40], rax
+0x1408578F0 | sub      | sub rcx, rbx
+0x1408578F3 | mov      | mov qword [rsp+0x48], rdx
+0x1408578F8 | sar      | sar rcx, 0x01
+0x1408578FB | null     | movdqu xmmword [rsp+0x30], xmm0
+0x140857901 | acmp     | test ecx, ecx
+0x140857903 | cjmp     | jz 0x14085792a
+0x140857552 | mov      | mov qword [rcx+0x08], rbx
+0x140857556 | jmp      | jmp 0x140857570
+0x1408574CB | mov      | mov rcx, r14
+0x1408574CE | cmp      | cmp rbx, rbp
+0x1408574D1 | cjmp     | jz 0x1408574f3
+0x1408574A9 | mov      | mov rax, qword [rip+0x9295890]
+0x1408574B0 | lea      | lea rdx, qword [r15+r15*1]
+0x1408574B4 | xor      | xor r9d, r9d
+0x1408574B7 | mov      | mov dword [rsp+0x20], r14d
+0x1408574BC | mov      | mov r8d, 0x02
+0x1408574C2 | add      | add rcx, 0x18
+0x1408574C6 | rcall    | call rax
+0x1408574C8 | mov      | mov r14, rax
+0x14085792A | mov      | mov r14, rax
+0x14085792D | mov      | mov qword [rsp+0x30], rax
+0x140857932 | lea      | lea rcx, qword [rax+r14*2]
+0x140857936 | mov      | mov qword [rsp+0x40], rcx
+0x14085793B | mov      | mov r8, rcx
+0x14085793E | mov      | mov qword [rsp+0x38], rcx
+0x140857943 | cmp      | cmp rbx, rdi
+0x140857946 | cjmp     | jz 0x140857972
+0x140857905 | mov      | mov r10, qword [rip+0x9295434]
+0x14085790C | xor      | xor r9d, r9d
+0x14085790F | mov      | mov r14d, ecx
+0x140857912 | mov      | mov r8d, 0x02
+0x140857918 | lea      | lea rcx, qword [rsp+0x48]
+0x14085791D | mov      | mov dword [rsp+0x20], eax
+0x140857921 | lea      | lea rdx, qword [r14+r14*1]
+0x140857925 | rcall    | call r10
+0x140857928 | jmp      | jmp 0x14085792d
+0x1408574F3 | mov      | mov rdx, qword [rdi]
+0x1408574F6 | acmp     | test rdx, rdx
+0x1408574F9 | cjmp     | jz 0x140857515
+0x1408574D3 | nop      | nop dword [rax], eax
+0x1408574D7 | nop      | nop word [rax+rax*1], ax
+0x1408574E0 | mov      | movzx eax, word [rbx]
+0x1408574E3 | add      | add rbx, 0x02
+0x1408574E7 | mov      | mov word [rcx], ax
+0x1408574EA | lea      | lea rcx, qword [rcx+0x02]
+0x1408574EE | cmp      | cmp rbx, rbp
+0x1408574F1 | cjmp     | jnz 0x1408574e0
+0x140857972 | mov      | mov rdx, qword [rsi]
+0x140857975 | mov      | mov qword [rsi], rax
+0x140857978 | mov      | mov rax, qword [rsi+0x08]
+0x14085797C | mov      | mov qword [rsi+0x08], r8
+0x140857980 | mov      | mov r8, qword [rsi+0x10]
+0x140857984 | mov      | mov qword [rsi+0x10], rcx
+0x140857988 | mov      | mov rcx, qword [rsi+0x18]
+0x14085798C | mov      | mov qword [rsp+0x38], rax
+0x140857991 | mov      | mov rax, qword [rsp+0x48]
+0x140857996 | mov      | mov qword [rsp+0x48], rcx
+0x14085799B | mov      | mov qword [rsp+0x30], rdx
+0x1408579A0 | mov      | mov qword [rsp+0x40], r8
+0x1408579A5 | mov      | mov qword [rsi+0x18], rax
+0x1408579A9 | acmp     | test rdx, rdx
+0x1408579AC | cjmp     | jz 0x1408579c2
+0x140857948 | nop      | nop dword [rax+rax*1], eax
+0x140857950 | mov      | movzx ecx, word [rbx]
+0x140857953 | add      | add rbx, 0x02
+0x140857957 | mov      | mov word [rax], cx
+0x14085795A | lea      | lea rax, qword [rax+0x02]
+0x14085795E | cmp      | cmp rbx, rdi
+0x140857961 | cjmp     | jnz 0x140857950
+0x140857515 | mov      | mov rax, qword [rdi+0x08]
+0x140857519 | sub      | sub rax, qword [rdi]
+0x14085751C | mov      | mov r12, qword [rsp+0x50]
+0x140857521 | sar      | sar rax, 0x01
+0x140857524 | mov      | mov qword [rdi], r14
+0x140857527 | lea      | lea rax, qword [r14+rax*2]
+0x14085752B | mov      | mov qword [rdi+0x08], rax
+0x14085752F | lea      | lea rax, qword [r14+r15*2]
+0x140857533 | mov      | mov r15, qword [rsp+0x60]
+0x140857538 | mov      | mov r14, qword [rsp+0x58]
+0x14085753D | mov      | mov qword [rdi+0x10], rax
+0x140857541 | mov      | mov rbx, qword [rsp+0x68]
+0x140857546 | add      | add rsp, 0x30
+0x14085754A | pop      | pop rdi
+0x14085754B | pop      | pop rsi
+0x14085754C | pop      | pop rbp
+0x14085754D | ret      | ret
+0x1408574FB | mov      | mov r8, qword [rdi+0x10]
+0x1408574FF | lea      | lea rcx, qword [rdi+0x18]
+0x140857503 | sub      | sub r8, rdx
+0x140857506 | sar      | sar r8, 0x01
+0x140857509 | mov      | mov r8d, r8d
+0x14085750C | add      | add r8, r8
+0x14085750F | ircall   | call qword [rip+0x929581b]
+0x1408579C2 | mov      | mov rbx, qword [rsp+0x60]
+0x1408579C7 | mov      | mov rsi, qword [rsp+0x68]
+0x1408579CC | mov      | mov rdi, qword [rsp+0x70]
+0x1408579D1 | add      | add rsp, 0x50
+0x1408579D5 | pop      | pop r14
+0x1408579D7 | ret      | ret
+0x1408579AE | sub      | sub r8, rdx
+0x1408579B1 | lea      | lea rcx, qword [rsp+0x48]
+0x1408579B6 | sar      | sar r8, 0x01
+0x1408579B9 | add      | add r8, r8
+0x1408579BC | ircall   | call qword [rip+0x929536e]
+0x140857963 | mov      | mov rcx, qword [rsp+0x40]
+0x140857968 | mov      | mov r8, qword [rsp+0x38]
+0x14085796D | mov      | mov rax, qword [rsp+0x30]
+
+DIRECT CALLS:
+
+INDIRECT CALLS:
+0x1408574C6 | call rax
+0x140857925 | call r10
+0x14085750F | call qword [rip+0x929581b]
+0x1408579BC | call qword [rip+0x929536e]
+
+INDIRECT JUMPS:
+
+CONDITIONAL BRANCHES:
+0x140857475 -> 0x140857558 | fail=0x14085747B | jz 0x140857558
+0x140857564 -> 0x140857570 | fail=0x140857566 | jnb 0x140857570
+0x14085748A -> 0x14085754E | fail=0x140857490 | jbe 0x14085754e
+0x140857550 -> 0x140857558 | fail=0x140857552 | jnz 0x140857558
+0x1408574A7 -> 0x1408574CB | fail=0x1408574A9 | jz 0x1408574cb
+0x140857903 -> 0x14085792A | fail=0x140857905 | jz 0x14085792a
+0x1408574D1 -> 0x1408574F3 | fail=0x1408574D3 | jz 0x1408574f3
+0x140857946 -> 0x140857972 | fail=0x140857948 | jz 0x140857972
+0x1408574F9 -> 0x140857515 | fail=0x1408574FB | jz 0x140857515
+0x1408574F1 -> 0x1408574E0 | fail=0x1408574F3 | jnz 0x1408574e0
+0x1408579AC -> 0x1408579C2 | fail=0x1408579AE | jz 0x1408579c2
+0x140857961 -> 0x140857950 | fail=0x140857963 | jnz 0x140857950
+
+DIRECT CALL TARGETS:
+
+====================================================================================================
+DISPATCHER TRACK: DISPATCHER_04 @ 0x140CCF130
+====================================================================================================
+STATS:
+{
+  "blocks": 5,
+  "instructions": 40,
+  "direct_calls": 2,
+  "indirect_calls": 2,
+  "indirect_jumps": 0,
+  "conditional_branches": 2,
+  "direct_jumps": 0,
+  "returns": 1,
+  "elapsed": 0.07
+}
+
+INSTRUCTIONS:
+0x140CCF130 | mov      | mov qword [rsp+0x08], rbx
+0x140CCF135 | mov      | mov qword [rsp+0x10], rsi
+0x140CCF13A | rpush    | push rdi
+0x140CCF13B | sub      | sub rsp, 0x20
+0x140CCF13F | mov      | mov rax, qword [rcx+0xc28]
+0x140CCF146 | lea      | lea rdi, qword [r8+0xffff]
+0x140CCF14D | and      | and rdi, 0xffffffffffff0000
+0x140CCF154 | mov      | mov rsi, rdx
+0x140CCF157 | mov      | mov rbx, rcx
+0x140CCF15A | acmp     | test rax, rax
+0x140CCF15D | cjmp     | jz 0x140ccf16e
+0x140CCF16E | xor      | xor r8d, r8d
+0x140CCF171 | mov      | mov rdx, rdi
+0x140CCF174 | mov      | mov rcx, rsi
+0x140CCF177 | call     | call 0x140cc9c70
+0x140CCF17C | xor      | xor edx, edx
+0x140CCF17E | mov      | mov r8d, 0x8000
+0x140CCF184 | mov      | mov rcx, rsi
+0x140CCF187 | ircall   | call qword [rip+0x77104db]
+0x140CCF18D | acmp     | test eax, eax
+0x140CCF18F | cjmp     | jnz 0x140ccf1c2
+0x140CCF15F | mov      | mov rcx, qword [rcx+0xc30]
+0x140CCF166 | xor      | xor r9d, r9d
+0x140CCF169 | mov      | mov r8, rdi
+0x140CCF16C | rcall    | call rax
+0x140CCF1C2 | sub      | neg rdi
+0x140CCF1C5 | add      | lock add qword [rbx+0xc10], rdi
+0x140CCF1CD | sub      | lock dec dword [rbx+0xc18]
+0x140CCF1D4 | mov      | mov rbx, qword [rsp+0x30]
+0x140CCF1D9 | mov      | mov rsi, qword [rsp+0x38]
+0x140CCF1DE | add      | add rsp, 0x20
+0x140CCF1E2 | pop      | pop rdi
+0x140CCF1E3 | ret      | ret
+0x140CCF191 | lea      | lea rax, qword [rip+0x80f6cc8]
+0x140CCF198 | mov      | mov ecx, 0x02
+0x140CCF19D | lea      | lea r8, qword [rip+0x80f6274]
+0x140CCF1A4 | mov      | mov qword [rip+0x94cb45d], rax
+0x140CCF1AB | lea      | lea rdx, qword [rip+0x80f6cfe]
+0x140CCF1B2 | call     | call 0x140cc9430
+0x140CCF1B7 | mov      | mov dword [0x0], 0x00
+
+DIRECT CALLS:
+0x140CCF177 -> 0x140CC9C70 | call 0x140cc9c70
+0x140CCF1B2 -> 0x140CC9430 | call 0x140cc9430
+
+INDIRECT CALLS:
+0x140CCF187 | call qword [rip+0x77104db]
+0x140CCF16C | call rax
+
+INDIRECT JUMPS:
+
+CONDITIONAL BRANCHES:
+0x140CCF15D -> 0x140CCF16E | fail=0x140CCF15F | jz 0x140ccf16e
+0x140CCF18F -> 0x140CCF1C2 | fail=0x140CCF191 | jnz 0x140ccf1c2
+
+DIRECT CALL TARGETS:
+0x140CC9430
+0x140CC9C70
+
+====================================================================================================
+DISPATCHER TRACK: DISPATCHER_05 @ 0x140CAB810
+====================================================================================================
+STATS:
+{
+  "blocks": 3,
+  "instructions": 33,
+  "direct_calls": 0,
+  "indirect_calls": 1,
+  "indirect_jumps": 1,
+  "conditional_branches": 1,
+  "direct_jumps": 0,
+  "returns": 1,
+  "elapsed": 0.05
+}
+
+INSTRUCTIONS:
+0x140CAB810 | mov      | mov qword [rsp+0x18], rbx
+0x140CAB815 | rpush    | push rbp
+0x140CAB816 | rpush    | push rsi
+0x140CAB817 | rpush    | push rdi
+0x140CAB818 | rpush    | push r14
+0x140CAB81A | rpush    | push r15
+0x140CAB81C | sub      | sub rsp, 0x30
+0x140CAB820 | mov      | mov eax, dword [rcx+0x08]
+0x140CAB823 | mov      | mov r15d, r9d
+0x140CAB826 | sub      | dec eax
+0x140CAB828 | mov      | mov rbp, r8
+0x140CAB82B | mov      | mov rsi, rdx
+0x140CAB82E | mov      | mov rbx, rcx
+0x140CAB831 | cmp      | cmp eax, 0x0e
+0x140CAB834 | cjmp     | jnbe 0x140cabc8f
+0x140CABC8F | mov      | mov rax, qword [rbx]
+0x140CABC92 | mov      | mov rcx, rbx
+0x140CABC95 | mov      | mov r10, qword [rax+0x50]
+0x140CABC99 | mov      | movzx eax, byte [rsp+0x80]
+0x140CABCA1 | mov      | mov byte [rsp+0x20], al
+0x140CABCA5 | rcall    | call r10
+0x140CABCA8 | mov      | mov rbx, qword [rsp+0x70]
+0x140CABCAD | add      | add rsp, 0x30
+0x140CABCB1 | pop      | pop r15
+0x140CABCB3 | pop      | pop r14
+0x140CABCB5 | pop      | pop rdi
+0x140CABCB6 | pop      | pop rsi
+0x140CABCB7 | pop      | pop rbp
+0x140CABCB8 | ret      | ret
+0x140CAB83A | lea      | lea rcx, qword [rip-0xcab841]
+0x140CAB841 | mov      | mov r10d, dword [rcx+rax*4+0xcabcbc]
+0x140CAB849 | add      | add r10, rcx
+0x140CAB84C | rjmp     | jmp r10
+
+DIRECT CALLS:
+
+INDIRECT CALLS:
+0x140CABCA5 | call r10
+
+INDIRECT JUMPS:
+0x140CAB84C | jmp r10
+
+CONDITIONAL BRANCHES:
+0x140CAB834 -> 0x140CABC8F | fail=0x140CAB83A | jnbe 0x140cabc8f
+
+DIRECT CALL TARGETS:
+
+====================================================================================================
+DISPATCHER TRACK: DISPATCHER_06 @ 0x140CCF370
+====================================================================================================
+STATS:
+{
+  "blocks": 1,
+  "instructions": 18,
+  "direct_calls": 0,
+  "indirect_calls": 1,
+  "indirect_jumps": 0,
+  "conditional_branches": 0,
+  "direct_jumps": 0,
+  "returns": 1,
+  "elapsed": 0.03
+}
+
+INSTRUCTIONS:
+0x140CCF370 | mov      | mov qword [rsp+0x08], rbx
+0x140CCF375 | rpush    | push rdi
+0x140CCF376 | sub      | sub rsp, 0x20
+0x140CCF37A | lea      | lea rbx, qword [r8+0xffff]
+0x140CCF381 | mov      | mov rax, rdx
+0x140CCF384 | mov      | mov rdi, rcx
+0x140CCF387 | and      | and rbx, 0xffffffffffff0000
+0x140CCF38E | mov      | mov rdx, rbx
+0x140CCF391 | mov      | mov r8d, 0x4000
+0x140CCF397 | mov      | mov rcx, rax
+0x140CCF39A | ircall   | call qword [rip+0x77102c8]
+0x140CCF3A0 | sub      | neg rbx
+0x140CCF3A3 | add      | lock add qword [rdi+0xc10], rbx
+0x140CCF3AB | sub      | lock dec dword [rdi+0xc18]
+0x140CCF3B2 | mov      | mov rbx, qword [rsp+0x30]
+0x140CCF3B7 | add      | add rsp, 0x20
+0x140CCF3BB | pop      | pop rdi
+0x140CCF3BC | ret      | ret
+
+DIRECT CALLS:
+
+INDIRECT CALLS:
+0x140CCF39A | call qword [rip+0x77102c8]
+
+INDIRECT JUMPS:
+
+CONDITIONAL BRANCHES:
+
+DIRECT CALL TARGETS:
+
+====================================================================================================
+DISPATCHER TRACK: DISPATCHER_07 @ 0x140CCF820
+====================================================================================================
+STATS:
+{
+  "blocks": 17,
+  "instructions": 75,
+  "direct_calls": 3,
+  "indirect_calls": 4,
+  "indirect_jumps": 0,
+  "conditional_branches": 8,
+  "direct_jumps": 1,
+  "returns": 4,
+  "elapsed": 0.12
+}
+
+INSTRUCTIONS:
+0x140CCF820 | rpush    | push rdi
+0x140CCF822 | sub      | sub rsp, 0x20
+0x140CCF826 | mov      | mov rdi, rdx
+0x140CCF829 | acmp     | test rdx, rdx
+0x140CCF82C | cjmp     | jz 0x140ccf8ac
+0x140CCF8AC | xor      | xor eax, eax
+0x140CCF8AE | add      | add rsp, 0x20
+0x140CCF8B2 | pop      | pop rdi
+0x140CCF8B3 | ret      | ret
+0x140CCF82E | mov      | mov qword [rsp+0x30], rbx
+0x140CCF833 | mov      | mov rbx, qword [rcx+0x98]
+0x140CCF83A | acmp     | test rbx, rbx
+0x140CCF83D | cjmp     | jz 0x140ccf896
+0x140CCF896 | mov      | mov rcx, qword [rcx+0x80]
+0x140CCF89D | mov      | mov rbx, qword [rsp+0x30]
+0x140CCF8A2 | add      | add rsp, 0x20
+0x140CCF8A6 | pop      | pop rdi
+0x140CCF8A7 | jmp      | jmp 0x140ccf670
+0x140CCF83F | mov      | mov qword [rsp+0x38], rsi
+0x140CCF844 | xor      | xor esi, esi
+0x140CCF846 | and      | and rbx, rdx
+0x140CCF849 | cjmp     | jz 0x140ccf883
+0x140CCF670 | mov      | mov qword [rsp+0x08], rbx
+0x140CCF675 | rpush    | push rdi
+0x140CCF676 | sub      | sub rsp, 0x20
+0x140CCF67A | mov      | mov rdi, rdx
+0x140CCF67D | call     | call 0x144eb6e30
+0x140CCF682 | mov      | mov rbx, rax
+0x140CCF685 | acmp     | test rax, rax
+0x140CCF688 | cjmp     | jz 0x140ccf6d0
+0x140CCF883 | mov      | mov rbx, qword [rsp+0x30]
+0x140CCF888 | mov      | mov rax, rsi
+0x140CCF88B | mov      | mov rsi, qword [rsp+0x38]
+0x140CCF890 | add      | add rsp, 0x20
+0x140CCF894 | pop      | pop rdi
+0x140CCF895 | ret      | ret
+0x140CCF84B | mov      | mov rax, qword [rbx+0x10]
+0x140CCF84F | mov      | mov rcx, qword [rax+0x28]
+0x140CCF853 | acmp     | test rcx, rcx
+0x140CCF856 | cjmp     | jz 0x140ccf85e
+0x140CCF6D0 | mov      | mov rbx, qword [rsp+0x30]
+0x140CCF6D5 | add      | add rsp, 0x20
+0x140CCF6D9 | pop      | pop rdi
+0x140CCF6DA | ret      | ret
+0x140CCF68A | mov      | mov rax, qword [rax+0x10]
+0x140CCF68E | mov      | mov rcx, qword [rax+0x28]
+0x140CCF692 | acmp     | test rcx, rcx
+0x140CCF695 | cjmp     | jz 0x140ccf69d
+0x140CCF85E | mov      | mov rcx, qword [rbx+0x10]
+0x140CCF862 | mov      | mov r8, rdi
+0x140CCF865 | mov      | mov rdx, rbx
+0x140CCF868 | call     | call 0x144eb6cd0
+0x140CCF86D | mov      | mov rcx, qword [rbx+0x10]
+0x140CCF871 | mov      | mov rsi, rax
+0x140CCF874 | mov      | mov rcx, qword [rcx+0x28]
+0x140CCF878 | acmp     | test rcx, rcx
+0x140CCF87B | cjmp     | jz 0x140ccf883
+0x140CCF858 | ircall   | call qword [rip+0x770fdea]
+0x140CCF69D | mov      | mov rcx, qword [rbx+0x10]
+0x140CCF6A1 | mov      | mov r8, rdi
+0x140CCF6A4 | mov      | mov rdx, rbx
+0x140CCF6A7 | call     | call 0x144eb6cd0
+0x140CCF6AC | mov      | mov rdi, rax
+0x140CCF6AF | mov      | mov rax, qword [rbx+0x10]
+0x140CCF6B3 | mov      | mov rcx, qword [rax+0x28]
+0x140CCF6B7 | acmp     | test rcx, rcx
+0x140CCF6BA | cjmp     | jz 0x140ccf6c2
+0x140CCF697 | ircall   | call qword [rip+0x770ffab]
+0x140CCF87D | ircall   | call qword [rip+0x770fdcd]
+0x140CCF6C2 | mov      | mov rax, rdi
+0x140CCF6C5 | mov      | mov rbx, qword [rsp+0x30]
+0x140CCF6CA | add      | add rsp, 0x20
+0x140CCF6CE | pop      | pop rdi
+0x140CCF6CF | ret      | ret
+0x140CCF6BC | ircall   | call qword [rip+0x770ff8e]
+
+DIRECT CALLS:
+0x140CCF67D -> 0x144EB6E30 | call 0x144eb6e30
+0x140CCF868 -> 0x144EB6CD0 | call 0x144eb6cd0
+0x140CCF6A7 -> 0x144EB6CD0 | call 0x144eb6cd0
+
+INDIRECT CALLS:
+0x140CCF858 | call qword [rip+0x770fdea]
+0x140CCF697 | call qword [rip+0x770ffab]
+0x140CCF87D | call qword [rip+0x770fdcd]
+0x140CCF6BC | call qword [rip+0x770ff8e]
+
+INDIRECT JUMPS:
+
+CONDITIONAL BRANCHES:
+0x140CCF82C -> 0x140CCF8AC | fail=0x140CCF82E | jz 0x140ccf8ac
+0x140CCF83D -> 0x140CCF896 | fail=0x140CCF83F | jz 0x140ccf896
+0x140CCF849 -> 0x140CCF883 | fail=0x140CCF84B | jz 0x140ccf883
+0x140CCF688 -> 0x140CCF6D0 | fail=0x140CCF68A | jz 0x140ccf6d0
+0x140CCF856 -> 0x140CCF85E | fail=0x140CCF858 | jz 0x140ccf85e
+0x140CCF695 -> 0x140CCF69D | fail=0x140CCF697 | jz 0x140ccf69d
+0x140CCF87B -> 0x140CCF883 | fail=0x140CCF87D | jz 0x140ccf883
+0x140CCF6BA -> 0x140CCF6C2 | fail=0x140CCF6BC | jz 0x140ccf6c2
+
+DIRECT CALL TARGETS:
+0x144EB6CD0
+0x144EB6E30
+
+====================================================================================================
+DISPATCHER TRACK: DISPATCHER_08 @ 0x140CD3830
+====================================================================================================
+STATS:
+{
+  "blocks": 1,
+  "instructions": 22,
+  "direct_calls": 0,
+  "indirect_calls": 4,
+  "indirect_jumps": 0,
+  "conditional_branches": 0,
+  "direct_jumps": 0,
+  "returns": 1,
+  "elapsed": 0.04
+}
+
+INSTRUCTIONS:
+0x140CD3830 | mov      | mov qword [rsp+0x10], rbx
+0x140CD3835 | rpush    | push rdi
+0x140CD3836 | sub      | sub rsp, 0x40
+0x140CD383A | ircall   | call qword [rip+0x770be20]
+0x140CD3840 | mov      | mov rdi, rax
+0x140CD3843 | ircall   | call qword [rip+0x770bf1f]
+0x140CD3849 | mov      | mov rbx, rax
+0x140CD384C | ircall   | call qword [rip+0x770be0e]
+0x140CD3852 | xor      | xor ecx, ecx
+0x140CD3854 | mov      | mov dword [rsp+0x30], 0x02
+0x140CD385C | mov      | mov dword [rsp+0x28], ecx
+0x140CD3860 | lea      | lea r9, qword [rsp+0x50]
+0x140CD3865 | mov      | mov dword [rsp+0x20], ecx
+0x140CD3869 | mov      | mov r8, rdi
+0x140CD386C | mov      | mov rcx, rax
+0x140CD386F | mov      | mov rdx, rbx
+0x140CD3872 | ircall   | call qword [rip+0x770bee8]
+0x140CD3878 | mov      | mov rax, qword [rsp+0x50]
+0x140CD387D | mov      | mov rbx, qword [rsp+0x58]
+0x140CD3882 | add      | add rsp, 0x40
+0x140CD3886 | pop      | pop rdi
+0x140CD3887 | ret      | ret
+
+DIRECT CALLS:
+
+INDIRECT CALLS:
+0x140CD383A | call qword [rip+0x770be20]
+0x140CD3843 | call qword [rip+0x770bf1f]
+0x140CD384C | call qword [rip+0x770be0e]
+0x140CD3872 | call qword [rip+0x770bee8]
+
+INDIRECT JUMPS:
+
+CONDITIONAL BRANCHES:
+
+DIRECT CALL TARGETS:
+
+====================================================================================================
+TRACK A - SELECTED DIRECT CALLEES
+====================================================================================================
+
+====================================================================================================
+DISPATCHER TRACK: FORWARD_CALLEE_01 @ 0x1407FF340
+====================================================================================================
+STATS:
+{
+  "blocks": 1,
+  "instructions": 22,
+  "direct_calls": 1,
+  "indirect_calls": 1,
+  "indirect_jumps": 0,
+  "conditional_branches": 0,
+  "direct_jumps": 0,
+  "returns": 1,
+  "elapsed": 0.04
+}
+
+INSTRUCTIONS:
+0x1407FF340 | mov      | mov qword [rsp+0x10], rdx
+0x1407FF345 | mov      | mov qword [rsp+0x18], r8
+0x1407FF34A | mov      | mov qword [rsp+0x20], r9
+0x1407FF34F | rpush    | push rbx
+0x1407FF350 | rpush    | push rsi
+0x1407FF351 | rpush    | push rdi
+0x1407FF352 | sub      | sub rsp, 0x30
+0x1407FF356 | mov      | mov rdi, rdx
+0x1407FF359 | lea      | lea rsi, qword [rsp+0x60]
+0x1407FF35E | mov      | mov rbx, rcx
+0x1407FF361 | call     | call 0x14053a350
+0x1407FF366 | xor      | xor r9d, r9d
+0x1407FF369 | mov      | mov qword [rsp+0x20], rsi
+0x1407FF36E | mov      | mov r8, rdi
+0x1407FF371 | mov      | mov rdx, rbx
+0x1407FF374 | mov      | mov rcx, qword [rax]
+0x1407FF377 | ircall   | call qword [rip+0x7be16a3]
+0x1407FF37D | add      | add rsp, 0x30
+0x1407FF381 | pop      | pop rdi
+0x1407FF382 | pop      | pop rsi
+0x1407FF383 | pop      | pop rbx
+0x1407FF384 | ret      | ret
+
+DIRECT CALLS:
+0x1407FF361 -> 0x14053A350 | call 0x14053a350
+
+INDIRECT CALLS:
+0x1407FF377 | call qword [rip+0x7be16a3]
+
+INDIRECT JUMPS:
+
+CONDITIONAL BRANCHES:
+
+DIRECT CALL TARGETS:
+0x14053A350
+
+====================================================================================================
+DISPATCHER TRACK: FORWARD_CALLEE_02 @ 0x140CB9B20
+====================================================================================================
+STATS:
+{
+  "blocks": 18,
+  "instructions": 76,
+  "direct_calls": 0,
+  "indirect_calls": 2,
+  "indirect_jumps": 0,
+  "conditional_branches": 13,
+  "direct_jumps": 1,
+  "returns": 2,
+  "elapsed": 0.13
+}
+WARNINGS:
+Block limit
+
+INSTRUCTIONS:
+0x140CB9B20 | mov      | mov qword [rsp+0x08], rbx
+0x140CB9B25 | rpush    | push rdi
+0x140CB9B26 | sub      | sub rsp, 0x20
+0x140CB9B2A | mov      | movzx edi, dl
+0x140CB9B2D | mov      | mov rbx, rcx
+0x140CB9B30 | mov      | mov rax, 0xffffffffffffffff
+0x140CB9B37 | add      | inc rax
+0x140CB9B3A | cmp      | cmp byte [rcx+rax*1], 0x00
+0x140CB9B3E | cjmp     | jnz 0x140cb9b37
+0x140CB9B40 | cmp      | cmp rax, 0x01
+0x140CB9B44 | cjmp     | jbe 0x140cb9b59
+0x140CB9B59 | cmp      | cmp rax, 0x04
+0x140CB9B5D | cjmp     | jnz 0x140cb9bc8
+0x140CB9B46 | cmp      | cmp byte [rax+rcx*1-0x01], 0x22
+0x140CB9B4B | cjmp     | jnz 0x140cb9b59
+0x140CB9BC8 | cmp      | cmp rax, 0x01
+0x140CB9BCC | cjmp     | jnz 0x140cb9c0c
+0x140CB9B5F | lea      | lea r10, qword [rip+0x808441e]
+0x140CB9B66 | mov      | mov rdx, rax
+0x140CB9B69 | sub      | sub r10, rbx
+0x140CB9B6C | lea      | lea r9, qword [rip+0x793969d]
+0x140CB9B73 | nop      | nop dword [rax], eax
+0x140CB9B77 | nop      | nop word [rax+rax*1], ax
+0x140CB9B80 | mov      | movzx eax, byte [r10+rbx*1]
+0x140CB9B85 | lea      | lea rbx, qword [rbx+0x01]
+0x140CB9B89 | mov      | movzx r8d, byte [rax+r9*1]
+0x140CB9B8E | mov      | movzx eax, byte [rbx-0x01]
+0x140CB9B92 | mov      | movzx eax, byte [rax+r9*1]
+0x140CB9B97 | cmp      | cmp r8b, al
+0x140CB9B9A | cjmp     | jnz 0x140cb9bb4
+0x140CB9B4D | cmp      | cmp byte [rcx], 0x22
+0x140CB9B50 | cjmp     | jnz 0x140cb9b59
+0x140CB9C0C | cmp      | cmp rax, 0x05
+0x140CB9C10 | cjmp     | jnz 0x140cb9bb9
+0x140CB9BCE | mov      | mov r8, rax
+0x140CB9BD1 | lea      | lea rcx, qword [rip+0x810ab88]
+0x140CB9BD8 | mov      | mov rdx, rbx
+0x140CB9BDB | ircall   | call qword [rip+0x772703f]
+0x140CB9BE1 | acmp     | test eax, eax
+0x140CB9BE3 | cjmp     | jnz 0x140cb9bf2
+0x140CB9BB4 | cmp      | cmp r8d, eax
+0x140CB9BB7 | cjmp     | jz 0x140cb9be5
+0x140CB9B9C | acmp     | test r8b, r8b
+0x140CB9B9F | cjmp     | jz 0x140cb9be5
+0x140CB9B52 | add      | inc rbx
+0x140CB9B55 | sub      | sub rax, 0x02
+0x140CB9BB9 | mov      | movzx eax, dil
+0x140CB9BBD | mov      | mov rbx, qword [rsp+0x30]
+0x140CB9BC2 | add      | add rsp, 0x20
+0x140CB9BC6 | pop      | pop rdi
+0x140CB9BC7 | ret      | ret
+0x140CB9C12 | lea      | lea r10, qword [rip+0x8084393]
+0x140CB9C19 | mov      | mov rdx, rax
+0x140CB9C1C | sub      | sub r10, rbx
+0x140CB9C1F | lea      | lea r9, qword [rip+0x79395ea]
+0x140CB9C26 | nop      | nop word [rax+rax*1], ax
+0x140CB9C30 | mov      | movzx eax, byte [r10+rbx*1]
+0x140CB9C35 | lea      | lea rbx, qword [rbx+0x01]
+0x140CB9C39 | mov      | movzx r8d, byte [rax+r9*1]
+0x140CB9C3E | mov      | movzx eax, byte [rbx-0x01]
+0x140CB9C42 | mov      | movzx eax, byte [rax+r9*1]
+0x140CB9C47 | cmp      | cmp r8b, al
+0x140CB9C4A | cjmp     | jnz 0x140cb9c64
+0x140CB9BF2 | mov      | mov r8d, 0x01
+0x140CB9BF8 | lea      | lea rcx, qword [rip+0x80eaf55]
+0x140CB9BFF | mov      | mov rdx, rbx
+0x140CB9C02 | ircall   | call qword [rip+0x7727018]
+0x140CB9C08 | acmp     | test eax, eax
+0x140CB9C0A | jmp      | jmp 0x140cb9c67
+0x140CB9BE5 | mov      | mov al, 0x01
+0x140CB9BE7 | mov      | mov rbx, qword [rsp+0x30]
+0x140CB9BEC | add      | add rsp, 0x20
+0x140CB9BF0 | pop      | pop rdi
+0x140CB9BF1 | ret      | ret
+0x140CB9BA1 | sub      | sub rdx, 0x01
+0x140CB9BA5 | cjmp     | jnz 0x140cb9b80
+
+DIRECT CALLS:
+
+INDIRECT CALLS:
+0x140CB9BDB | call qword [rip+0x772703f]
+0x140CB9C02 | call qword [rip+0x7727018]
+
+INDIRECT JUMPS:
+
+CONDITIONAL BRANCHES:
+0x140CB9B3E -> 0x140CB9B37 | fail=0x140CB9B40 | jnz 0x140cb9b37
+0x140CB9B44 -> 0x140CB9B59 | fail=0x140CB9B46 | jbe 0x140cb9b59
+0x140CB9B5D -> 0x140CB9BC8 | fail=0x140CB9B5F | jnz 0x140cb9bc8
+0x140CB9B4B -> 0x140CB9B59 | fail=0x140CB9B4D | jnz 0x140cb9b59
+0x140CB9BCC -> 0x140CB9C0C | fail=0x140CB9BCE | jnz 0x140cb9c0c
+0x140CB9B9A -> 0x140CB9BB4 | fail=0x140CB9B9C | jnz 0x140cb9bb4
+0x140CB9B50 -> 0x140CB9B59 | fail=0x140CB9B52 | jnz 0x140cb9b59
+0x140CB9C10 -> 0x140CB9BB9 | fail=0x140CB9C12 | jnz 0x140cb9bb9
+0x140CB9BE3 -> 0x140CB9BF2 | fail=0x140CB9BE5 | jnz 0x140cb9bf2
+0x140CB9BB7 -> 0x140CB9BE5 | fail=0x140CB9BB9 | jz 0x140cb9be5
+0x140CB9B9F -> 0x140CB9BE5 | fail=0x140CB9BA1 | jz 0x140cb9be5
+0x140CB9C4A -> 0x140CB9C64 | fail=0x140CB9C4C | jnz 0x140cb9c64
+0x140CB9BA5 -> 0x140CB9B80 | fail=0x140CB9BA7 | jnz 0x140cb9b80
+
+DIRECT CALL TARGETS:
+
+====================================================================================================
+DISPATCHER TRACK: FORWARD_CALLEE_03 @ 0x140CBCA50
+====================================================================================================
+STATS:
+{
+  "blocks": 3,
+  "instructions": 9,
+  "direct_calls": 0,
+  "indirect_calls": 0,
+  "indirect_jumps": 0,
+  "conditional_branches": 1,
+  "direct_jumps": 0,
+  "returns": 1,
+  "elapsed": 0.02
+}
+
+INSTRUCTIONS:
+0x140CBCA50 | mov      | mov rax, qword gs:[0x58]
+0x140CBCA59 | mov      | mov edx, 0x1e0
+0x140CBCA5E | mov      | mov rcx, qword [rax]
+0x140CBCA61 | mov      | mov rax, qword [rdx+rcx*1]
+0x140CBCA65 | acmp     | test rax, rax
+0x140CBCA68 | cjmp     | jnz 0x140cbca78
+0x140CBCA78 | ret      | ret
+0x140CBCA6A | mov      | mov rax, qword [rip+0x94d7d1f]
+0x140CBCA71 | mov      | mov rax, qword [rax+0x838]
+
+DIRECT CALLS:
+
+INDIRECT CALLS:
+
+INDIRECT JUMPS:
+
+CONDITIONAL BRANCHES:
+0x140CBCA68 -> 0x140CBCA78 | fail=0x140CBCA6A | jnz 0x140cbca78
+
+DIRECT CALL TARGETS:
+
+====================================================================================================
+DISPATCHER TRACK: FORWARD_CALLEE_04 @ 0x140CBDEF0
+====================================================================================================
+STATS:
+{
+  "blocks": 18,
+  "instructions": 76,
+  "direct_calls": 1,
+  "indirect_calls": 3,
+  "indirect_jumps": 0,
+  "conditional_branches": 11,
+  "direct_jumps": 3,
+  "returns": 1,
+  "elapsed": 0.13
+}
+
+INSTRUCTIONS:
+0x140CBDEF0 | mov      | mov qword [rsp+0x08], rbx
+0x140CBDEF5 | mov      | mov qword [rsp+0x10], rbp
+0x140CBDEFA | mov      | mov qword [rsp+0x18], rsi
+0x140CBDEFF | mov      | mov qword [rsp+0x20], rdi
+0x140CBDF04 | rpush    | push r12
+0x140CBDF06 | rpush    | push r14
+0x140CBDF08 | rpush    | push r15
+0x140CBDF0A | sub      | sub rsp, 0x20
+0x140CBDF0E | mov      | mov eax, dword [rcx]
+0x140CBDF10 | xor      | xor edi, edi
+0x140CBDF12 | mov      | mov r12, r8
+0x140CBDF15 | mov      | mov r15, rdx
+0x140CBDF18 | mov      | mov r14, rcx
+0x140CBDF1B | acmp     | test eax, eax
+0x140CBDF1D | cjmp     | jle 0x140cbdf8b
+0x140CBDF8B | mov      | mov rax, r12
+0x140CBDF8E | mov      | mov rbx, qword [rsp+0x40]
+0x140CBDF93 | mov      | mov rbp, qword [rsp+0x48]
+0x140CBDF98 | mov      | mov rsi, qword [rsp+0x50]
+0x140CBDF9D | mov      | mov rdi, qword [rsp+0x58]
+0x140CBDFA2 | add      | add rsp, 0x20
+0x140CBDFA6 | pop      | pop r15
+0x140CBDFA8 | pop      | pop r14
+0x140CBDFAA | pop      | pop r12
+0x140CBDFAC | ret      | ret
+0x140CBDF1F | nop      | nop
+0x140CBDF20 | lea      | lea ebp, qword [rax-0x01]
+0x140CBDF23 | mov      | movsxd rax, edi
+0x140CBDF26 | mov      | mov rsi, qword [r14+rax*8+0x08]
+0x140CBDF2B | mov      | movsx eax, byte [rsi]
+0x140CBDF2E | cmp      | cmp al, 0x2b
+0x140CBDF30 | cjmp     | jnz 0x140cbdf38
+0x140CBDF38 | acmp     | test al, al
+0x140CBDF3A | cjmp     | jz 0x140cbdf82
+0x140CBDF32 | lea      | lea rbx, qword [rsi+0x01]
+0x140CBDF36 | jmp      | jmp 0x140cbdf73
+0x140CBDF82 | mov      | mov eax, dword [r14]
+0x140CBDF85 | add      | inc edi
+0x140CBDF87 | cmp      | cmp edi, eax
+0x140CBDF89 | cjmp     | jl 0x140cbdf20
+0x140CBDF3C | mov      | mov edx, eax
+0x140CBDF3E | lea      | lea rcx, qword [rip+0x8106d3b]
+0x140CBDF45 | ircall   | call qword [rip+0x77221d5]
+0x140CBDF4B | acmp     | test rax, rax
+0x140CBDF4E | cjmp     | jz 0x140cbdf82
+0x140CBDF73 | mov      | mov rdx, r15
+0x140CBDF76 | mov      | mov rcx, rbx
+0x140CBDF79 | call     | call 0x1436323c0
+0x140CBDF7E | acmp     | test eax, eax
+0x140CBDF80 | cjmp     | jz 0x140cbdfad
+0x140CBDF50 | mov      | movsx eax, byte [rsi+0x01]
+0x140CBDF54 | lea      | lea rbx, qword [rsi+0x01]
+0x140CBDF58 | acmp     | test al, al
+0x140CBDF5A | cjmp     | jz 0x140cbdf73
+0x140CBDFAD | cmp      | cmp edi, ebp
+0x140CBDFAF | cjmp     | jz 0x140cbdfdc
+0x140CBDF5C | mov      | mov edx, eax
+0x140CBDF5E | lea      | lea rcx, qword [rip+0x8106d1b]
+0x140CBDF65 | ircall   | call qword [rip+0x77221b5]
+0x140CBDF6B | acmp     | test rax, rax
+0x140CBDF6E | cjmp     | jz 0x140cbdf73
+0x140CBDFDC | mov      | mov rax, rsi
+0x140CBDFDF | jmp      | jmp 0x140cbdf8e
+0x140CBDFB1 | mov      | movsxd rax, edi
+0x140CBDFB4 | lea      | lea rbx, qword [r14+rax*8]
+0x140CBDFB8 | mov      | mov rax, qword [r14+rax*8+0x10]
+0x140CBDFBD | mov      | movsx edx, byte [rax]
+0x140CBDFC0 | acmp     | test dl, dl
+0x140CBDFC2 | cjmp     | jz 0x140cbdfd6
+0x140CBDF70 | add      | inc rbx
+0x140CBDFD6 | mov      | mov rax, qword [rbx+0x10]
+0x140CBDFDA | jmp      | jmp 0x140cbdf8e
+0x140CBDFC4 | lea      | lea rcx, qword [rip+0x8106cb5]
+0x140CBDFCB | ircall   | call qword [rip+0x772214f]
+0x140CBDFD1 | acmp     | test rax, rax
+0x140CBDFD4 | cjmp     | jnz 0x140cbdfdc
+
+DIRECT CALLS:
+0x140CBDF79 -> 0x1436323C0 | call 0x1436323c0
+
+INDIRECT CALLS:
+0x140CBDF45 | call qword [rip+0x77221d5]
+0x140CBDF65 | call qword [rip+0x77221b5]
+0x140CBDFCB | call qword [rip+0x772214f]
+
+INDIRECT JUMPS:
+
+CONDITIONAL BRANCHES:
+0x140CBDF1D -> 0x140CBDF8B | fail=0x140CBDF1F | jle 0x140cbdf8b
+0x140CBDF30 -> 0x140CBDF38 | fail=0x140CBDF32 | jnz 0x140cbdf38
+0x140CBDF3A -> 0x140CBDF82 | fail=0x140CBDF3C | jz 0x140cbdf82
+0x140CBDF89 -> 0x140CBDF20 | fail=0x140CBDF8B | jl 0x140cbdf20
+0x140CBDF4E -> 0x140CBDF82 | fail=0x140CBDF50 | jz 0x140cbdf82
+0x140CBDF80 -> 0x140CBDFAD | fail=0x140CBDF82 | jz 0x140cbdfad
+0x140CBDF5A -> 0x140CBDF73 | fail=0x140CBDF5C | jz 0x140cbdf73
+0x140CBDFAF -> 0x140CBDFDC | fail=0x140CBDFB1 | jz 0x140cbdfdc
+0x140CBDF6E -> 0x140CBDF73 | fail=0x140CBDF70 | jz 0x140cbdf73
+0x140CBDFC2 -> 0x140CBDFD6 | fail=0x140CBDFC4 | jz 0x140cbdfd6
+0x140CBDFD4 -> 0x140CBDFDC | fail=0x140CBDFD6 | jnz 0x140cbdfdc
+
+DIRECT CALL TARGETS:
+0x1436323C0
+
+====================================================================================================
+DISPATCHER TRACK: FORWARD_CALLEE_05 @ 0x140CD3E00
+====================================================================================================
+STATS:
+{
+  "blocks": 18,
+  "instructions": 146,
+  "direct_calls": 7,
+  "indirect_calls": 7,
+  "indirect_jumps": 0,
+  "conditional_branches": 10,
+  "direct_jumps": 1,
+  "returns": 2,
+  "elapsed": 0.24
+}
+WARNINGS:
+Block limit
+
+INSTRUCTIONS:
+0x140CD3E00 | mov      | mov qword [rsp+0x20], rbx
+0x140CD3E05 | rpush    | push rbp
+0x140CD3E06 | rpush    | push r12
+0x140CD3E08 | rpush    | push r14
+0x140CD3E0A | lea      | lea rbp, qword [rsp-0x21f70]
+0x140CD3E12 | mov      | mov eax, 0x22070
+0x140CD3E17 | call     | call 0x146dfd1f0
+0x140CD3E1C | sub      | sub rsp, rax
+0x140CD3E1F | mov      | mov rax, qword [rip+0x8e091da]
+0x140CD3E26 | xor      | xor rax, rsp
+0x140CD3E29 | mov      | mov qword [rbp+0x21f60], rax
+0x140CD3E30 | xor      | xor ebx, ebx
+0x140CD3E32 | lea      | lea rcx, qword [rip+0x80f1d8f]
+0x140CD3E39 | mov      | mov qword [rsp+0x30], rbx
+0x140CD3E3E | xor      | xor r9d, r9d
+0x140CD3E41 | mov      | mov dword [rsp+0x28], 0x80
+0x140CD3E49 | mov      | mov edx, 0x80000000
+0x140CD3E4E | mov      | mov r8d, 0x01
+0x140CD3E54 | mov      | mov dword [rsp+0x20], 0x03
+0x140CD3E5C | ircall   | call qword [rip+0x770b926]
+0x140CD3E62 | mov      | mov r14, rax
+0x140CD3E65 | cmp      | cmp rax, 0xffffffffffffffff
+0x140CD3E69 | cjmp     | jz 0x140cd4121
+0x140CD4121 | ircall   | call qword [rip+0x770b6c1]
+0x140CD4127 | mov      | mov rdx, rax
+0x140CD412A | lea      | lea rcx, qword [rip+0x9986edf]
+0x140CD4131 | call     | call 0x140cbe540
+0x140CD4136 | jmp      | jmp 0x140cd40fd
+0x140CD3E6F | mov      | mov qword [rsp+0x22098], rdi
+0x140CD3E77 | lea      | lea rdx, qword [rbp+0x11f60]
+0x140CD3E7E | mov      | mov qword [rsp+0x220a0], r15
+0x140CD3E86 | mov      | mov r8d, 0x10000
+0x140CD3E8C | xor      | xor ecx, ecx
+0x140CD3E8E | mov      | mov qword [rsp+0x22090], rsi
+0x140CD3E96 | ircall   | call qword [rip+0x770b93c]
+0x140CD3E9C | lea      | lea r15, qword [rip+0x9989175]
+0x140CD3EA3 | mov      | mov rdi, 0xffffffffffffffff
+0x140CD3EAA | lea      | lea r12, qword [rip+0x998715f]
+0x140CD3EB1 | acmp     | test eax, eax
+0x140CD3EB3 | cjmp     | jz 0x140cd3f1d
+0x140CD40FD | mov      | mov rcx, qword [rbp+0x21f60]
+0x140CD4104 | xor      | xor rcx, rsp
+0x140CD4107 | call     | call 0x146dfc5b0
+0x140CD410C | mov      | mov rbx, qword [rsp+0x220a8]
+0x140CD4114 | add      | add rsp, 0x22070
+0x140CD411B | pop      | pop r14
+0x140CD411D | pop      | pop r12
+0x140CD411F | pop      | pop rbp
+0x140CD4120 | ret      | ret
+0x140CD3F1D | lea      | lea r9, qword [rsp+0x44]
+0x140CD3F22 | mov      | mov dword [rsp+0x44], ebx
+0x140CD3F26 | mov      | mov r8d, 0xffff
+0x140CD3F2C | mov      | mov qword [rsp+0x20], rbx
+0x140CD3F31 | lea      | lea rdx, qword [rbp+0x11f60]
+0x140CD3F38 | mov      | mov rcx, r14
+0x140CD3F3B | ircall   | call qword [rip+0x770b89f]
+0x140CD3F41 | mov      | mov rcx, r14
+0x140CD3F44 | ircall   | call qword [rip+0x770b74e]
+0x140CD3F4A | mov      | mov eax, dword [rsp+0x44]
+0x140CD3F4E | cmp      | cmp rax, 0x10000
+0x140CD3F54 | cjmp     | jnb 0x140cd4138
+0x140CD3EB5 | mov      | movsxd rax, dword [rip+0x9987154]
+0x140CD3EBC | mov      | mov rsi, r15
+0x140CD3EBF | acmp     | test eax, eax
+0x140CD3EC1 | cjmp     | jz 0x140cd3edf
+0x140CD4138 | call     | call 0x146dfcb78
+0x140CD413D | trap     | int3
+0x140CD413E | trap     | int3
+0x140CD413F | trap     | int3
+0x140CD4140 | mov      | mov qword [rsp+0x18], rbx
+0x140CD4145 | rpush    | push rdi
+0x140CD4146 | sub      | sub rsp, 0x70
+0x140CD414A | mov      | mov rax, qword [rip+0x8e08eaf]
+0x140CD4151 | xor      | xor rax, rsp
+0x140CD4154 | mov      | mov qword [rsp+0x60], rax
+0x140CD4159 | xor      | xor eax, eax
+0x140CD415B | mov      | mov dword [rsp+0x20], 0x40
+0x140CD4163 | mov      | mov qword [rdx], rax
+0x140CD4166 | mov      | mov rbx, rcx
+0x140CD4169 | mov      | mov qword [rcx], rax
+0x140CD416C | mov      | mov rdi, rdx
+0x140CD416F | lea      | lea rcx, qword [rsp+0x20]
+0x140CD4174 | ircall   | call qword [rip+0x770b676]
+0x140CD417A | acmp     | test eax, eax
+0x140CD417C | cjmp     | jz 0x140cd418e
+0x140CD3F5A | mov      | movsxd rdx, dword [rip+0x99870af]
+0x140CD3F61 | mov      | mov byte [rbp+rax*1+0x11f60], bl
+0x140CD3F68 | acmp     | test edx, edx
+0x140CD3F6A | cjmp     | jz 0x140cd3f82
+0x140CD3EDF | lea      | lea rax, qword [rbp+0x11f60]
+0x140CD3EE6 | mov      | mov r8, rdi
+0x140CD3EE9 | nop      | nop dword [rax], eax
+0x140CD3EF0 | add      | inc r8
+0x140CD3EF3 | cmp      | cmp byte [rax+r8*1], bl
+0x140CD3EF7 | cjmp     | jnz 0x140cd3ef0
+0x140CD3EC3 | mov      | mov rcx, qword [r12+rax*8]
+0x140CD3EC7 | mov      | mov rax, rdi
+0x140CD3ECA | nop      | nop word [rax+rax*1], ax
+0x140CD3ED0 | add      | inc rax
+0x140CD3ED3 | cmp      | cmp byte [rcx+rax*1], bl
+0x140CD3ED6 | cjmp     | jnz 0x140cd3ed0
+0x140CD418E | mov      | mov rcx, qword [rsp+0x60]
+0x140CD4193 | xor      | xor rcx, rsp
+0x140CD4196 | call     | call 0x146dfc5b0
+0x140CD419B | mov      | mov rbx, qword [rsp+0x90]
+0x140CD41A3 | add      | add rsp, 0x70
+0x140CD41A7 | pop      | pop rdi
+0x140CD41A8 | ret      | ret
+0x140CD417E | mov      | mov rax, qword [rsp+0x28]
+0x140CD4183 | mov      | mov qword [rbx], rax
+0x140CD4186 | mov      | mov rax, qword [rsp+0x30]
+0x140CD418B | mov      | mov qword [rdi], rax
+0x140CD3F82 | lea      | lea rax, qword [rdx+0x01]
+0x140CD3F86 | mov      | mov r8, r15
+0x140CD3F89 | lea      | lea rdx, qword [r12+rax*8]
+0x140CD3F8D | lea      | lea rax, qword [rsp+0x48]
+0x140CD3F92 | lea      | lea r9, qword [rsp+0x40]
+0x140CD3F97 | mov      | mov qword [rsp+0x20], rax
+0x140CD3F9C | lea      | lea rcx, qword [rbp+0x11f60]
+0x140CD3FA3 | call     | call 0x140cbdac0
+0x140CD3FA8 | mov      | mov eax, dword [rip+0x9987062]
+0x140CD3FAE | mov      | mov ecx, dword [rsp+0x40]
+0x140CD3FB2 | sub      | dec eax
+0x140CD3FB4 | add      | add ecx, eax
+0x140CD3FB6 | mov      | mov dword [rsp+0x50], ebx
+0x140CD3FBA | mov      | mov dword [rip+0x9987050], ecx
+0x140CD3FC0 | ircall   | call qword [rip+0x770b822]
+0x140CD3FC6 | mov      | movsxd r9, dword [rsp+0x50]
+0x140CD3FCB | lea      | lea r8, qword [rbp+0x1f58]
+0x140CD3FD2 | mov      | mov r10, rax
+0x140CD3FD5 | acmp     | test r9d, r9d
+0x140CD3FD8 | cjmp     | jz 0x140cd3ff5
+0x140CD3F6C | mov      | mov rcx, qword [r12+rdx*8]
+0x140CD3F70 | mov      | mov rax, rdi
+0x140CD3F73 | add      | inc rax
+0x140CD3F76 | cmp      | cmp byte [rcx+rax*1], bl
+0x140CD3F79 | cjmp     | jnz 0x140cd3f73
+0x140CD3EF9 | add      | inc r8
+0x140CD3EFC | lea      | lea rdx, qword [rbp+0x11f60]
+0x140CD3F03 | mov      | mov rcx, rsi
+0x140CD3F06 | call     | call 0x146dfeeae
+0x140CD3F0B | mov      | movsxd rax, dword [rip+0x99870fe]
+0x140CD3F12 | mov      | mov qword [r12+rax*8+0x08], rsi
+0x140CD3F17 | add      | inc dword [rip+0x99870f3]
+0x140CD3ED8 | lea      | lea rsi, qword [rcx+0x01]
+0x140CD3EDC | add      | add rsi, rax
+
+DIRECT CALLS:
+0x140CD3E17 -> 0x146DFD1F0 | call 0x146dfd1f0
+0x140CD4131 -> 0x140CBE540 | call 0x140cbe540
+0x140CD4107 -> 0x146DFC5B0 | call 0x146dfc5b0
+0x140CD4138 -> 0x146DFCB78 | call 0x146dfcb78
+0x140CD4196 -> 0x146DFC5B0 | call 0x146dfc5b0
+0x140CD3FA3 -> 0x140CBDAC0 | call 0x140cbdac0
+0x140CD3F06 -> 0x146DFEEAE | call 0x146dfeeae
+
+INDIRECT CALLS:
+0x140CD3E5C | call qword [rip+0x770b926]
+0x140CD4121 | call qword [rip+0x770b6c1]
+0x140CD3E96 | call qword [rip+0x770b93c]
+0x140CD3F3B | call qword [rip+0x770b89f]
+0x140CD3F44 | call qword [rip+0x770b74e]
+0x140CD4174 | call qword [rip+0x770b676]
+0x140CD3FC0 | call qword [rip+0x770b822]
+
+INDIRECT JUMPS:
+
+CONDITIONAL BRANCHES:
+0x140CD3E69 -> 0x140CD4121 | fail=0x140CD3E6F | jz 0x140cd4121
+0x140CD3EB3 -> 0x140CD3F1D | fail=0x140CD3EB5 | jz 0x140cd3f1d
+0x140CD3F54 -> 0x140CD4138 | fail=0x140CD3F5A | jnb 0x140cd4138
+0x140CD3EC1 -> 0x140CD3EDF | fail=0x140CD3EC3 | jz 0x140cd3edf
+0x140CD417C -> 0x140CD418E | fail=0x140CD417E | jz 0x140cd418e
+0x140CD3F6A -> 0x140CD3F82 | fail=0x140CD3F6C | jz 0x140cd3f82
+0x140CD3EF7 -> 0x140CD3EF0 | fail=0x140CD3EF9 | jnz 0x140cd3ef0
+0x140CD3ED6 -> 0x140CD3ED0 | fail=0x140CD3ED8 | jnz 0x140cd3ed0
+0x140CD3FD8 -> 0x140CD3FF5 | fail=0x140CD3FDA | jz 0x140cd3ff5
+0x140CD3F79 -> 0x140CD3F73 | fail=0x140CD3F7B | jnz 0x140cd3f73
+
+DIRECT CALL TARGETS:
+0x140CBDAC0
+0x140CBE540
+0x146DFC5B0
+0x146DFCB78
+0x146DFD1F0
+0x146DFEEAE
+
+====================================================================================================
+DISPATCHER TRACK: FORWARD_CALLEE_06 @ 0x140CDEBA0
+====================================================================================================
+STATS:
+{
+  "blocks": 18,
+  "instructions": 131,
+  "direct_calls": 1,
+  "indirect_calls": 4,
+  "indirect_jumps": 0,
+  "conditional_branches": 13,
+  "direct_jumps": 1,
+  "returns": 2,
+  "elapsed": 0.22
+}
+WARNINGS:
+Block limit
+
+INSTRUCTIONS:
+0x140CDEBA0 | acmp     | test rdx, rdx
+0x140CDEBA3 | cjmp     | jz 0x140cdf2fe
+0x140CDF2FE | ret      | ret
+0x140CDEBA9 | mov      | mov rax, rsp
+0x140CDEBAC | mov      | mov qword [rax+0x08], rcx
+0x140CDEBB0 | sub      | sub rsp, 0x68
+0x140CDEBB4 | mov      | mov qword [rax+0x10], rbx
+0x140CDEBB8 | mov      | mov rbx, qword [rip+0x9781de1]
+0x140CDEBBF | mov      | mov qword [rax-0x08], rdi
+0x140CDEBC3 | lea      | lea rdi, qword [rdx-0x10]
+0x140CDEBC7 | mov      | mov qword [rax+0x18], rbp
+0x140CDEBCB | mov      | mov qword [rax+0x20], rsi
+0x140CDEBCF | mov      | mov qword [rax-0x10], r14
+0x140CDEBD3 | mov      | mov qword [rax-0x18], r15
+0x140CDEBD7 | mov      | mov rax, qword [rdi+0x08]
+0x140CDEBDB | and      | and rax, 0xfffffffffffffff8
+0x140CDEBDF | xor      | xor rbx, qword [rax+rdi*1]
+0x140CDEBE3 | mov      | mov rax, qword [rip+0x9781db6]
+0x140CDEBEA | cmp      | cmp qword [rbx+0x40], rax
+0x140CDEBEE | cjmp     | jnz 0x140cdf310
+0x140CDF310 | ircall   | call qword [rip+0x7701682]
+0x140CDF316 | trap     | int3
+0x140CDF317 | trap     | int3
+0x140CDF318 | trap     | int3
+0x140CDF319 | trap     | int3
+0x140CDF31A | trap     | int3
+0x140CDF31B | trap     | int3
+0x140CDF31C | trap     | int3
+0x140CDF31D | trap     | int3
+0x140CDF31E | trap     | int3
+0x140CDF31F | trap     | int3
+0x140CDF320 | rpush    | push rsi
+0x140CDF322 | sub      | sub rsp, 0x30
+0x140CDF326 | mov      | mov rsi, r8
+0x140CDF329 | acmp     | test rdx, rdx
+0x140CDF32C | cjmp     | jnz 0x140cdf343
+0x140CDEBF4 | xor      | xor r15d, r15d
+0x140CDEBF7 | acmp     | test byte [rbx+0x368], 0x02
+0x140CDEBFE | cjmp     | jz 0x140cdec5d
+0x140CDF343 | mov      | mov rax, qword [rdx-0x08]
+0x140CDF347 | mov      | mov r8d, 0x18
+0x140CDF34D | mov      | mov r10, qword [rip+0x978164c]
+0x140CDF354 | mov      | mov rcx, rax
+0x140CDF357 | and      | and rcx, 0xfffffffffffffff8
+0x140CDF35B | mov      | mov qword [rsp+0x50], rdi
+0x140CDF360 | acmp     | test al, 0x03
+0x140CDF362 | mov      | mov rdi, rcx
+0x140CDF365 | mov      | mov eax, 0x10
+0x140CDF36A | cmov     | cmovz eax, r8d
+0x140CDF36E | xor      | xor r10, qword [rcx+rdx*1-0x10]
+0x140CDF373 | sub      | sub rdi, rax
+0x140CDF376 | mov      | mov rax, qword [rip+0x9781623]
+0x140CDF37D | cmp      | cmp qword [r10+0x40], rax
+0x140CDF381 | cjmp     | jz 0x140cdf38a
+0x140CDF32E | mov      | mov r9d, dword [rsp+0x60]
+0x140CDF333 | xor      | xor r8d, r8d
+0x140CDF336 | mov      | mov rdx, rsi
+0x140CDF339 | add      | add rsp, 0x30
+0x140CDF33D | pop      | pop rsi
+0x140CDF33E | jmp      | jmp 0x140cde790
+0x140CDEC5D | mov      | mov r11, qword [rbx+0x18]
+0x140CDEC61 | cmp      | cmp rdi, r11
+0x140CDEC64 | cjmp     | jb 0x140cdf310
+0x140CDEC00 | ircall   | call qword [rip+0x7700a72]
+0x140CDEC06 | mov      | mov ebp, eax
+0x140CDEC08 | mov      | mov esi, r15d
+0x140CDEC0B | nop      | nop dword [rax+rax*1], eax
+0x140CDEC10 | mov      | mov ecx, dword [rbx+0x390]
+0x140CDEC16 | acmp     | test ecx, ecx
+0x140CDEC18 | cjmp     | jz 0x140cdec2a
+0x140CDF38A | mov      | mov qword [rsp+0x40], rbx
+0x140CDF38F | xor      | xor r9d, r9d
+0x140CDF392 | mov      | mov qword [rsp+0x48], rbp
+0x140CDF397 | mov      | mov r8, rsi
+0x140CDF39A | mov      | mov ebp, dword [rsp+0x60]
+0x140CDF39E | mov      | mov rcx, r10
+0x140CDF3A1 | mov      | mov dword [rsp+0x20], ebp
+0x140CDF3A5 | call     | call 0x140cdd410
+0x140CDF3AA | mov      | mov rbx, rax
+0x140CDF3AD | acmp     | test rax, rax
+0x140CDF3B0 | cjmp     | jz 0x140cdf3dd
+0x140CDF383 | ircall   | call qword [rip+0x770160f]
+0x140CDF389 | trap     | int3
+0x140CDE790 | mov      | mov qword [rsp+0x18], rbx
+0x140CDE795 | rpush    | push rsi
+0x140CDE796 | rpush    | push rdi
+0x140CDE797 | rpush    | push r12
+0x140CDE799 | rpush    | push r14
+0x140CDE79B | rpush    | push r15
+0x140CDE79D | sub      | sub rsp, 0x20
+0x140CDE7A1 | mov      | mov rax, qword [rip+0x97821f8]
+0x140CDE7A8 | mov      | mov r12d, r9d
+0x140CDE7AB | mov      | mov r10, r8
+0x140CDE7AE | mov      | mov rdi, rdx
+0x140CDE7B1 | mov      | mov rbx, rcx
+0x140CDE7B4 | cmp      | cmp qword [rcx+0x40], rax
+0x140CDE7B8 | cjmp     | jnz 0x140cdeb8d
+0x140CDEC6A | mov      | mov rcx, qword [rdi+0x08]
+0x140CDEC6E | mov      | mov rax, rcx
+0x140CDEC71 | and      | and eax, 0x03
+0x140CDEC74 | cmp      | cmp rax, 0x01
+0x140CDEC78 | cjmp     | jz 0x140cdf310
+0x140CDEC2A | mov      | mov eax, 0x01
+0x140CDEC2F | mov      | xchg dword [rbx+0x390], eax
+0x140CDEC35 | acmp     | test eax, eax
+0x140CDEC37 | cjmp     | jz 0x140cdec4d
+0x140CDEC1A | cmp      | cmp dword [rbx+0x3d8], ebp
+0x140CDEC20 | cjmp     | jnz 0x140cdec39
+0x140CDF3DD | mov      | mov rbp, qword [rsp+0x48]
+0x140CDF3E2 | mov      | mov rax, rbx
+0x140CDF3E5 | mov      | mov rbx, qword [rsp+0x40]
+0x140CDF3EA | mov      | mov rdi, qword [rsp+0x50]
+0x140CDF3EF | add      | add rsp, 0x30
+0x140CDF3F3 | pop      | pop rsi
+0x140CDF3F4 | ret      | ret
+0x140CDF3B2 | acmp     | test bpl, 0x01
+0x140CDF3B6 | cjmp     | jz 0x140cdf3dd
+0x140CDEB8D | ircall   | call qword [rip+0x7701e05]
+0x140CDEB93 | trap     | int3
+0x140CDEB94 | trap     | int3
+0x140CDEB95 | trap     | int3
+0x140CDEB96 | trap     | int3
+0x140CDEB97 | trap     | int3
+0x140CDEB98 | trap     | int3
+0x140CDEB99 | trap     | int3
+0x140CDEB9A | trap     | int3
+0x140CDEB9B | trap     | int3
+0x140CDEB9C | trap     | int3
+0x140CDEB9D | trap     | int3
+0x140CDEB9E | trap     | int3
+0x140CDEB9F | trap     | int3
+
+DIRECT CALLS:
+0x140CDF3A5 -> 0x140CDD410 | call 0x140cdd410
+
+INDIRECT CALLS:
+0x140CDF310 | call qword [rip+0x7701682]
+0x140CDEC00 | call qword [rip+0x7700a72]
+0x140CDF383 | call qword [rip+0x770160f]
+0x140CDEB8D | call qword [rip+0x7701e05]
+
+INDIRECT JUMPS:
+
+CONDITIONAL BRANCHES:
+0x140CDEBA3 -> 0x140CDF2FE | fail=0x140CDEBA9 | jz 0x140cdf2fe
+0x140CDEBEE -> 0x140CDF310 | fail=0x140CDEBF4 | jnz 0x140cdf310
+0x140CDF32C -> 0x140CDF343 | fail=0x140CDF32E | jnz 0x140cdf343
+0x140CDEBFE -> 0x140CDEC5D | fail=0x140CDEC00 | jz 0x140cdec5d
+0x140CDF381 -> 0x140CDF38A | fail=0x140CDF383 | jz 0x140cdf38a
+0x140CDEC64 -> 0x140CDF310 | fail=0x140CDEC6A | jb 0x140cdf310
+0x140CDEC18 -> 0x140CDEC2A | fail=0x140CDEC1A | jz 0x140cdec2a
+0x140CDF3B0 -> 0x140CDF3DD | fail=0x140CDF3B2 | jz 0x140cdf3dd
+0x140CDE7B8 -> 0x140CDEB8D | fail=0x140CDE7BE | jnz 0x140cdeb8d
+0x140CDEC78 -> 0x140CDF310 | fail=0x140CDEC7E | jz 0x140cdf310
+0x140CDEC37 -> 0x140CDEC4D | fail=0x140CDEC39 | jz 0x140cdec4d
+0x140CDEC20 -> 0x140CDEC39 | fail=0x140CDEC22 | jnz 0x140cdec39
+0x140CDF3B6 -> 0x140CDF3DD | fail=0x140CDF3B8 | jz 0x140cdf3dd
+
+DIRECT CALL TARGETS:
+0x140CDD410
+
+====================================================================================================
+DISPATCHER TRACK: FORWARD_CALLEE_07 @ 0x140CDF400
+====================================================================================================
+STATS:
+{
+  "blocks": 18,
+  "instructions": 50,
+  "direct_calls": 0,
+  "indirect_calls": 0,
+  "indirect_jumps": 0,
+  "conditional_branches": 10,
+  "direct_jumps": 6,
+  "returns": 1,
+  "elapsed": 0.08
+}
+WARNINGS:
+Block limit
+
+INSTRUCTIONS:
+0x140CDF400 | acmp     | test rcx, rcx
+0x140CDF403 | cjmp     | jz 0x140cdf4a9
+0x140CDF4A9 | xor      | xor eax, eax
+0x140CDF4AB | ret      | ret
+0x140CDF409 | mov      | mov r10, qword [rip+0x9781620]
+0x140CDF410 | acmp     | test cl, 0x07
+0x140CDF413 | cjmp     | jz 0x140cdf41c
+0x140CDF41C | cmp      | cmp rcx, r10
+0x140CDF41F | cjmp     | jnb 0x140cdf428
+0x140CDF415 | xor      | xor eax, eax
+0x140CDF417 | jmp      | jmp 0x140cdf4ab
+0x140CDF428 | lea      | lea r9, qword [rcx-0x10]
+0x140CDF42C | mov      | mov rdx, qword [r9+0x08]
+0x140CDF430 | mov      | mov r8, rdx
+0x140CDF433 | and      | and r8d, 0x03
+0x140CDF437 | cmp      | cmp r8, 0x01
+0x140CDF43B | cjmp     | jz 0x140cdf4a5
+0x140CDF421 | xor      | xor eax, eax
+0x140CDF423 | jmp      | jmp 0x140cdf4ab
+0x140CDF4A5 | xor      | xor eax, eax
+0x140CDF4A7 | jmp      | jmp 0x140cdf4ab
+0x140CDF43D | acmp     | test dl, 0x04
+0x140CDF440 | cjmp     | jnz 0x140cdf4a5
+0x140CDF442 | and      | and rdx, 0xfffffffffffffff8
+0x140CDF446 | mov      | mov ecx, 0x10
+0x140CDF44B | mov      | mov eax, 0x18
+0x140CDF450 | acmp     | test r8, r8
+0x140CDF453 | cmov     | cmovz ecx, eax
+0x140CDF456 | mov      | mov rax, rdx
+0x140CDF459 | sub      | sub rax, rcx
+0x140CDF45C | cmp      | cmp rax, qword [rip+0x9781ecd]
+0x140CDF463 | cjmp     | jbe 0x140cdf469
+0x140CDF469 | acmp     | test r8, r8
+0x140CDF46C | cjmp     | jz 0x140cdf47e
+0x140CDF465 | xor      | xor eax, eax
+0x140CDF467 | jmp      | jmp 0x140cdf4ab
+0x140CDF47E | mov      | mov rax, qword [rip+0x978151b]
+0x140CDF485 | xor      | xor rax, qword [rdx+r9*1]
+0x140CDF489 | acmp     | test al, 0x07
+0x140CDF48B | cjmp     | jnz 0x140cdf4a1
+0x140CDF46E | mov      | movzx eax, byte [rdx+r9*1+0x08]
+0x140CDF474 | and      | and al, 0x05
+0x140CDF476 | cmp      | cmp al, 0x01
+0x140CDF478 | cjmp     | jz 0x140cdf47e
+0x140CDF4A1 | xor      | xor eax, eax
+0x140CDF4A3 | jmp      | jmp 0x140cdf4ab
+0x140CDF48D | cmp      | cmp rax, r10
+0x140CDF490 | cjmp     | jb 0x140cdf4a1
+0x140CDF47A | xor      | xor eax, eax
+0x140CDF47C | jmp      | jmp 0x140cdf4ab
+
+DIRECT CALLS:
+
+INDIRECT CALLS:
+
+INDIRECT JUMPS:
+
+CONDITIONAL BRANCHES:
+0x140CDF403 -> 0x140CDF4A9 | fail=0x140CDF409 | jz 0x140cdf4a9
+0x140CDF413 -> 0x140CDF41C | fail=0x140CDF415 | jz 0x140cdf41c
+0x140CDF41F -> 0x140CDF428 | fail=0x140CDF421 | jnb 0x140cdf428
+0x140CDF43B -> 0x140CDF4A5 | fail=0x140CDF43D | jz 0x140cdf4a5
+0x140CDF440 -> 0x140CDF4A5 | fail=0x140CDF442 | jnz 0x140cdf4a5
+0x140CDF463 -> 0x140CDF469 | fail=0x140CDF465 | jbe 0x140cdf469
+0x140CDF46C -> 0x140CDF47E | fail=0x140CDF46E | jz 0x140cdf47e
+0x140CDF48B -> 0x140CDF4A1 | fail=0x140CDF48D | jnz 0x140cdf4a1
+0x140CDF478 -> 0x140CDF47E | fail=0x140CDF47A | jz 0x140cdf47e
+0x140CDF490 -> 0x140CDF4A1 | fail=0x140CDF492 | jb 0x140cdf4a1
+
+DIRECT CALL TARGETS:
+
+====================================================================================================
+DISPATCHER TRACK: FORWARD_CALLEE_08 @ 0x140CDF4B0
+====================================================================================================
+STATS:
+{
+  "blocks": 18,
+  "instructions": 122,
+  "direct_calls": 3,
+  "indirect_calls": 5,
+  "indirect_jumps": 0,
+  "conditional_branches": 10,
+  "direct_jumps": 4,
+  "returns": 2,
+  "elapsed": 0.17
+}
+WARNINGS:
+Block limit
+
+INSTRUCTIONS:
+0x140CDF4B0 | mov      | mov qword [rsp+0x18], rbx
+0x140CDF4B5 | rpush    | push rdi
+0x140CDF4B6 | sub      | sub rsp, 0x30
+0x140CDF4BA | mov      | mov rdi, qword [rip+0x978156f]
+0x140CDF4C1 | mov      | mov rbx, rcx
+0x140CDF4C4 | acmp     | test cl, 0x07
+0x140CDF4C7 | cjmp     | jz 0x140cdf4f0
+0x140CDF4F0 | cmp      | cmp rbx, rdi
+0x140CDF4F3 | cjmp     | jnb 0x140cdf51f
+0x140CDF4C9 | mov      | mov ecx, 0x01
+0x140CDF4CE | ircall   | call qword [rip+0x7701534]
+0x140CDF4D4 | mov      | mov r8, rbx
+0x140CDF4D7 | lea      | lea rdx, qword [rip+0x80e76fa]
+0x140CDF4DE | mov      | mov rcx, rax
+0x140CDF4E1 | mov      | mov rbx, qword [rsp+0x50]
+0x140CDF4E6 | add      | add rsp, 0x30
+0x140CDF4EA | pop      | pop rdi
+0x140CDF4EB | jmp      | jmp 0x1407ff340
+0x140CDF51F | mov      | mov qword [rsp+0x40], rbp
+0x140CDF524 | mov      | mov ebp, 0x00
+0x140CDF529 | mov      | mov qword [rsp+0x48], rsi
+0x140CDF52E | lea      | lea rsi, qword [rcx-0x10]
+0x140CDF532 | mov      | mov rcx, qword [rcx-0x08]
+0x140CDF536 | mov      | mov rdx, rcx
+0x140CDF539 | and      | and edx, 0x03
+0x140CDF53C | cmov     | setz bpl
+0x140CDF540 | cmp      | cmp rdx, 0x01
+0x140CDF544 | cjmp     | jnz 0x140cdf592
+0x140CDF4F5 | mov      | mov ecx, 0x01
+0x140CDF4FA | ircall   | call qword [rip+0x7701508]
+0x140CDF500 | mov      | mov r9, rdi
+0x140CDF503 | lea      | lea rdx, qword [rip+0x80e7766]
+0x140CDF50A | mov      | mov rcx, rax
+0x140CDF50D | mov      | mov r8, rbx
+0x140CDF510 | mov      | mov rbx, qword [rsp+0x50]
+0x140CDF515 | add      | add rsp, 0x30
+0x140CDF519 | pop      | pop rdi
+0x140CDF51A | jmp      | jmp 0x1407ff340
+0x1407FF340 | mov      | mov qword [rsp+0x10], rdx
+0x1407FF345 | mov      | mov qword [rsp+0x18], r8
+0x1407FF34A | mov      | mov qword [rsp+0x20], r9
+0x1407FF34F | rpush    | push rbx
+0x1407FF350 | rpush    | push rsi
+0x1407FF351 | rpush    | push rdi
+0x1407FF352 | sub      | sub rsp, 0x30
+0x1407FF356 | mov      | mov rdi, rdx
+0x1407FF359 | lea      | lea rsi, qword [rsp+0x60]
+0x1407FF35E | mov      | mov rbx, rcx
+0x1407FF361 | call     | call 0x14053a350
+0x1407FF366 | xor      | xor r9d, r9d
+0x1407FF369 | mov      | mov qword [rsp+0x20], rsi
+0x1407FF36E | mov      | mov r8, rdi
+0x1407FF371 | mov      | mov rdx, rbx
+0x1407FF374 | mov      | mov rcx, qword [rax]
+0x1407FF377 | ircall   | call qword [rip+0x7be16a3]
+0x1407FF37D | add      | add rsp, 0x30
+0x1407FF381 | pop      | pop rdi
+0x1407FF382 | pop      | pop rsi
+0x1407FF383 | pop      | pop rbx
+0x1407FF384 | ret      | ret
+0x140CDF592 | mov      | movzx eax, cl
+0x140CDF595 | xor      | xor r8b, r8b
+0x140CDF598 | shr      | shr al, 0x02
+0x140CDF59B | and      | and al, 0x01
+0x140CDF59D | cjmp     | jnz 0x140cdf552
+0x140CDF546 | shr      | shr cl, 0x02
+0x140CDF549 | mov      | movzx r8d, dl
+0x140CDF54D | and      | and cl, dl
+0x140CDF54F | mov      | movzx eax, cl
+0x140CDF552 | mov      | mov ecx, 0x01
+0x140CDF557 | mov      | movzx ebx, al
+0x140CDF55A | mov      | movzx edi, r8b
+0x140CDF55E | ircall   | call qword [rip+0x77014a4]
+0x140CDF564 | mov      | mov r9d, edi
+0x140CDF567 | mov      | mov dword [rsp+0x20], ebx
+0x140CDF56B | mov      | mov rcx, rax
+0x140CDF56E | lea      | lea rdx, qword [rip+0x80e7723]
+0x140CDF575 | mov      | mov r8, rsi
+0x140CDF578 | call     | call 0x1407ff340
+0x140CDF57D | mov      | mov rbp, qword [rsp+0x40]
+0x140CDF582 | mov      | mov rsi, qword [rsp+0x48]
+0x140CDF587 | mov      | mov rbx, qword [rsp+0x50]
+0x140CDF58C | add      | add rsp, 0x30
+0x140CDF590 | pop      | pop rdi
+0x140CDF591 | ret      | ret
+0x140CDF59F | and      | and rcx, 0xfffffffffffffff8
+0x140CDF5A3 | mov      | mov eax, 0x10
+0x140CDF5A8 | acmp     | test rdx, rdx
+0x140CDF5AB | mov      | mov r8d, 0x18
+0x140CDF5B1 | mov      | mov rbx, rcx
+0x140CDF5B4 | cmov     | cmovz eax, r8d
+0x140CDF5B8 | sub      | sub rbx, rax
+0x140CDF5BB | cmp      | cmp rbx, qword [rip+0x9781d6e]
+0x140CDF5C2 | cjmp     | jbe 0x140cdf5ea
+0x140CDF5EA | mov      | mov rax, qword [rcx+rsi*1+0x08]
+0x140CDF5EF | lea      | lea r8, qword [rcx+rsi*1]
+0x140CDF5F3 | mov      | movzx ecx, al
+0x140CDF5F6 | shr      | shr cl, 0x02
+0x140CDF5F9 | and      | and cl, 0x01
+0x140CDF5FC | acmp     | test al, 0x01
+0x140CDF5FE | cjmp     | jz 0x140cdf608
+0x140CDF5C4 | mov      | mov ecx, 0x01
+0x140CDF5C9 | ircall   | call qword [rip+0x7701439]
+0x140CDF5CF | mov      | mov r9d, dword [rip+0x9781d5a]
+0x140CDF5D6 | lea      | lea rdx, qword [rip+0x80e7613]
+0x140CDF5DD | mov      | mov rcx, rax
+0x140CDF5E0 | mov      | mov r8d, ebx
+0x140CDF5E3 | call     | call 0x1407ff340
+0x140CDF5E8 | jmp      | jmp 0x140cdf57d
+0x140CDF608 | mov      | mov al, 0x01
+0x140CDF60A | acmp     | test rdx, rdx
+0x140CDF60D | cjmp     | jz 0x140cdf642
+0x140CDF600 | acmp     | test cl, cl
+0x140CDF602 | cjmp     | jnz 0x140cdf608
+0x140CDF642 | mov      | mov rbx, qword [rip+0x9781357]
+0x140CDF649 | xor      | xor rbx, qword [r8]
+0x140CDF64C | acmp     | test bl, 0x07
+0x140CDF64F | cjmp     | jnz 0x140cdf65a
+0x140CDF60F | acmp     | test al, al
+0x140CDF611 | cjmp     | jz 0x140cdf642
+0x140CDF604 | xor      | xor al, al
+0x140CDF606 | jmp      | jmp 0x140cdf60a
+
+DIRECT CALLS:
+0x1407FF361 -> 0x14053A350 | call 0x14053a350
+0x140CDF578 -> 0x1407FF340 | call 0x1407ff340
+0x140CDF5E3 -> 0x1407FF340 | call 0x1407ff340
+
+INDIRECT CALLS:
+0x140CDF4CE | call qword [rip+0x7701534]
+0x140CDF4FA | call qword [rip+0x7701508]
+0x1407FF377 | call qword [rip+0x7be16a3]
+0x140CDF55E | call qword [rip+0x77014a4]
+0x140CDF5C9 | call qword [rip+0x7701439]
+
+INDIRECT JUMPS:
+
+CONDITIONAL BRANCHES:
+0x140CDF4C7 -> 0x140CDF4F0 | fail=0x140CDF4C9 | jz 0x140cdf4f0
+0x140CDF4F3 -> 0x140CDF51F | fail=0x140CDF4F5 | jnb 0x140cdf51f
+0x140CDF544 -> 0x140CDF592 | fail=0x140CDF546 | jnz 0x140cdf592
+0x140CDF59D -> 0x140CDF552 | fail=0x140CDF59F | jnz 0x140cdf552
+0x140CDF5C2 -> 0x140CDF5EA | fail=0x140CDF5C4 | jbe 0x140cdf5ea
+0x140CDF5FE -> 0x140CDF608 | fail=0x140CDF600 | jz 0x140cdf608
+0x140CDF60D -> 0x140CDF642 | fail=0x140CDF60F | jz 0x140cdf642
+0x140CDF602 -> 0x140CDF608 | fail=0x140CDF604 | jnz 0x140cdf608
+0x140CDF64F -> 0x140CDF65A | fail=0x140CDF651 | jnz 0x140cdf65a
+0x140CDF611 -> 0x140CDF642 | fail=0x140CDF613 | jz 0x140cdf642
+
+DIRECT CALL TARGETS:
+0x14053A350
+0x1407FF340
+
+====================================================================================================
+DISPATCHER TRACK: FORWARD_CALLEE_09 @ 0x140CDFAD0
+====================================================================================================
+STATS:
+{
+  "blocks": 12,
+  "instructions": 66,
+  "direct_calls": 2,
+  "indirect_calls": 2,
+  "indirect_jumps": 0,
+  "conditional_branches": 5,
+  "direct_jumps": 2,
+  "returns": 2,
+  "elapsed": 0.11
+}
+
+INSTRUCTIONS:
+0x140CDFAD0 | rpush    | push rbx
+0x140CDFAD2 | sub      | sub rsp, 0x20
+0x140CDFAD6 | mov      | mov rbx, r9
+0x140CDFAD9 | mov      | mov r9, qword [rsp+0x50]
+0x140CDFADE | mov      | mov rax, r9
+0x140CDFAE1 | shr      | shr rax, 0x04
+0x140CDFAE5 | null     | bsr r8d, eax
+0x140CDFAE9 | mov      | mov eax, 0x01
+0x140CDFAEE | lea      | lea ecx, qword [r8+0x04]
+0x140CDFAF2 | shl      | shl eax, cl
+0x140CDFAF4 | mov      | mov ecx, eax
+0x140CDFAF6 | lea      | lea eax, qword [r8+r8*1]
+0x140CDFAFA | cmp      | cmp rcx, r9
+0x140CDFAFD | lea      | lea r8, qword [rdx+rax*8]
+0x140CDFB01 | cmov     | cmovnz r9, rcx
+0x140CDFB05 | cmp      | cmp rbx, qword [r8+0x20]
+0x140CDFB09 | cjmp     | jnz 0x140cdfb2f
+0x140CDFB2F | mov      | mov eax, dword [rsp+0x58]
+0x140CDFB33 | add      | inc dword [rdx+0x0c]
+0x140CDFB36 | mov      | mov dword [rbx], eax
+0x140CDFB38 | mov      | mov eax, dword [rdx+0x0c]
+0x140CDFB3B | mov      | mov dword [rbx+0x04], eax
+0x140CDFB3E | mov      | mov eax, r9d
+0x140CDFB41 | mov      | mov qword [rbx+0x08], rax
+0x140CDFB45 | mov      | mov rax, qword [r8+0x20]
+0x140CDFB49 | mov      | mov qword [rbx+0x10], rax
+0x140CDFB4D | mov      | mov qword [rbx+0x18], 0x00
+0x140CDFB55 | acmp     | test rax, rax
+0x140CDFB58 | cjmp     | jz 0x140cdfb60
+0x140CDFB0B | mov      | mov ecx, 0x02
+0x140CDFB10 | ircall   | call qword [rip+0x7700ef2]
+0x140CDFB16 | mov      | mov r8, rbx
+0x140CDFB19 | lea      | lea rdx, qword [rip+0x80e7320]
+0x140CDFB20 | mov      | mov rcx, rax
+0x140CDFB23 | call     | call 0x1407ff340
+0x140CDFB28 | ircall   | call qword [rip+0x7700e6a]
+0x140CDFB2E | trap     | int3
+0x140CDFB60 | mov      | mov qword [r8+0x28], rbx
+0x140CDFB64 | mov      | mov qword [r8+0x20], rbx
+0x140CDFB68 | add      | add qword [rdx+0x18], r9
+0x140CDFB6C | cmp      | cmp qword [rdx+0x18], 0x100000
+0x140CDFB74 | cjmp     | jb 0x140cdfb80
+0x140CDFB5A | mov      | mov qword [rax+0x18], rbx
+0x140CDFB5E | jmp      | jmp 0x140cdfb64
+0x140CDFB80 | add      | add rsp, 0x20
+0x140CDFB84 | pop      | pop rbx
+0x140CDFB85 | ret      | ret
+0x140CDFB76 | add      | add rsp, 0x20
+0x140CDFB7A | pop      | pop rbx
+0x140CDFB7B | jmp      | jmp 0x140cdfa90
+0x140CDFA90 | mov      | mov qword [rsp+0x08], rbx
+0x140CDFA95 | rpush    | push rdi
+0x140CDFA96 | sub      | sub rsp, 0x20
+0x140CDFA9A | mov      | mov rdi, rdx
+0x140CDFA9D | mov      | mov ebx, 0x80
+0x140CDFAA2 | cmp      | cmp qword [rdi+0x18], 0x100000
+0x140CDFAAA | cjmp     | jb 0x140cdfabb
+0x140CDFABB | mov      | mov rbx, qword [rsp+0x30]
+0x140CDFAC0 | add      | add rsp, 0x20
+0x140CDFAC4 | pop      | pop rdi
+0x140CDFAC5 | ret      | ret
+0x140CDFAAC | mov      | mov r8d, ebx
+0x140CDFAAF | mov      | mov rdx, rdi
+0x140CDFAB2 | call     | call 0x140cdf690
+0x140CDFAB7 | shr      | shr ebx, 0x01
+0x140CDFAB9 | cjmp     | jnz 0x140cdfaa2
+
+DIRECT CALLS:
+0x140CDFB23 -> 0x1407FF340 | call 0x1407ff340
+0x140CDFAB2 -> 0x140CDF690 | call 0x140cdf690
+
+INDIRECT CALLS:
+0x140CDFB10 | call qword [rip+0x7700ef2]
+0x140CDFB28 | call qword [rip+0x7700e6a]
+
+INDIRECT JUMPS:
+
+CONDITIONAL BRANCHES:
+0x140CDFB09 -> 0x140CDFB2F | fail=0x140CDFB0B | jnz 0x140cdfb2f
+0x140CDFB58 -> 0x140CDFB60 | fail=0x140CDFB5A | jz 0x140cdfb60
+0x140CDFB74 -> 0x140CDFB80 | fail=0x140CDFB76 | jb 0x140cdfb80
+0x140CDFAAA -> 0x140CDFABB | fail=0x140CDFAAC | jb 0x140cdfabb
+0x140CDFAB9 -> 0x140CDFAA2 | fail=0x140CDFABB | jnz 0x140cdfaa2
+
+DIRECT CALL TARGETS:
+0x1407FF340
+0x140CDF690
+
+====================================================================================================
+DISPATCHER TRACK: FORWARD_CALLEE_10 @ 0x140CE03D0
+====================================================================================================
+STATS:
+{
+  "blocks": 18,
+  "instructions": 74,
+  "direct_calls": 1,
+  "indirect_calls": 3,
+  "indirect_jumps": 0,
+  "conditional_branches": 9,
+  "direct_jumps": 3,
+  "returns": 2,
+  "elapsed": 0.12
+}
+WARNINGS:
+Block limit
+
+INSTRUCTIONS:
+0x140CE03D0 | cmp      | cmp dword [rip+0x97806c1], 0x00
+0x140CE03D7 | lea      | lea rax, qword [rip+0x9780662]
+0x140CE03DE | mov      | mov qword [rcx], rax
+0x140CE03E1 | cjmp     | jnz 0x140ce03f3
+0x140CE03F3 | ret      | ret
+0x140CE03E3 | xor      | xor edx, edx
+0x140CE03E5 | mov      | mov r8d, 0xffffffff
+0x140CE03EB | mov      | mov rcx, rax
+0x140CE03EE | jmp      | jmp 0x140cdfb90
+0x140CDFB90 | rpush    | push rbx
+0x140CDFB92 | rpush    | push rsi
+0x140CDFB93 | rpush    | push rdi
+0x140CDFB94 | rpush    | push r12
+0x140CDFB96 | rpush    | push r15
+0x140CDFB98 | sub      | sub rsp, 0x20
+0x140CDFB9C | mov      | mov rax, qword [rip+0x9780dfd]
+0x140CDFBA3 | mov      | mov r15d, r8d
+0x140CDFBA6 | mov      | mov qword [rsp+0x58], rbp
+0x140CDFBAB | mov      | mov r12, rdx
+0x140CDFBAE | mov      | mov rsi, rcx
+0x140CDFBB1 | acmp     | test rax, rax
+0x140CDFBB4 | cjmp     | jnz 0x140cdfbbb
+0x140CDFBBB | ircall   | call qword [rip+0x76ffab7]
+0x140CDFBC1 | xor      | xor ebx, ebx
+0x140CDFBC3 | mov      | mov ebp, eax
+0x140CDFBC5 | mov      | mov edi, ebx
+0x140CDFBC7 | nop      | nop word [rax+rax*1], ax
+0x140CDFBD0 | mov      | mov ecx, dword [rip+0x9780e0a]
+0x140CDFBD6 | acmp     | test ecx, ecx
+0x140CDFBD8 | cjmp     | jz 0x140cdfbec
+0x140CDFBB6 | call     | call 0x140cdb9d0
+0x140CDFBEC | mov      | mov eax, 0x01
+0x140CDFBF1 | mov      | xchg dword [rip+0x9780de9], eax
+0x140CDFBF7 | acmp     | test eax, eax
+0x140CDFBF9 | cjmp     | jz 0x140cdfc0f
+0x140CDFBDA | cmp      | cmp dword [rip+0x9780e48], ebp
+0x140CDFBE0 | cjmp     | jnz 0x140cdfbfb
+0x140CDFC0F | mov      | mov dword [rip+0x9780e13], ebp
+0x140CDFC15 | mov      | mov eax, 0x01
+0x140CDFC1A | mov      | mov qword [rsp+0x60], r14
+0x140CDFC1F | mov      | mov rbp, qword [rsp+0x58]
+0x140CDFC24 | mov      | mov dword [rip+0x9780dfa], eax
+0x140CDFC2A | cmp      | cmp dword [rsi+0x58], ebx
+0x140CDFC2D | cjmp     | jnz 0x140cdfc77
+0x140CDFBFB | add      | inc edi
+0x140CDFBFD | acmp     | test dil, 0x3f
+0x140CDFC01 | cjmp     | jnz 0x140cdfbd0
+0x140CDFBE2 | mov      | mov eax, dword [rip+0x9780e3c]
+0x140CDFBE8 | add      | inc eax
+0x140CDFBEA | jmp      | jmp 0x140cdfc1a
+0x140CDFC77 | add      | add eax, 0xffffffff
+0x140CDFC7A | mov      | mov dword [rip+0x9780da4], eax
+0x140CDFC80 | cjmp     | jnz 0x140cdfc8e
+0x140CDFC2F | mov      | mov qword [rsi+0x44], rbx
+0x140CDFC33 | mov      | mov dword [rsi], ebx
+0x140CDFC35 | ircall   | call qword [rip+0x76ffbc5]
+0x140CDFC3B | mov      | mov dword [rsi+0x860], eax
+0x140CDFC41 | cmp      | cmp eax, 0xffffffff
+0x140CDFC44 | cjmp     | jz 0x140cdfca4
+0x140CDFC03 | xor      | xor edx, edx
+0x140CDFC05 | xor      | xor ecx, ecx
+0x140CDFC07 | ircall   | call qword [rip+0x76ffb0b]
+0x140CDFC0D | jmp      | jmp 0x140cdfbd0
+0x140CDFC8E | mov      | mov eax, 0x01
+0x140CDFC93 | mov      | mov r14, qword [rsp+0x60]
+0x140CDFC98 | add      | add rsp, 0x20
+0x140CDFC9C | pop      | pop r15
+0x140CDFC9E | pop      | pop r12
+0x140CDFCA0 | pop      | pop rdi
+0x140CDFCA1 | pop      | pop rsi
+0x140CDFCA2 | pop      | pop rbx
+0x140CDFCA3 | ret      | ret
+0x140CDFC82 | mov      | mov dword [rip+0x9780da0], ebx
+0x140CDFC88 | mov      | xchg dword [rip+0x9780d52], ebx
+
+DIRECT CALLS:
+0x140CDFBB6 -> 0x140CDB9D0 | call 0x140cdb9d0
+
+INDIRECT CALLS:
+0x140CDFBBB | call qword [rip+0x76ffab7]
+0x140CDFC35 | call qword [rip+0x76ffbc5]
+0x140CDFC07 | call qword [rip+0x76ffb0b]
+
+INDIRECT JUMPS:
+
+CONDITIONAL BRANCHES:
+0x140CE03E1 -> 0x140CE03F3 | fail=0x140CE03E3 | jnz 0x140ce03f3
+0x140CDFBB4 -> 0x140CDFBBB | fail=0x140CDFBB6 | jnz 0x140cdfbbb
+0x140CDFBD8 -> 0x140CDFBEC | fail=0x140CDFBDA | jz 0x140cdfbec
+0x140CDFBF9 -> 0x140CDFC0F | fail=0x140CDFBFB | jz 0x140cdfc0f
+0x140CDFBE0 -> 0x140CDFBFB | fail=0x140CDFBE2 | jnz 0x140cdfbfb
+0x140CDFC2D -> 0x140CDFC77 | fail=0x140CDFC2F | jnz 0x140cdfc77
+0x140CDFC01 -> 0x140CDFBD0 | fail=0x140CDFC03 | jnz 0x140cdfbd0
+0x140CDFC80 -> 0x140CDFC8E | fail=0x140CDFC82 | jnz 0x140cdfc8e
+0x140CDFC44 -> 0x140CDFCA4 | fail=0x140CDFC46 | jz 0x140cdfca4
+
+DIRECT CALL TARGETS:
+0x140CDB9D0
+
+====================================================================================================
+TRACK B - FILE API IMPORT ANALYSIS
+====================================================================================================
+Total imports parsed: 0
+Relevant imports: 0
+
+====================================================================================================
+FILE API IAT REFERENCE SCAN
+====================================================================================================
+.text VA: 0x140001000
+.text file offset: 0x600
+.text size: 0x72C0A00
+Imports: 0
+Chunks: 29
+[SCAN] chunk 1/29 (4194304 bytes)
+[SCAN] chunk 2/29 (4194304 bytes)
+[SCAN] chunk 3/29 (4194304 bytes)
+[SCAN] chunk 4/29 (4194304 bytes)
+[SCAN] chunk 5/29 (4194304 bytes)
+[SCAN] chunk 6/29 (4194304 bytes)
+[SCAN] chunk 7/29 (4194304 bytes)
+[SCAN] chunk 8/29 (4194304 bytes)
+[SCAN] chunk 9/29 (4194304 bytes)
+[SCAN] chunk 10/29 (4194304 bytes)
+[SCAN] chunk 11/29 (4194304 bytes)
+[SCAN] chunk 12/29 (4194304 bytes)
+[SCAN] chunk 13/29 (4194304 bytes)
+[SCAN] chunk 14/29 (4194304 bytes)
+[SCAN] chunk 15/29 (4194304 bytes)
+[SCAN] chunk 16/29 (4194304 bytes)
+[SCAN] chunk 17/29 (4194304 bytes)
+[SCAN] chunk 18/29 (4194304 bytes)
+[SCAN] chunk 19/29 (4194304 bytes)
+[SCAN] chunk 20/29 (4194304 bytes)
+[SCAN] chunk 21/29 (4194304 bytes)
+[SCAN] chunk 22/29 (4194304 bytes)
+[SCAN] chunk 23/29 (4194304 bytes)
+[SCAN] chunk 24/29 (4194304 bytes)
+[SCAN] chunk 25/29 (4194304 bytes)
+[SCAN] chunk 26/29 (4194304 bytes)
+[SCAN] chunk 27/29 (4194304 bytes)
+[SCAN] chunk 28/29 (4194304 bytes)
+[SCAN] chunk 29/29 (2886144 bytes)
+
+IAT REFERENCE RESULTS: 0
+
+====================================================================================================
+FILE API CALLERS AND OWNER FUNCTIONS
+====================================================================================================
+
+====================================================================================================
+TRACK B - REVERSE CALLER CHAIN
+====================================================================================================
+Initial file API owner functions: 0
+[!] No owner functions were mapped. Check imports, .pdata and IAT scan coverage.
+
+====================================================================================================
+CROSS TRACK CORRELATION
+====================================================================================================
+Dispatcher-related addresses: 34
+File-related addresses: 0
+Common addresses: 0
+
+====================================================================================================
+FILE API SUMMARY
+====================================================================================================
+
+====================================================================================================
+FINAL SUMMARY
+====================================================================================================
+Run time: 2026-12-04 19:14:58
+Elapsed seconds: 181.53
+Dispatcher targets analyzed: 18
+Dispatcher decoded instructions: 1330
+Relevant imported APIs: 0
+IAT references discovered: 0
+File API owner functions: 0
+Reverse caller records: 0
+Cross-track common addresses: 0
+
+====================================================================================================
+ANALYSIS LIMITATIONS
+====================================================================================================
+1. Static analysis only; no runtime tracing.
+2. IAT scan currently targets FF 15 and FF 25 RIP-relative references.
+3. Calls through loaded registers or function pointers may not be found by the raw IAT scan.
+4. Direct E8 call scan may include false positives; instruction verification is enabled.
+5. .pdata does not necessarily describe every code fragment or dynamically generated function.
+6. Reverse graph follows direct E8 calls only. Indirect caller relationships require additional analysis.
+7. A function using file APIs is not automatically a CAS or Asset Loader.
+8. Missing references do not prove that an API is unused.
+
+[+] COMPLETE.
+[+] All output stored in:
+E:\sedf\ue5scripts\stestredlog\log.txt
