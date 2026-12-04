@@ -1,134 +1,55 @@
 BATTLEFIELD 6 - MERGED ANALYSIS
 ================================================================================
-Generated: 2026-12-04T18:52:42.187836
-Total discovered files: 4
+Generated: 2026-12-04T18:57:17.511594
+Total discovered files: 3
 ================================================================================
 
 
 
 ################################################################################
-FILE 1/4
-NAME: binary_info.json
-PATH: BF6_DISPATCHER_15_TARGETS\binary_info.json
-SIZE: 1,174 bytes
-################################################################################
-
-{
-  "core": {
-    "file": "D:\\SteamLibrary\\steamapps\\common\\Battlefield 6\\bf6.exe",
-    "fd": 3,
-    "size": 199434088,
-    "humansz": "190.2M",
-    "iorw": false,
-    "mode": "r-x",
-    "block": 256,
-    "format": "pe64"
-  },
-  "bin": {
-    "arch": "x86",
-    "baddr": 5368709120,
-    "binsz": 199434088,
-    "bintype": "pe",
-    "bits": 64,
-    "class": "PE32+",
-    "cmp.csum": "0x0be3584b",
-    "compiled": "Wed Nov 18 08:41:32 2026 UTC+3:30",
-    "compiler": "Linker 14.41",
-    "dbg_file": "D:\\dev\\TnT\\Local\\Bin\\BattlefieldGame\\Win64\\retail\\BattlefieldGame.Main_Win64_retail.pdb",
-    "endian": "LE",
-    "hdr.csum": "0x0be3584b",
-    "guid": "DAC11FE8E12A4C0AAC76FB88EAAB66A42",
-    "laddr": 0,
-    "lang": "msvc",
-    "machine": "AMD 64",
-    "maxopsz": 16,
-    "minopsz": 1,
-    "os": "windows",
-    "overlay": false,
-    "cc": "ms",
-    "pcalign": 1,
-    "subsys": "Windows GUI",
-    "stripped": false,
-    "havecode": true,
-    "va": true,
-    "static": false,
-    "linenum": false,
-    "lsyms": false,
-    "canary": true,
-    "pie": false,
-    "relrocs": false,
-    "nx": true,
-    "signed": true
-  }
-}
-
-
-################################################################################
-FILE 2/4
+FILE 1/3
 NAME: dispatcher_table.csv
-PATH: BF6_DISPATCHER_15_TARGETS\dispatcher_table.csv
-SIZE: 940 bytes
+PATH: BF6_DISPATCHER_TARGET_HUNTER\dispatcher_table.csv
+SIZE: 930 bytes
 ################################################################################
 
-type_value,entry_address,raw_u32,signed_relative_offset,target,executable_section,section
-1,0x140cac2a0,0xcac28e,13288078,0x140cac28e,True,.text
-2,0x140cac2a4,0xcac077,13287543,0x140cac077,True,.text
-3,0x140cac2a8,0xcac28e,13288078,0x140cac28e,True,.text
-4,0x140cac2ac,0xcac0af,13287599,0x140cac0af,True,.text
-5,0x140cac2b0,0xcac107,13287687,0x140cac107,True,.text
-6,0x140cac2b4,0xcac15f,13287775,0x140cac15f,True,.text
-7,0x140cac2b8,0xcac1d8,13287896,0x140cac1d8,True,.text
-8,0x140cac2bc,0xcabfcd,13287373,0x140cabfcd,True,.text
-9,0x140cac2c0,0xcac230,13287984,0x140cac230,True,.text
-10,0x140cac2c4,0xcac239,13287993,0x140cac239,True,.text
-11,0x140cac2c8,0xcabfe3,13287395,0x140cabfe3,True,.text
-12,0x140cac2cc,0xcac265,13288037,0x140cac265,True,.text
-13,0x140cac2d0,0xcac056,13287510,0x140cac056,True,.text
-14,0x140cac2d4,0xcac056,13287510,0x140cac056,True,.text
-15,0x140cac2d8,0xcac256,13288022,0x140cac256,True,.text
+type,entry,raw,relative,target,section,executable
+1,0x140cac2a0,0x00CAC28E,13288078,0x140cac28e,.text,True
+2,0x140cac2a4,0x00CAC077,13287543,0x140cac077,.text,True
+3,0x140cac2a8,0x00CAC28E,13288078,0x140cac28e,.text,True
+4,0x140cac2ac,0x00CAC0AF,13287599,0x140cac0af,.text,True
+5,0x140cac2b0,0x00CAC107,13287687,0x140cac107,.text,True
+6,0x140cac2b4,0x00CAC15F,13287775,0x140cac15f,.text,True
+7,0x140cac2b8,0x00CAC1D8,13287896,0x140cac1d8,.text,True
+8,0x140cac2bc,0x00CABFCD,13287373,0x140cabfcd,.text,True
+9,0x140cac2c0,0x00CAC230,13287984,0x140cac230,.text,True
+10,0x140cac2c4,0x00CAC239,13287993,0x140cac239,.text,True
+11,0x140cac2c8,0x00CABFE3,13287395,0x140cabfe3,.text,True
+12,0x140cac2cc,0x00CAC265,13288037,0x140cac265,.text,True
+13,0x140cac2d0,0x00CAC056,13287510,0x140cac056,.text,True
+14,0x140cac2d4,0x00CAC056,13287510,0x140cac056,.text,True
+15,0x140cac2d8,0x00CAC256,13288022,0x140cac256,.text,True
 
 
 ################################################################################
-FILE 3/4
+FILE 2/3
 NAME: SUMMARY.txt
-PATH: BF6_DISPATCHER_15_TARGETS\SUMMARY.txt
-SIZE: 49,342 bytes
+PATH: BF6_DISPATCHER_TARGET_HUNTER\SUMMARY.txt
+SIZE: 55,872 bytes
 ################################################################################
 
-BF6 DISPATCHER TARGET ANALYSIS
-======================================================================
+BF6 DISPATCHER TARGET HUNTER
+===========================================================================
 
-Executable: D:\SteamLibrary\steamapps\common\Battlefield 6\bf6.exe
-Image Base: 0x140000000
-Table: 0x140cac2a0
-Entries: 15
 
-TABLE TARGETS
-----------------------------------------------------------------------
-Type 01: 0x140cac28e section=.text executable=True
-Type 02: 0x140cac077 section=.text executable=True
-Type 03: 0x140cac28e section=.text executable=True
-Type 04: 0x140cac0af section=.text executable=True
-Type 05: 0x140cac107 section=.text executable=True
-Type 06: 0x140cac15f section=.text executable=True
-Type 07: 0x140cac1d8 section=.text executable=True
-Type 08: 0x140cabfcd section=.text executable=True
-Type 09: 0x140cac230 section=.text executable=True
-Type 10: 0x140cac239 section=.text executable=True
-Type 11: 0x140cabfe3 section=.text executable=True
-Type 12: 0x140cac265 section=.text executable=True
-Type 13: 0x140cac056 section=.text executable=True
-Type 14: 0x140cac056 section=.text executable=True
-Type 15: 0x140cac256 section=.text executable=True
-
-FUNCTION ANALYSIS
-======================================================================
-
-[TYPE_01] 0x140cac28e
+TYPE 01 | 0x140cac28e | SCORE=0 | LOW
 Section: .text
+Hits: {}
 Calls: 
-Branches: 0
-Indicators: []
+
+Indirect calls:
+
+Indirect jumps:
 
 Instructions:
   0x140cac28e: mov rsi, qword [rsp+0x30]
@@ -231,16 +152,37 @@ Instructions:
   0x140cac39e: invalid
   0x140cac39f: invalid
   0x140cac3a0: invalid
+  0x140cac3a1: invalid
+  0x140cac3a2: invalid
+  0x140cac3a3: invalid
+  0x140cac3a4: invalid
+  0x140cac3a5: invalid
+  0x140cac3a6: invalid
+  0x140cac3a7: invalid
+  0x140cac3a8: invalid
+  0x140cac3a9: invalid
+  0x140cac3aa: invalid
+  0x140cac3ab: invalid
+  0x140cac3ac: invalid
+  0x140cac3ad: invalid
+  0x140cac3ae: invalid
+  0x140cac3af: invalid
+  0x140cac3b0: invalid
+  0x140cac3b1: invalid
+  0x140cac3b2: invalid
+  0x140cac3b3: invalid
+  0x140cac3b4: invalid
 
-Nearby strings:
+---------------------------------------------------------------------------
 
-----------------------------------------------------------------------
-
-[TYPE_02] 0x140cac077
+TYPE 02 | 0x140cac077 | SCORE=0 | LOW
 Section: .text
+Hits: {}
 Calls: 
-Branches: 0
-Indicators: []
+
+Indirect calls:
+
+Indirect jumps:
 
 Instructions:
   0x140cac077: mov rdx, rdi
@@ -343,16 +285,37 @@ Instructions:
   0x140cac19e: invalid
   0x140cac19f: invalid
   0x140cac1a0: invalid
+  0x140cac1a1: invalid
+  0x140cac1a2: invalid
+  0x140cac1a3: invalid
+  0x140cac1a4: invalid
+  0x140cac1a5: invalid
+  0x140cac1a6: invalid
+  0x140cac1a7: invalid
+  0x140cac1a8: invalid
+  0x140cac1a9: invalid
+  0x140cac1aa: invalid
+  0x140cac1ab: invalid
+  0x140cac1ac: invalid
+  0x140cac1ad: invalid
+  0x140cac1ae: invalid
+  0x140cac1af: invalid
+  0x140cac1b0: invalid
+  0x140cac1b1: invalid
+  0x140cac1b2: invalid
+  0x140cac1b3: invalid
+  0x140cac1b4: invalid
 
-Nearby strings:
+---------------------------------------------------------------------------
 
-----------------------------------------------------------------------
-
-[TYPE_03] 0x140cac28e
+TYPE 03 | 0x140cac28e | SCORE=0 | LOW
 Section: .text
+Hits: {}
 Calls: 
-Branches: 0
-Indicators: []
+
+Indirect calls:
+
+Indirect jumps:
 
 Instructions:
   0x140cac28e: mov rsi, qword [rsp+0x30]
@@ -455,16 +418,37 @@ Instructions:
   0x140cac39e: invalid
   0x140cac39f: invalid
   0x140cac3a0: invalid
+  0x140cac3a1: invalid
+  0x140cac3a2: invalid
+  0x140cac3a3: invalid
+  0x140cac3a4: invalid
+  0x140cac3a5: invalid
+  0x140cac3a6: invalid
+  0x140cac3a7: invalid
+  0x140cac3a8: invalid
+  0x140cac3a9: invalid
+  0x140cac3aa: invalid
+  0x140cac3ab: invalid
+  0x140cac3ac: invalid
+  0x140cac3ad: invalid
+  0x140cac3ae: invalid
+  0x140cac3af: invalid
+  0x140cac3b0: invalid
+  0x140cac3b1: invalid
+  0x140cac3b2: invalid
+  0x140cac3b3: invalid
+  0x140cac3b4: invalid
 
-Nearby strings:
+---------------------------------------------------------------------------
 
-----------------------------------------------------------------------
-
-[TYPE_04] 0x140cac0af
+TYPE 04 | 0x140cac0af | SCORE=0 | LOW
 Section: .text
+Hits: {}
 Calls: 
-Branches: 0
-Indicators: []
+
+Indirect calls:
+
+Indirect jumps:
 
 Instructions:
   0x140cac0af: cmp byte [rbx+0x720], 0x00
@@ -567,16 +551,37 @@ Instructions:
   0x140cac1d5: invalid
   0x140cac1d6: invalid
   0x140cac1d7: invalid
+  0x140cac1d8: invalid
+  0x140cac1d9: invalid
+  0x140cac1da: invalid
+  0x140cac1db: invalid
+  0x140cac1dc: invalid
+  0x140cac1dd: invalid
+  0x140cac1de: invalid
+  0x140cac1df: invalid
+  0x140cac1e0: invalid
+  0x140cac1e1: invalid
+  0x140cac1e2: invalid
+  0x140cac1e3: invalid
+  0x140cac1e4: invalid
+  0x140cac1e5: invalid
+  0x140cac1e6: invalid
+  0x140cac1e7: invalid
+  0x140cac1e8: invalid
+  0x140cac1e9: invalid
+  0x140cac1ea: invalid
+  0x140cac1eb: invalid
 
-Nearby strings:
+---------------------------------------------------------------------------
 
-----------------------------------------------------------------------
-
-[TYPE_05] 0x140cac107
+TYPE 05 | 0x140cac107 | SCORE=0 | LOW
 Section: .text
+Hits: {}
 Calls: 
-Branches: 0
-Indicators: []
+
+Indirect calls:
+
+Indirect jumps:
 
 Instructions:
   0x140cac107: cmp byte [rbx+0xae0], 0x00
@@ -679,16 +684,37 @@ Instructions:
   0x140cac22f: invalid
   0x140cac230: invalid
   0x140cac231: invalid
+  0x140cac232: invalid
+  0x140cac233: invalid
+  0x140cac234: invalid
+  0x140cac235: invalid
+  0x140cac236: invalid
+  0x140cac237: invalid
+  0x140cac238: invalid
+  0x140cac239: invalid
+  0x140cac23a: invalid
+  0x140cac23b: invalid
+  0x140cac23c: invalid
+  0x140cac23d: invalid
+  0x140cac23e: invalid
+  0x140cac23f: invalid
+  0x140cac240: invalid
+  0x140cac241: invalid
+  0x140cac242: invalid
+  0x140cac243: invalid
+  0x140cac244: invalid
+  0x140cac245: invalid
 
-Nearby strings:
+---------------------------------------------------------------------------
 
-----------------------------------------------------------------------
-
-[TYPE_06] 0x140cac15f
+TYPE 06 | 0x140cac15f | SCORE=0 | LOW
 Section: .text
+Hits: {}
 Calls: 
-Branches: 0
-Indicators: []
+
+Indirect calls:
+
+Indirect jumps:
 
 Instructions:
   0x140cac15f: cmp byte [rbx+0x230], 0x00
@@ -791,16 +817,37 @@ Instructions:
   0x140cac282: invalid
   0x140cac283: invalid
   0x140cac284: invalid
+  0x140cac285: invalid
+  0x140cac286: invalid
+  0x140cac287: invalid
+  0x140cac288: invalid
+  0x140cac289: invalid
+  0x140cac28a: invalid
+  0x140cac28b: invalid
+  0x140cac28c: invalid
+  0x140cac28d: invalid
+  0x140cac28e: invalid
+  0x140cac28f: invalid
+  0x140cac290: invalid
+  0x140cac291: invalid
+  0x140cac292: invalid
+  0x140cac293: invalid
+  0x140cac294: invalid
+  0x140cac295: invalid
+  0x140cac296: invalid
+  0x140cac297: invalid
+  0x140cac298: invalid
 
-Nearby strings:
+---------------------------------------------------------------------------
 
-----------------------------------------------------------------------
-
-[TYPE_07] 0x140cac1d8
+TYPE 07 | 0x140cac1d8 | SCORE=0 | LOW
 Section: .text
+Hits: {}
 Calls: 
-Branches: 0
-Indicators: []
+
+Indirect calls:
+
+Indirect jumps:
 
 Instructions:
   0x140cac1d8: cmp byte [rbx+0x1ca0], 0x00
@@ -903,16 +950,37 @@ Instructions:
   0x140cac2ee: invalid
   0x140cac2ef: invalid
   0x140cac2f0: invalid
+  0x140cac2f1: invalid
+  0x140cac2f2: invalid
+  0x140cac2f3: invalid
+  0x140cac2f4: invalid
+  0x140cac2f5: invalid
+  0x140cac2f6: invalid
+  0x140cac2f7: invalid
+  0x140cac2f8: invalid
+  0x140cac2f9: invalid
+  0x140cac2fa: invalid
+  0x140cac2fb: invalid
+  0x140cac2fc: invalid
+  0x140cac2fd: invalid
+  0x140cac2fe: invalid
+  0x140cac2ff: invalid
+  0x140cac300: invalid
+  0x140cac301: invalid
+  0x140cac302: invalid
+  0x140cac303: invalid
+  0x140cac304: invalid
 
-Nearby strings:
+---------------------------------------------------------------------------
 
-----------------------------------------------------------------------
-
-[TYPE_08] 0x140cabfcd
+TYPE 08 | 0x140cabfcd | SCORE=0 | LOW
 Section: .text
+Hits: {}
 Calls: 
-Branches: 0
-Indicators: []
+
+Indirect calls:
+
+Indirect jumps:
 
 Instructions:
   0x140cabfcd: mov rdx, rdi
@@ -1015,16 +1083,37 @@ Instructions:
   0x140cac0ef: invalid
   0x140cac0f0: invalid
   0x140cac0f1: invalid
+  0x140cac0f2: invalid
+  0x140cac0f3: invalid
+  0x140cac0f4: invalid
+  0x140cac0f5: invalid
+  0x140cac0f6: invalid
+  0x140cac0f7: invalid
+  0x140cac0f8: invalid
+  0x140cac0f9: invalid
+  0x140cac0fa: invalid
+  0x140cac0fb: invalid
+  0x140cac0fc: invalid
+  0x140cac0fd: invalid
+  0x140cac0fe: invalid
+  0x140cac0ff: invalid
+  0x140cac100: invalid
+  0x140cac101: invalid
+  0x140cac102: invalid
+  0x140cac103: invalid
+  0x140cac104: invalid
+  0x140cac105: invalid
 
-Nearby strings:
+---------------------------------------------------------------------------
 
-----------------------------------------------------------------------
-
-[TYPE_09] 0x140cac230
+TYPE 09 | 0x140cac230 | SCORE=0 | LOW
 Section: .text
+Hits: {}
 Calls: 
-Branches: 0
-Indicators: []
+
+Indirect calls:
+
+Indirect jumps:
 
 Instructions:
   0x140cac230: mov rcx, qword [rbx+0x1510]
@@ -1127,16 +1216,37 @@ Instructions:
   0x140cac340: invalid
   0x140cac341: invalid
   0x140cac342: invalid
+  0x140cac343: invalid
+  0x140cac344: invalid
+  0x140cac345: invalid
+  0x140cac346: invalid
+  0x140cac347: invalid
+  0x140cac348: invalid
+  0x140cac349: invalid
+  0x140cac34a: invalid
+  0x140cac34b: invalid
+  0x140cac34c: invalid
+  0x140cac34d: invalid
+  0x140cac34e: invalid
+  0x140cac34f: invalid
+  0x140cac350: invalid
+  0x140cac351: invalid
+  0x140cac352: invalid
+  0x140cac353: invalid
+  0x140cac354: invalid
+  0x140cac355: invalid
+  0x140cac356: invalid
 
-Nearby strings:
+---------------------------------------------------------------------------
 
-----------------------------------------------------------------------
-
-[TYPE_10] 0x140cac239
+TYPE 10 | 0x140cac239 | SCORE=0 | LOW
 Section: .text
+Hits: {}
 Calls: 
-Branches: 0
-Indicators: []
+
+Indirect calls:
+
+Indirect jumps:
 
 Instructions:
   0x140cac239: mov r8, r10
@@ -1239,16 +1349,37 @@ Instructions:
   0x140cac348: invalid
   0x140cac349: invalid
   0x140cac34a: invalid
+  0x140cac34b: invalid
+  0x140cac34c: invalid
+  0x140cac34d: invalid
+  0x140cac34e: invalid
+  0x140cac34f: invalid
+  0x140cac350: invalid
+  0x140cac351: invalid
+  0x140cac352: invalid
+  0x140cac353: invalid
+  0x140cac354: invalid
+  0x140cac355: invalid
+  0x140cac356: invalid
+  0x140cac357: invalid
+  0x140cac358: invalid
+  0x140cac359: invalid
+  0x140cac35a: invalid
+  0x140cac35b: invalid
+  0x140cac35c: invalid
+  0x140cac35d: invalid
+  0x140cac35e: invalid
 
-Nearby strings:
+---------------------------------------------------------------------------
 
-----------------------------------------------------------------------
-
-[TYPE_11] 0x140cabfe3
+TYPE 11 | 0x140cabfe3 | SCORE=0 | LOW
 Section: .text
+Hits: {}
 Calls: 
-Branches: 0
-Indicators: []
+
+Indirect calls:
+
+Indirect jumps:
 
 Instructions:
   0x140cabfe3: mov rax, qword [0x14a460588]
@@ -1351,16 +1482,37 @@ Instructions:
   0x140cac104: invalid
   0x140cac105: invalid
   0x140cac106: invalid
+  0x140cac107: invalid
+  0x140cac108: invalid
+  0x140cac109: invalid
+  0x140cac10a: invalid
+  0x140cac10b: invalid
+  0x140cac10c: invalid
+  0x140cac10d: invalid
+  0x140cac10e: invalid
+  0x140cac10f: invalid
+  0x140cac110: invalid
+  0x140cac111: invalid
+  0x140cac112: invalid
+  0x140cac113: invalid
+  0x140cac114: invalid
+  0x140cac115: invalid
+  0x140cac116: invalid
+  0x140cac117: invalid
+  0x140cac118: invalid
+  0x140cac119: invalid
+  0x140cac11a: invalid
 
-Nearby strings:
+---------------------------------------------------------------------------
 
-----------------------------------------------------------------------
-
-[TYPE_12] 0x140cac265
+TYPE 12 | 0x140cac265 | SCORE=0 | LOW
 Section: .text
+Hits: {}
 Calls: 
-Branches: 0
-Indicators: []
+
+Indirect calls:
+
+Indirect jumps:
 
 Instructions:
   0x140cac265: mov rdx, rdi
@@ -1463,16 +1615,37 @@ Instructions:
   0x140cac379: invalid
   0x140cac37a: invalid
   0x140cac37b: invalid
+  0x140cac37c: invalid
+  0x140cac37d: invalid
+  0x140cac37e: invalid
+  0x140cac37f: invalid
+  0x140cac380: invalid
+  0x140cac381: invalid
+  0x140cac382: invalid
+  0x140cac383: invalid
+  0x140cac384: invalid
+  0x140cac385: invalid
+  0x140cac386: invalid
+  0x140cac387: invalid
+  0x140cac388: invalid
+  0x140cac389: invalid
+  0x140cac38a: invalid
+  0x140cac38b: invalid
+  0x140cac38c: invalid
+  0x140cac38d: invalid
+  0x140cac38e: invalid
+  0x140cac38f: invalid
 
-Nearby strings:
+---------------------------------------------------------------------------
 
-----------------------------------------------------------------------
-
-[TYPE_13] 0x140cac056
+TYPE 13 | 0x140cac056 | SCORE=0 | LOW
 Section: .text
+Hits: {}
 Calls: 
-Branches: 0
-Indicators: []
+
+Indirect calls:
+
+Indirect jumps:
 
 Instructions:
   0x140cac056: mov rbx, qword [rbx+0x18]
@@ -1575,16 +1748,37 @@ Instructions:
   0x140cac17b: invalid
   0x140cac17c: invalid
   0x140cac17d: invalid
+  0x140cac17e: invalid
+  0x140cac17f: invalid
+  0x140cac180: invalid
+  0x140cac181: invalid
+  0x140cac182: invalid
+  0x140cac183: invalid
+  0x140cac184: invalid
+  0x140cac185: invalid
+  0x140cac186: invalid
+  0x140cac187: invalid
+  0x140cac188: invalid
+  0x140cac189: invalid
+  0x140cac18a: invalid
+  0x140cac18b: invalid
+  0x140cac18c: invalid
+  0x140cac18d: invalid
+  0x140cac18e: invalid
+  0x140cac18f: invalid
+  0x140cac190: invalid
+  0x140cac191: invalid
 
-Nearby strings:
+---------------------------------------------------------------------------
 
-----------------------------------------------------------------------
-
-[TYPE_14] 0x140cac056
+TYPE 14 | 0x140cac056 | SCORE=0 | LOW
 Section: .text
+Hits: {}
 Calls: 
-Branches: 0
-Indicators: []
+
+Indirect calls:
+
+Indirect jumps:
 
 Instructions:
   0x140cac056: mov rbx, qword [rbx+0x18]
@@ -1687,16 +1881,37 @@ Instructions:
   0x140cac17b: invalid
   0x140cac17c: invalid
   0x140cac17d: invalid
+  0x140cac17e: invalid
+  0x140cac17f: invalid
+  0x140cac180: invalid
+  0x140cac181: invalid
+  0x140cac182: invalid
+  0x140cac183: invalid
+  0x140cac184: invalid
+  0x140cac185: invalid
+  0x140cac186: invalid
+  0x140cac187: invalid
+  0x140cac188: invalid
+  0x140cac189: invalid
+  0x140cac18a: invalid
+  0x140cac18b: invalid
+  0x140cac18c: invalid
+  0x140cac18d: invalid
+  0x140cac18e: invalid
+  0x140cac18f: invalid
+  0x140cac190: invalid
+  0x140cac191: invalid
 
-Nearby strings:
+---------------------------------------------------------------------------
 
-----------------------------------------------------------------------
-
-[TYPE_15] 0x140cac256
+TYPE 15 | 0x140cac256 | SCORE=0 | LOW
 Section: .text
+Hits: {}
 Calls: 
-Branches: 0
-Indicators: []
+
+Indirect calls:
+
+Indirect jumps:
 
 Instructions:
   0x140cac256: mov rcx, rbx
@@ -1799,26 +2014,45 @@ Instructions:
   0x140cac369: invalid
   0x140cac36a: invalid
   0x140cac36b: invalid
+  0x140cac36c: invalid
+  0x140cac36d: invalid
+  0x140cac36e: invalid
+  0x140cac36f: invalid
+  0x140cac370: invalid
+  0x140cac371: invalid
+  0x140cac372: invalid
+  0x140cac373: invalid
+  0x140cac374: invalid
+  0x140cac375: invalid
+  0x140cac376: invalid
+  0x140cac377: invalid
+  0x140cac378: invalid
+  0x140cac379: invalid
+  0x140cac37a: invalid
+  0x140cac37b: invalid
+  0x140cac37c: invalid
+  0x140cac37d: invalid
+  0x140cac37e: invalid
+  0x140cac37f: invalid
 
-Nearby strings:
+---------------------------------------------------------------------------
 
-----------------------------------------------------------------------
+DIRECT CALL TARGETS
+===========================================================================
 
 
 ################################################################################
-FILE 4/4
+FILE 3/3
 NAME: target_analysis.json
-PATH: BF6_DISPATCHER_15_TARGETS\target_analysis.json
-SIZE: 60,082 bytes
+PATH: BF6_DISPATCHER_TARGET_HUNTER\target_analysis.json
+SIZE: 69,067 bytes
 ################################################################################
 
 [
   {
-    "label": "TYPE_01",
+    "type": 1,
     "address": "0x140cac28e",
-    "valid_executable": true,
     "section": ".text",
-    "function": {},
     "instructions": [
       "0x140cac28e: mov rsi, qword [rsp+0x30]",
       "0x140cac293: mov rbx, qword [rsp+0x38]",
@@ -1919,20 +2153,40 @@ SIZE: 60,082 bytes
       "0x140cac39d: invalid",
       "0x140cac39e: invalid",
       "0x140cac39f: invalid",
-      "0x140cac3a0: invalid"
+      "0x140cac3a0: invalid",
+      "0x140cac3a1: invalid",
+      "0x140cac3a2: invalid",
+      "0x140cac3a3: invalid",
+      "0x140cac3a4: invalid",
+      "0x140cac3a5: invalid",
+      "0x140cac3a6: invalid",
+      "0x140cac3a7: invalid",
+      "0x140cac3a8: invalid",
+      "0x140cac3a9: invalid",
+      "0x140cac3aa: invalid",
+      "0x140cac3ab: invalid",
+      "0x140cac3ac: invalid",
+      "0x140cac3ad: invalid",
+      "0x140cac3ae: invalid",
+      "0x140cac3af: invalid",
+      "0x140cac3b0: invalid",
+      "0x140cac3b1: invalid",
+      "0x140cac3b2: invalid",
+      "0x140cac3b3: invalid",
+      "0x140cac3b4: invalid"
     ],
     "calls": [],
     "branches": [],
-    "strings_nearby": [],
-    "indicators": [],
-    "type_value": 1
+    "indirect_calls": [],
+    "indirect_jumps": [],
+    "hits": {},
+    "score": 0,
+    "priority": "LOW"
   },
   {
-    "label": "TYPE_02",
+    "type": 2,
     "address": "0x140cac077",
-    "valid_executable": true,
     "section": ".text",
-    "function": {},
     "instructions": [
       "0x140cac077: mov rdx, rdi",
       "0x140cac07a: mov rcx, rbx",
@@ -2033,20 +2287,40 @@ SIZE: 60,082 bytes
       "0x140cac19d: invalid",
       "0x140cac19e: invalid",
       "0x140cac19f: invalid",
-      "0x140cac1a0: invalid"
+      "0x140cac1a0: invalid",
+      "0x140cac1a1: invalid",
+      "0x140cac1a2: invalid",
+      "0x140cac1a3: invalid",
+      "0x140cac1a4: invalid",
+      "0x140cac1a5: invalid",
+      "0x140cac1a6: invalid",
+      "0x140cac1a7: invalid",
+      "0x140cac1a8: invalid",
+      "0x140cac1a9: invalid",
+      "0x140cac1aa: invalid",
+      "0x140cac1ab: invalid",
+      "0x140cac1ac: invalid",
+      "0x140cac1ad: invalid",
+      "0x140cac1ae: invalid",
+      "0x140cac1af: invalid",
+      "0x140cac1b0: invalid",
+      "0x140cac1b1: invalid",
+      "0x140cac1b2: invalid",
+      "0x140cac1b3: invalid",
+      "0x140cac1b4: invalid"
     ],
     "calls": [],
     "branches": [],
-    "strings_nearby": [],
-    "indicators": [],
-    "type_value": 2
+    "indirect_calls": [],
+    "indirect_jumps": [],
+    "hits": {},
+    "score": 0,
+    "priority": "LOW"
   },
   {
-    "label": "TYPE_03",
+    "type": 3,
     "address": "0x140cac28e",
-    "valid_executable": true,
     "section": ".text",
-    "function": {},
     "instructions": [
       "0x140cac28e: mov rsi, qword [rsp+0x30]",
       "0x140cac293: mov rbx, qword [rsp+0x38]",
@@ -2147,20 +2421,40 @@ SIZE: 60,082 bytes
       "0x140cac39d: invalid",
       "0x140cac39e: invalid",
       "0x140cac39f: invalid",
-      "0x140cac3a0: invalid"
+      "0x140cac3a0: invalid",
+      "0x140cac3a1: invalid",
+      "0x140cac3a2: invalid",
+      "0x140cac3a3: invalid",
+      "0x140cac3a4: invalid",
+      "0x140cac3a5: invalid",
+      "0x140cac3a6: invalid",
+      "0x140cac3a7: invalid",
+      "0x140cac3a8: invalid",
+      "0x140cac3a9: invalid",
+      "0x140cac3aa: invalid",
+      "0x140cac3ab: invalid",
+      "0x140cac3ac: invalid",
+      "0x140cac3ad: invalid",
+      "0x140cac3ae: invalid",
+      "0x140cac3af: invalid",
+      "0x140cac3b0: invalid",
+      "0x140cac3b1: invalid",
+      "0x140cac3b2: invalid",
+      "0x140cac3b3: invalid",
+      "0x140cac3b4: invalid"
     ],
     "calls": [],
     "branches": [],
-    "strings_nearby": [],
-    "indicators": [],
-    "type_value": 3
+    "indirect_calls": [],
+    "indirect_jumps": [],
+    "hits": {},
+    "score": 0,
+    "priority": "LOW"
   },
   {
-    "label": "TYPE_04",
+    "type": 4,
     "address": "0x140cac0af",
-    "valid_executable": true,
     "section": ".text",
-    "function": {},
     "instructions": [
       "0x140cac0af: cmp byte [rbx+0x720], 0x00",
       "0x140cac0b6: jz 0x140cac28e",
@@ -2261,20 +2555,40 @@ SIZE: 60,082 bytes
       "0x140cac1d4: invalid",
       "0x140cac1d5: invalid",
       "0x140cac1d6: invalid",
-      "0x140cac1d7: invalid"
+      "0x140cac1d7: invalid",
+      "0x140cac1d8: invalid",
+      "0x140cac1d9: invalid",
+      "0x140cac1da: invalid",
+      "0x140cac1db: invalid",
+      "0x140cac1dc: invalid",
+      "0x140cac1dd: invalid",
+      "0x140cac1de: invalid",
+      "0x140cac1df: invalid",
+      "0x140cac1e0: invalid",
+      "0x140cac1e1: invalid",
+      "0x140cac1e2: invalid",
+      "0x140cac1e3: invalid",
+      "0x140cac1e4: invalid",
+      "0x140cac1e5: invalid",
+      "0x140cac1e6: invalid",
+      "0x140cac1e7: invalid",
+      "0x140cac1e8: invalid",
+      "0x140cac1e9: invalid",
+      "0x140cac1ea: invalid",
+      "0x140cac1eb: invalid"
     ],
     "calls": [],
     "branches": [],
-    "strings_nearby": [],
-    "indicators": [],
-    "type_value": 4
+    "indirect_calls": [],
+    "indirect_jumps": [],
+    "hits": {},
+    "score": 0,
+    "priority": "LOW"
   },
   {
-    "label": "TYPE_05",
+    "type": 5,
     "address": "0x140cac107",
-    "valid_executable": true,
     "section": ".text",
-    "function": {},
     "instructions": [
       "0x140cac107: cmp byte [rbx+0xae0], 0x00",
       "0x140cac10e: jz 0x140cac28e",
@@ -2375,20 +2689,40 @@ SIZE: 60,082 bytes
       "0x140cac22e: invalid",
       "0x140cac22f: invalid",
       "0x140cac230: invalid",
-      "0x140cac231: invalid"
+      "0x140cac231: invalid",
+      "0x140cac232: invalid",
+      "0x140cac233: invalid",
+      "0x140cac234: invalid",
+      "0x140cac235: invalid",
+      "0x140cac236: invalid",
+      "0x140cac237: invalid",
+      "0x140cac238: invalid",
+      "0x140cac239: invalid",
+      "0x140cac23a: invalid",
+      "0x140cac23b: invalid",
+      "0x140cac23c: invalid",
+      "0x140cac23d: invalid",
+      "0x140cac23e: invalid",
+      "0x140cac23f: invalid",
+      "0x140cac240: invalid",
+      "0x140cac241: invalid",
+      "0x140cac242: invalid",
+      "0x140cac243: invalid",
+      "0x140cac244: invalid",
+      "0x140cac245: invalid"
     ],
     "calls": [],
     "branches": [],
-    "strings_nearby": [],
-    "indicators": [],
-    "type_value": 5
+    "indirect_calls": [],
+    "indirect_jumps": [],
+    "hits": {},
+    "score": 0,
+    "priority": "LOW"
   },
   {
-    "label": "TYPE_06",
+    "type": 6,
     "address": "0x140cac15f",
-    "valid_executable": true,
     "section": ".text",
-    "function": {},
     "instructions": [
       "0x140cac15f: cmp byte [rbx+0x230], 0x00",
       "0x140cac166: jz 0x140cac28e",
@@ -2489,20 +2823,40 @@ SIZE: 60,082 bytes
       "0x140cac281: invalid",
       "0x140cac282: invalid",
       "0x140cac283: invalid",
-      "0x140cac284: invalid"
+      "0x140cac284: invalid",
+      "0x140cac285: invalid",
+      "0x140cac286: invalid",
+      "0x140cac287: invalid",
+      "0x140cac288: invalid",
+      "0x140cac289: invalid",
+      "0x140cac28a: invalid",
+      "0x140cac28b: invalid",
+      "0x140cac28c: invalid",
+      "0x140cac28d: invalid",
+      "0x140cac28e: invalid",
+      "0x140cac28f: invalid",
+      "0x140cac290: invalid",
+      "0x140cac291: invalid",
+      "0x140cac292: invalid",
+      "0x140cac293: invalid",
+      "0x140cac294: invalid",
+      "0x140cac295: invalid",
+      "0x140cac296: invalid",
+      "0x140cac297: invalid",
+      "0x140cac298: invalid"
     ],
     "calls": [],
     "branches": [],
-    "strings_nearby": [],
-    "indicators": [],
-    "type_value": 6
+    "indirect_calls": [],
+    "indirect_jumps": [],
+    "hits": {},
+    "score": 0,
+    "priority": "LOW"
   },
   {
-    "label": "TYPE_07",
+    "type": 7,
     "address": "0x140cac1d8",
-    "valid_executable": true,
     "section": ".text",
-    "function": {},
     "instructions": [
       "0x140cac1d8: cmp byte [rbx+0x1ca0], 0x00",
       "0x140cac1df: jz 0x140cac28e",
@@ -2603,20 +2957,40 @@ SIZE: 60,082 bytes
       "0x140cac2ed: invalid",
       "0x140cac2ee: invalid",
       "0x140cac2ef: invalid",
-      "0x140cac2f0: invalid"
+      "0x140cac2f0: invalid",
+      "0x140cac2f1: invalid",
+      "0x140cac2f2: invalid",
+      "0x140cac2f3: invalid",
+      "0x140cac2f4: invalid",
+      "0x140cac2f5: invalid",
+      "0x140cac2f6: invalid",
+      "0x140cac2f7: invalid",
+      "0x140cac2f8: invalid",
+      "0x140cac2f9: invalid",
+      "0x140cac2fa: invalid",
+      "0x140cac2fb: invalid",
+      "0x140cac2fc: invalid",
+      "0x140cac2fd: invalid",
+      "0x140cac2fe: invalid",
+      "0x140cac2ff: invalid",
+      "0x140cac300: invalid",
+      "0x140cac301: invalid",
+      "0x140cac302: invalid",
+      "0x140cac303: invalid",
+      "0x140cac304: invalid"
     ],
     "calls": [],
     "branches": [],
-    "strings_nearby": [],
-    "indicators": [],
-    "type_value": 7
+    "indirect_calls": [],
+    "indirect_jumps": [],
+    "hits": {},
+    "score": 0,
+    "priority": "LOW"
   },
   {
-    "label": "TYPE_08",
+    "type": 8,
     "address": "0x140cabfcd",
-    "valid_executable": true,
     "section": ".text",
-    "function": {},
     "instructions": [
       "0x140cabfcd: mov rdx, rdi",
       "0x140cabfd0: call 0x140cca750",
@@ -2717,20 +3091,40 @@ SIZE: 60,082 bytes
       "0x140cac0ee: invalid",
       "0x140cac0ef: invalid",
       "0x140cac0f0: invalid",
-      "0x140cac0f1: invalid"
+      "0x140cac0f1: invalid",
+      "0x140cac0f2: invalid",
+      "0x140cac0f3: invalid",
+      "0x140cac0f4: invalid",
+      "0x140cac0f5: invalid",
+      "0x140cac0f6: invalid",
+      "0x140cac0f7: invalid",
+      "0x140cac0f8: invalid",
+      "0x140cac0f9: invalid",
+      "0x140cac0fa: invalid",
+      "0x140cac0fb: invalid",
+      "0x140cac0fc: invalid",
+      "0x140cac0fd: invalid",
+      "0x140cac0fe: invalid",
+      "0x140cac0ff: invalid",
+      "0x140cac100: invalid",
+      "0x140cac101: invalid",
+      "0x140cac102: invalid",
+      "0x140cac103: invalid",
+      "0x140cac104: invalid",
+      "0x140cac105: invalid"
     ],
     "calls": [],
     "branches": [],
-    "strings_nearby": [],
-    "indicators": [],
-    "type_value": 8
+    "indirect_calls": [],
+    "indirect_jumps": [],
+    "hits": {},
+    "score": 0,
+    "priority": "LOW"
   },
   {
-    "label": "TYPE_09",
+    "type": 9,
     "address": "0x140cac230",
-    "valid_executable": true,
     "section": ".text",
-    "function": {},
     "instructions": [
       "0x140cac230: mov rcx, qword [rbx+0x1510]",
       "0x140cac237: jmp 0x140cac259",
@@ -2831,20 +3225,40 @@ SIZE: 60,082 bytes
       "0x140cac33f: invalid",
       "0x140cac340: invalid",
       "0x140cac341: invalid",
-      "0x140cac342: invalid"
+      "0x140cac342: invalid",
+      "0x140cac343: invalid",
+      "0x140cac344: invalid",
+      "0x140cac345: invalid",
+      "0x140cac346: invalid",
+      "0x140cac347: invalid",
+      "0x140cac348: invalid",
+      "0x140cac349: invalid",
+      "0x140cac34a: invalid",
+      "0x140cac34b: invalid",
+      "0x140cac34c: invalid",
+      "0x140cac34d: invalid",
+      "0x140cac34e: invalid",
+      "0x140cac34f: invalid",
+      "0x140cac350: invalid",
+      "0x140cac351: invalid",
+      "0x140cac352: invalid",
+      "0x140cac353: invalid",
+      "0x140cac354: invalid",
+      "0x140cac355: invalid",
+      "0x140cac356: invalid"
     ],
     "calls": [],
     "branches": [],
-    "strings_nearby": [],
-    "indicators": [],
-    "type_value": 9
+    "indirect_calls": [],
+    "indirect_jumps": [],
+    "hits": {},
+    "score": 0,
+    "priority": "LOW"
   },
   {
-    "label": "TYPE_10",
+    "type": 10,
     "address": "0x140cac239",
-    "valid_executable": true,
     "section": ".text",
-    "function": {},
     "instructions": [
       "0x140cac239: mov r8, r10",
       "0x140cac23c: mov rdx, rdi",
@@ -2945,20 +3359,40 @@ SIZE: 60,082 bytes
       "0x140cac347: invalid",
       "0x140cac348: invalid",
       "0x140cac349: invalid",
-      "0x140cac34a: invalid"
+      "0x140cac34a: invalid",
+      "0x140cac34b: invalid",
+      "0x140cac34c: invalid",
+      "0x140cac34d: invalid",
+      "0x140cac34e: invalid",
+      "0x140cac34f: invalid",
+      "0x140cac350: invalid",
+      "0x140cac351: invalid",
+      "0x140cac352: invalid",
+      "0x140cac353: invalid",
+      "0x140cac354: invalid",
+      "0x140cac355: invalid",
+      "0x140cac356: invalid",
+      "0x140cac357: invalid",
+      "0x140cac358: invalid",
+      "0x140cac359: invalid",
+      "0x140cac35a: invalid",
+      "0x140cac35b: invalid",
+      "0x140cac35c: invalid",
+      "0x140cac35d: invalid",
+      "0x140cac35e: invalid"
     ],
     "calls": [],
     "branches": [],
-    "strings_nearby": [],
-    "indicators": [],
-    "type_value": 10
+    "indirect_calls": [],
+    "indirect_jumps": [],
+    "hits": {},
+    "score": 0,
+    "priority": "LOW"
   },
   {
-    "label": "TYPE_11",
+    "type": 11,
     "address": "0x140cabfe3",
-    "valid_executable": true,
     "section": ".text",
-    "function": {},
     "instructions": [
       "0x140cabfe3: mov rax, qword [0x14a460588]",
       "0x140cabfea: mov rdx, rdi",
@@ -3059,20 +3493,40 @@ SIZE: 60,082 bytes
       "0x140cac103: invalid",
       "0x140cac104: invalid",
       "0x140cac105: invalid",
-      "0x140cac106: invalid"
+      "0x140cac106: invalid",
+      "0x140cac107: invalid",
+      "0x140cac108: invalid",
+      "0x140cac109: invalid",
+      "0x140cac10a: invalid",
+      "0x140cac10b: invalid",
+      "0x140cac10c: invalid",
+      "0x140cac10d: invalid",
+      "0x140cac10e: invalid",
+      "0x140cac10f: invalid",
+      "0x140cac110: invalid",
+      "0x140cac111: invalid",
+      "0x140cac112: invalid",
+      "0x140cac113: invalid",
+      "0x140cac114: invalid",
+      "0x140cac115: invalid",
+      "0x140cac116: invalid",
+      "0x140cac117: invalid",
+      "0x140cac118: invalid",
+      "0x140cac119: invalid",
+      "0x140cac11a: invalid"
     ],
     "calls": [],
     "branches": [],
-    "strings_nearby": [],
-    "indicators": [],
-    "type_value": 11
+    "indirect_calls": [],
+    "indirect_jumps": [],
+    "hits": {},
+    "score": 0,
+    "priority": "LOW"
   },
   {
-    "label": "TYPE_12",
+    "type": 12,
     "address": "0x140cac265",
-    "valid_executable": true,
     "section": ".text",
-    "function": {},
     "instructions": [
       "0x140cac265: mov rdx, rdi",
       "0x140cac268: mov rcx, rbx",
@@ -3173,20 +3627,40 @@ SIZE: 60,082 bytes
       "0x140cac378: invalid",
       "0x140cac379: invalid",
       "0x140cac37a: invalid",
-      "0x140cac37b: invalid"
+      "0x140cac37b: invalid",
+      "0x140cac37c: invalid",
+      "0x140cac37d: invalid",
+      "0x140cac37e: invalid",
+      "0x140cac37f: invalid",
+      "0x140cac380: invalid",
+      "0x140cac381: invalid",
+      "0x140cac382: invalid",
+      "0x140cac383: invalid",
+      "0x140cac384: invalid",
+      "0x140cac385: invalid",
+      "0x140cac386: invalid",
+      "0x140cac387: invalid",
+      "0x140cac388: invalid",
+      "0x140cac389: invalid",
+      "0x140cac38a: invalid",
+      "0x140cac38b: invalid",
+      "0x140cac38c: invalid",
+      "0x140cac38d: invalid",
+      "0x140cac38e: invalid",
+      "0x140cac38f: invalid"
     ],
     "calls": [],
     "branches": [],
-    "strings_nearby": [],
-    "indicators": [],
-    "type_value": 12
+    "indirect_calls": [],
+    "indirect_jumps": [],
+    "hits": {},
+    "score": 0,
+    "priority": "LOW"
   },
   {
-    "label": "TYPE_13",
+    "type": 13,
     "address": "0x140cac056",
-    "valid_executable": true,
     "section": ".text",
-    "function": {},
     "instructions": [
       "0x140cac056: mov rbx, qword [rbx+0x18]",
       "0x140cac05a: xor r10d, r10d",
@@ -3287,20 +3761,40 @@ SIZE: 60,082 bytes
       "0x140cac17a: invalid",
       "0x140cac17b: invalid",
       "0x140cac17c: invalid",
-      "0x140cac17d: invalid"
+      "0x140cac17d: invalid",
+      "0x140cac17e: invalid",
+      "0x140cac17f: invalid",
+      "0x140cac180: invalid",
+      "0x140cac181: invalid",
+      "0x140cac182: invalid",
+      "0x140cac183: invalid",
+      "0x140cac184: invalid",
+      "0x140cac185: invalid",
+      "0x140cac186: invalid",
+      "0x140cac187: invalid",
+      "0x140cac188: invalid",
+      "0x140cac189: invalid",
+      "0x140cac18a: invalid",
+      "0x140cac18b: invalid",
+      "0x140cac18c: invalid",
+      "0x140cac18d: invalid",
+      "0x140cac18e: invalid",
+      "0x140cac18f: invalid",
+      "0x140cac190: invalid",
+      "0x140cac191: invalid"
     ],
     "calls": [],
     "branches": [],
-    "strings_nearby": [],
-    "indicators": [],
-    "type_value": 13
+    "indirect_calls": [],
+    "indirect_jumps": [],
+    "hits": {},
+    "score": 0,
+    "priority": "LOW"
   },
   {
-    "label": "TYPE_14",
+    "type": 14,
     "address": "0x140cac056",
-    "valid_executable": true,
     "section": ".text",
-    "function": {},
     "instructions": [
       "0x140cac056: mov rbx, qword [rbx+0x18]",
       "0x140cac05a: xor r10d, r10d",
@@ -3401,20 +3895,40 @@ SIZE: 60,082 bytes
       "0x140cac17a: invalid",
       "0x140cac17b: invalid",
       "0x140cac17c: invalid",
-      "0x140cac17d: invalid"
+      "0x140cac17d: invalid",
+      "0x140cac17e: invalid",
+      "0x140cac17f: invalid",
+      "0x140cac180: invalid",
+      "0x140cac181: invalid",
+      "0x140cac182: invalid",
+      "0x140cac183: invalid",
+      "0x140cac184: invalid",
+      "0x140cac185: invalid",
+      "0x140cac186: invalid",
+      "0x140cac187: invalid",
+      "0x140cac188: invalid",
+      "0x140cac189: invalid",
+      "0x140cac18a: invalid",
+      "0x140cac18b: invalid",
+      "0x140cac18c: invalid",
+      "0x140cac18d: invalid",
+      "0x140cac18e: invalid",
+      "0x140cac18f: invalid",
+      "0x140cac190: invalid",
+      "0x140cac191: invalid"
     ],
     "calls": [],
     "branches": [],
-    "strings_nearby": [],
-    "indicators": [],
-    "type_value": 14
+    "indirect_calls": [],
+    "indirect_jumps": [],
+    "hits": {},
+    "score": 0,
+    "priority": "LOW"
   },
   {
-    "label": "TYPE_15",
+    "type": 15,
     "address": "0x140cac256",
-    "valid_executable": true,
     "section": ".text",
-    "function": {},
     "instructions": [
       "0x140cac256: mov rcx, rbx",
       "0x140cac259: mov rdx, rdi",
@@ -3515,12 +4029,34 @@ SIZE: 60,082 bytes
       "0x140cac368: invalid",
       "0x140cac369: invalid",
       "0x140cac36a: invalid",
-      "0x140cac36b: invalid"
+      "0x140cac36b: invalid",
+      "0x140cac36c: invalid",
+      "0x140cac36d: invalid",
+      "0x140cac36e: invalid",
+      "0x140cac36f: invalid",
+      "0x140cac370: invalid",
+      "0x140cac371: invalid",
+      "0x140cac372: invalid",
+      "0x140cac373: invalid",
+      "0x140cac374: invalid",
+      "0x140cac375: invalid",
+      "0x140cac376: invalid",
+      "0x140cac377: invalid",
+      "0x140cac378: invalid",
+      "0x140cac379: invalid",
+      "0x140cac37a: invalid",
+      "0x140cac37b: invalid",
+      "0x140cac37c: invalid",
+      "0x140cac37d: invalid",
+      "0x140cac37e: invalid",
+      "0x140cac37f: invalid"
     ],
     "calls": [],
     "branches": [],
-    "strings_nearby": [],
-    "indicators": [],
-    "type_value": 15
+    "indirect_calls": [],
+    "indirect_jumps": [],
+    "hits": {},
+    "score": 0,
+    "priority": "LOW"
   }
 ]
