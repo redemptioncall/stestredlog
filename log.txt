@@ -1,761 +1,477 @@
+<_io.TextIOWrapper name='E:\\sedf\\ue5scripts\\stestredlog\\log.txt' mode='a' encoding='utf-8'>
+================================================================================
+BF6 RIZIN V11 - TARGETED OODLE TRACE
+2026-12-05T16:06:13.129954
+================================================================================
+[IMAGE_BASE] 0x140000000
+[PDATA_FUNCTIONS] 630760
 
+[OODLE_CALL_OWNER] 0x1451ffe9c - 0x145200370 UNWIND=0x991de50
 
-################################################################################
-BF6 RIZIN V10 - VALIDATED DIRECT CALLERS
-2026-12-05T16:00:48.782577
-################################################################################
-[IMAGE BASE] 0x140000000
-[SECTION] .text VA=0x140001000 RAW=0x600 SIZE=0x72c0a00
-[SECTION] ctr VA=0x1472c2000 RAW=0x72c1000 SIZE=0x111ca00
-[SECTION] .rdata VA=0x1483df000 RAW=0x83dda00 SIZE=0x16ee800
-[SECTION] .data VA=0x149ace000 RAW=0x9acc200 SIZE=0x64a200
-[SECTION] .pdata VA=0x14a794000 RAW=0xa116400 SIZE=0x738000
-[SECTION] typeinfo VA=0x14aecc000 RAW=0xa84e400 SIZE=0x5bec00
-[SECTION] fieldinf VA=0x14b48b000 RAW=0xae0d000 SIZE=0x247c00
-[SECTION] _RDATA VA=0x14b6d3000 RAW=0xb054c00 SIZE=0x3a400
-[SECTION] .rodata VA=0x14b70e000 RAW=0xb08f000 SIZE=0xe00
-[SECTION] .rsrc VA=0x14b70f000 RAW=0xb08fe00 SIZE=0x51a00
-[SECTION] .reloc VA=0x14b761000 RAW=0xb0e1800 SIZE=0x253a00
-[SECTION] .vm_sec VA=0x14b9b5000 RAW=0xb335200 SIZE=0xc200
-[SECTION] .vlizer VA=0x14b9c2000 RAW=0xb341400 SIZE=0xaee200
-[PDATA FUNCTIONS] 630760
+================================================================================
+BF6 RIZIN V11 - TARGETED OODLE TRACE
+2026-12-05T16:08:30.164387
+================================================================================
+[IMAGE_BASE] 0x140000000
+[PDATA_FUNCTIONS] 630760
+[OODLE_CALL_OWNER] 0x1451ffe9c - 0x145200370 UNWIND=0x991de50
 
-[SCAN] Searching direct E8 calls...
+--- OODLE CALLER FUNCTION @ 0x1451ffe9c ---
+0x1451ffe9c | size=8  | type=mov        | mov qword [rsp+0xf8], r13
+0x1451ffea4 | size=3  | type=cmp        | cmp cl, 0x08
+0x1451ffea7 | size=6  | type=cjmp       | jnbe 0x1451fffeb
+0x1451ffead | size=3  | type=acmp       | test cl, 0x01
+0x1451ffeb0 | size=6  | type=cjmp       | jnz 0x1451fffeb
+0x1451ffeb6 | size=3  | type=mov        | movzx ecx, al
+0x1451ffeb9 | size=5  | type=call       | call 0x14261fda0
+0x1451ffebe | size=2  | type=xor        | xor ebx, ebx
+0x1451ffec0 | size=7  | type=mov        | mov rdi, 0xffffffffffffffff
+0x1451ffec7 | size=2  | type=cmp        | cmp eax, edi
+0x1451ffec9 | size=2  | type=cjmp       | jz 0x1451ffed8
+0x1451ffecb | size=3  | type=mov        | mov rdx, rdi
+0x1451ffece | size=2  | type=mov        | mov ecx, eax
+0x1451ffed0 | size=6  | type=ircall     | call qword [sym.imp.oo2core_9_win64.dll_OodleLZDecoder_MemorySizeNeeded]
+0x1451ffed6 | size=2  | type=jmp        | jmp 0x1451ffeda
+0x1451ffed8 | size=2  | type=mov        | mov eax, ebx
+0x1451ffeda | size=3  | type=mov        | movsxd r13, eax
+0x1451ffedd | size=4  | type=mov        | mov qword [rbp+0x67], r13
+0x1451ffee1 | size=5  | type=call       | call 0x140caee80
+0x1451ffee6 | size=3  | type=mov        | mov r15, rax
+0x1451ffee9 | size=4  | type=mov        | mov qword [rbp-0x49], rax
+0x1451ffeed | size=4  | type=mov        | mov qword [rbp-0x41], rbx
+0x1451ffef1 | size=3  | type=mov        | mov rbx, r13
+0x1451ffef4 | size=3  | type=mov        | mov rcx, qword [rax]
+0x1451ffef7 | size=4  | type=mov        | mov edx, dword [r15+0x08]
+0x1451ffefb | size=4  | type=mov        | mov qword [rbp-0x39], rcx
+0x1451ffeff | size=3  | type=mov        | mov ecx, dword [rax+0x0c]
+0x1451fff02 | size=5  | type=mov        | mov eax, 0x01
+0x1451fff07 | size=3  | type=cmp        | cmp r13, rax
+0x1451fff0a | size=3  | type=mov        | mov dword [rbp-0x31], ecx
+0x1451fff0d | size=3  | type=mov        | mov dword [rbp-0x2d], eax
+0x1451fff10 | size=4  | type=cmov       | cmovb rbx, rax
+0x1451fff14 | size=4  | type=add        | add rcx, 0x0f
+0x1451fff18 | size=4  | type=and        | and rcx, 0xfffffffffffffff0
+0x1451fff1c | size=4  | type=lea        | lea rax, qword [rcx+0x10]
+0x1451fff20 | size=3  | type=add        | add rax, rbx
+0x1451fff23 | size=3  | type=cmp        | cmp rax, rdx
+0x1451fff26 | size=2  | type=cjmp       | jnbe 0x1451fff32
+0x1451fff28 | size=3  | type=mov        | mov r13, qword [r15]
+0x1451fff2b | size=3  | type=add        | add r13, rcx
+0x1451fff2e | size=2  | type=add        | add ebx, ecx
+0x1451fff30 | size=2  | type=jmp        | jmp 0x1451fff6d
+0x1451fff32 | size=3  | type=mov        | mov r8, qword [r15]
+0x1451fff35 | size=3  | type=acmp       | test r8, r8
+0x1451fff38 | size=2  | type=cjmp       | jz 0x1451fff5a
+0x1451fff3a | size=5  | type=mov        | mov dword [r8+rdx*1-0x0c], edx
+0x1451fff3f | size=4  | type=lea        | lea rcx, qword [rdx-0x10]
+0x1451fff43 | size=3  | type=add        | add rcx, r8
+0x1451fff46 | size=2  | type=mov        | mov eax, ecx
+0x1451fff48 | size=3  | type=sub        | sub eax, dword [r15]
+0x1451fff4b | size=2  | type=mov        | mov dword [rcx], eax
+0x1451fff4d | size=4  | type=mov        | mov rax, qword [r15+0x10]
+0x1451fff51 | size=5  | type=mov        | mov qword [r8+rdx*1-0x08], rax
+0x1451fff56 | size=4  | type=mov        | mov qword [r15+0x10], rcx
+0x1451fff5a | size=4  | type=lea        | lea rcx, qword [rbx+0x10]
+0x1451fff5e | size=4  | type=lea        | lea rdx, qword [r15+0x08]
+0x1451fff62 | size=5  | type=call       | call 0x140caf030
+0x1451fff67 | size=3  | type=mov        | mov r13, rax
+0x1451fff6a | size=3  | type=mov        | mov qword [r15], rax
+0x1451fff6d | size=4  | type=mov        | mov dword [r15+0x0c], ebx
+0x1451fff71 | size=4  | type=mov        | mov r15, qword [rsi+0x08]
+0x1451fff75 | size=3  | type=acmp       | test r15, r15
+0x1451fff78 | size=2  | type=cjmp       | jnz 0x1451fff82
+0x1451fff7a | size=3  | type=mov        | mov edx, dword [rsi+0x28]
+0x1451fff7d | size=3  | type=mov        | mov rcx, qword [rsi]
+0x1451fff80 | size=2  | type=jmp        | jmp 0x1451fffae
+0x1451fff82 | size=4  | type=mov        | mov r8d, dword [rsi+0x28]
+0x1451fff86 | size=3  | type=mov        | mov rcx, r14
+0x1451fff89 | size=3  | type=mov        | mov ebx, dword [rsi+0x2c]
+0x1451fff8c | size=3  | type=mov        | mov rdx, qword [rsi]
+0x1451fff8f | size=3  | type=add        | add ebx, r8d
+0x1451fff92 | size=5  | type=call       | call 0x146dfeeae
+0x1451fff97 | size=3  | type=mov        | mov ecx, dword [rsi+0x28]
+0x1451fff9a | size=1  | type=           | 
+0x1451fff9b | size=1  | type=           | 
+0xffffffffffffffff | size=0  | type=null       | invalid
+0x1451fff9d | size=2  | type=add        | invalid
+0x1451fff9e | size=2  | type=add        | invalid
+0x1451fff9f | size=2  | type=add        | invalid
+0x1451fffa0 | size=2  | type=add        | invalid
+0x1451fffa1 | size=2  | type=add        | invalid
+0x1451fffa2 | size=2  | type=add        | invalid
+0x1451fffa3 | size=2  | type=add        | invalid
+0x1451fffa4 | size=3  | type=cjmp       | invalid
+0x1451fffa5 | size=2  | type=cjmp       | invalid
+0x1451fffa6 | size=2  | type=null       | invalid
+0x1451fffa7 | size=1  | type=null       | invalid
+0x1451fffa8 | size=2  | type=add        | invalid
+0x1451fffa9 | size=2  | type=sub        | invalid
+0x1451fffaa | size=6  | type=add        | invalid
+0x1451fffab | size=3  | type=lea        | invalid
+0x1451fffac | size=7  | type=mul        | invalid
+0x1451fffad | size=1  | type=io         | invalid
+0x1451fffae | size=2  | type=cjmp       | invalid
+0x1451fffaf | size=3  | type=cjmp       | invalid
+0x1451fffb0 | size=2  | type=cjmp       | invalid
+0x1451fffb1 | size=2  | type=cjmp       | invalid
+0x1451fffb2 | size=1  | type=           | 
+0x1451fffb3 | size=1  | type=io         | invalid
+0x1451fffb4 | size=7  | type=mul        | invalid
+0x1451fffb5 | size=2  | type=mov        | invalid
+0x1451fffb6 | size=2  | type=cmp        | invalid
+0x1451fffb7 | size=3  | type=and        | invalid
+0x1451fffb8 | size=7  | type=mul        | invalid
+0x1451fffb9 | size=1  | type=io         | invalid
+0x1451fffba | size=2  | type=cjmp       | invalid
+0x1451fffbb | size=3  | type=and        | invalid
+0x1451fffbc | size=1  | type=pop        | invalid
+0x1451fffbd | size=1  | type=pop        | invalid
+0x1451fffbe | size=4  | type=mov        | invalid
+0x1451fffbf | size=6  | type=mov        | invalid
+0x1451fffc0 | size=5  | type=mov        | invalid
+0x1451fffc1 | size=4  | type=mov        | invalid
+0x1451fffc2 | size=1  | type=io         | invalid
+0x1451fffc3 | size=3  | type=and        | invalid
+0x1451fffc4 | size=2  | type=cjmp       | invalid
+0x1451fffc5 | size=2  | type=cjmp       | invalid
+0x1451fffc6 | size=3  | type=cmp        | invalid
+0x1451fffc7 | size=2  | type=cmp        | invalid
+0x1451fffc8 | size=3  | type=cmp        | invalid
+0x1451fffc9 | size=3  | type=mov        | invalid
+0x1451fffca | size=1  | type=io         | invalid
+0x1451fffcb | size=5  | type=mov        | invalid
+0x1451fffcc | size=4  | type=mov        | invalid
+0x1451fffcd | size=3  | type=mov        | invalid
+0x1451fffce | size=2  | type=cjmp       | invalid
+0x1451fffcf | size=2  | type=cjmp       | invalid
+0x1451fffd0 | size=2  | type=cmp        | invalid
+0x1451fffd1 | size=2  | type=cjmp       | invalid
+0x1451fffd2 | size=3  | type=mov        | invalid
+0x1451fffd3 | size=5  | type=push       | invalid
+0x1451fffd4 | size=1  | type=           | 
+0x1451fffd5 | size=2  | type=cjmp       | invalid
+0x1451fffd6 | size=1  | type=pop        | invalid
+0x1451fffd7 | size=2  | type=cjmp       | invalid
+0x1451fffd8 | size=2  | type=sub        | invalid
+0x1451fffd9 | size=3  | type=and        | invalid
+0x1451fffda | size=3  | type=mov        | invalid
+0x1451fffdb | size=5  | type=push       | invalid
+0x1451fffdc | size=1  | type=           | 
+0x1451fffdd | size=2  | type=cjmp       | invalid
+0x1451fffde | size=2  | type=sub        | invalid
+0x1451fffdf | size=3  | type=and        | invalid
+0x1451fffe0 | size=2  | type=cjmp       | invalid
+0x1451fffe1 | size=2  | type=cjmp       | invalid
+0x1451fffe2 | size=2  | type=cjmp       | invalid
+0x1451fffe3 | size=2  | type=cjmp       | invalid
+0x1451fffe4 | size=4  | type=mov        | invalid
+0x1451fffe5 | size=2  | type=cjmp       | invalid
+0x1451fffe6 | size=3  | type=and        | invalid
+0x1451fffe7 | size=1  | type=pop        | invalid
+0x1451fffe8 | size=1  | type=           | 
+0x1451fffe9 | size=1  | type=           | 
+0x1451fffea | size=2  | type=cjmp       | invalid
+0x1451fffeb | size=2  | type=cjmp       | invalid
+0x1451fffec | size=1  | type=           | 
+0x1451fffed | size=2  | type=cjmp       | invalid
+0x1451fffee | size=3  | type=cjmp       | invalid
+0x1451fffef | size=2  | type=cjmp       | invalid
+0x1451ffff0 | size=3  | type=cmp        | invalid
+0x1451ffff1 | size=2  | type=cmp        | invalid
+0x1451ffff2 | size=3  | type=cmp        | invalid
+0x1451ffff3 | size=1  | type=io         | invalid
+0x1451ffff4 | size=2  | type=cjmp       | invalid
+0x1451ffff5 | size=2  | type=cjmp       | invalid
+0x1451ffff6 | size=3  | type=sub        | invalid
+0x1451ffff7 | size=2  | type=cjmp       | invalid
+0x1451ffff8 | size=2  | type=cjmp       | invalid
+0x1451ffff9 | size=2  | type=cjmp       | invalid
+0x1451ffffa | size=2  | type=cjmp       | invalid
+0x1451ffffb | size=4  | type=mov        | invalid
+0x1451ffffc | size=2  | type=cjmp       | invalid
+0x1451ffffd | size=3  | type=and        | invalid
+0x1451ffffe | size=1  | type=pop        | invalid
+0x1451fffff | size=1  | type=           | 
+0x145200000 | size=1  | type=           | 
+0x145200001 | size=2  | type=cjmp       | invalid
+0x145200002 | size=2  | type=cjmp       | invalid
+0x145200003 | size=1  | type=           | 
+0x145200004 | size=2  | type=cjmp       | invalid
 
-===========================================================================
-TARGET: Oodle_Wrapper @ 0x14261fe10
-===========================================================================
-[RAW E8 CANDIDATES] 1
-[VALIDATED CALLERS] 1
+[CALLSITE] 0x1451fffc3
+0x1451fffa3 | 
+0x1451fffa4 | call 0x146dfeeae
+0x1451fffa9 | mov edx, ebx
+0x1451fffab | mov rcx, r14
+0x1451fffae | mov rax, qword [rbp+0x67]
+0x1451fffb2 | mov r8, r12
+0x1451fffb5 | mov r9d, dword [rsi+0x30]
+0x1451fffb9 | mov qword [rsp+0x28], rax
+0x1451fffbe | mov qword [rsp+0x20], r13
+0x1451fffc3 | call 0x14261fe10
+[CALL_INSTRUCTION_FOUND]
+[TARGET_TEXT_MATCH]
+0x1451fffc8 | mov rcx, rax
+0x1451fffcb | test rax, rax
+[BUFFER_MANAGER_OWNER] 0x145200390 - 0x145200675
 
-[CALL] 0x1451fffc3 -> 0x14261fe10
-[DECODED] call 0x14261fe10
-[OWNER FUNCTION] 0x1451ffe9c - 0x145200370
-0x1451fffb7 | invalid
-0x1451fffb8 | invalid
-0x1451fffb9 | invalid
-0x1451fffba | invalid
-0x1451fffbb | invalid
-0x1451fffbc | invalid
-0x1451fffbd | invalid
-0x1451fffbe | invalid
-0x1451fffbf | invalid
-0x1451fffc0 | invalid
-0x1451fffc1 | invalid
-0x1451fffc2 | invalid
-0x1451fffc3 | invalid
-0x1451fffc4 | invalid
-0x1451fffc5 | invalid
-0x1451fffc6 | invalid
-0x1451fffc7 | invalid
-0x1451fffc8 | invalid
+--- BUFFER MANAGER @ 0x145200390 ---
+0x145200390 | size=5  | type=mov        | mov qword [rsp+0x10], rdx
+0x145200395 | size=5  | type=mov        | mov qword [rsp+0x08], rcx
+0x14520039a | size=1  | type=rpush      | push rbx
+0x14520039b | size=1  | type=rpush      | push rbp
+0x14520039c | size=1  | type=rpush      | push rsi
+0x14520039d | size=1  | type=rpush      | push rdi
+0x14520039e | size=2  | type=rpush      | push r12
+0x1452003a0 | size=2  | type=rpush      | push r13
+0x1452003a2 | size=2  | type=rpush      | push r14
+0x1452003a4 | size=2  | type=rpush      | push r15
+0x1452003a6 | size=4  | type=sub        | sub rsp, 0x48
+0x1452003aa | size=3  | type=mov        | mov ecx, dword [rdx+0x34]
+0x1452003ad | size=3  | type=mov        | mov rdi, rdx
+0x1452003b0 | size=4  | type=mov        | mov r8, qword [rdx+0x20]
+0x1452003b4 | size=2  | type=mov        | mov eax, ecx
+0x1452003b6 | size=2  | type=shr        | shr eax, 0x01
+0x1452003b8 | size=2  | type=or         | or eax, ecx
+0x1452003ba | size=8  | type=mov        | mov qword [rsp+0xa8], r8
+0x1452003c2 | size=2  | type=acmp       | test al, 0x01
+0x1452003c4 | size=6  | type=cjmp       | jz 0x14520058a
+0x1452003ca | size=5  | type=call       | call 0x140caee80
+0x1452003cf | size=3  | type=mov        | mov rbx, rax
+0x1452003d2 | size=5  | type=mov        | mov qword [rsp+0x20], rax
+0x1452003d7 | size=9  | type=mov        | mov qword [rsp+0x28], 0x00
+0x1452003e0 | size=5  | type=mov        | mov esi, 0x10000
+0x1452003e5 | size=8  | type=mov        | mov dword [rsp+0x3c], 0x01
+0x1452003ed | size=3  | type=mov        | mov rcx, qword [rax]
+0x1452003f0 | size=3  | type=mov        | mov edx, dword [rax+0x08]
+0x1452003f3 | size=5  | type=mov        | mov qword [rsp+0x30], rcx
+0x1452003f8 | size=3  | type=mov        | mov ecx, dword [rax+0x0c]
+0x1452003fb | size=4  | type=mov        | mov dword [rsp+0x38], ecx
+0x1452003ff | size=4  | type=add        | add rcx, 0x0f
+0x145200403 | size=4  | type=and        | and rcx, 0xfffffffffffffff0
+0x145200407 | size=7  | type=lea        | lea rax, qword [rcx+0x10010]
+0x14520040e | size=3  | type=cmp        | cmp rax, rdx
+0x145200411 | size=2  | type=cjmp       | jnbe 0x14520041d
+0x145200413 | size=3  | type=mov        | mov r15, qword [rbx]
+0x145200416 | size=3  | type=add        | add r15, rcx
+0x145200419 | size=2  | type=add        | add ecx, esi
+0x14520041b | size=2  | type=jmp        | jmp 0x14520045a
+0x14520041d | size=3  | type=mov        | mov r8, qword [rbx]
+0x145200420 | size=3  | type=acmp       | test r8, r8
+0x145200423 | size=2  | type=cjmp       | jz 0x145200444
+0x145200425 | size=5  | type=mov        | mov dword [r8+rdx*1-0x0c], edx
+0x14520042a | size=4  | type=lea        | lea rcx, qword [rdx-0x10]
+0x14520042e | size=3  | type=add        | add rcx, r8
+0x145200431 | size=2  | type=mov        | mov eax, ecx
+0x145200433 | size=2  | type=sub        | sub eax, dword [rbx]
+0x145200435 | size=2  | type=mov        | mov dword [rcx], eax
+0x145200437 | size=4  | type=mov        | mov rax, qword [rbx+0x10]
+0x14520043b | size=5  | type=mov        | mov qword [r8+rdx*1-0x08], rax
+0x145200440 | size=4  | type=mov        | mov qword [rbx+0x10], rcx
+0x145200444 | size=4  | type=lea        | lea rdx, qword [rbx+0x08]
+0x145200448 | size=5  | type=mov        | mov ecx, 0x10010
+0x14520044d | size=5  | type=call       | call 0x140caf030
+0x145200452 | size=3  | type=mov        | mov r15, rax
+0x145200455 | size=3  | type=mov        | mov qword [rbx], rax
+0x145200458 | size=2  | type=mov        | mov ecx, esi
+0x14520045a | size=3  | type=mov        | mov dword [rbx+0x0c], ecx
+0x14520045d | size=4  | type=mov        | mov r10d, dword [rbx+0x08]
+0x145200461 | size=2  | type=mov        | mov edx, ecx
+0x145200463 | size=7  | type=lea        | lea rcx, qword [rdx+0x10010]
+0x14520046a | size=3  | type=cmp        | cmp rcx, r10
+0x14520046d | size=2  | type=cjmp       | jnbe 0x14520047d
+0x14520046f | size=3  | type=mov        | mov rax, qword [rbx]
+0x145200472 | size=6  | type=lea        | lea esi, qword [rdx+0x10000]
+0x145200478 | size=3  | type=add        | add rax, rdx
+0x14520047b | size=2  | type=jmp        | jmp 0x1452004b7
+0x14520047d | size=3  | type=mov        | mov r9, qword [rbx]
+0x145200480 | size=3  | type=acmp       | test r9, r9
+0x145200483 | size=2  | type=cjmp       | jz 0x1452004a6
+0x145200485 | size=5  | type=mov        | mov dword [r9+r10*1-0x0c], r10d
+0x14520048a | size=4  | type=lea        | lea r8, qword [r10-0x10]
+0x14520048e | size=1  | type=           | 
+0x14520048f | size=1  | type=           | 
+0xffffffffffffffff | size=0  | type=null       | invalid
+0x145200491 | size=2  | type=add        | invalid
+0x145200492 | size=2  | type=add        | invalid
+0x145200493 | size=2  | type=add        | invalid
+0x145200494 | size=2  | type=add        | invalid
+0x145200495 | size=2  | type=add        | invalid
+0x145200496 | size=2  | type=add        | invalid
+0x145200497 | size=2  | type=add        | invalid
+0x145200498 | size=1  | type=           | 
+0x145200499 | size=2  | type=cjmp       | invalid
+0x14520049a | size=1  | type=           | 
+0x14520049b | size=1  | type=           | 
+0x14520049c | size=1  | type=mov        | invalid
+0x14520049d | size=2  | type=or         | invalid
+0x14520049e | size=6  | type=add        | invalid
+0x14520049f | size=3  | type=mov        | invalid
+0x1452004a0 | size=7  | type=mul        | invalid
+0x1452004a1 | size=1  | type=io         | invalid
+0x1452004a2 | size=2  | type=cjmp       | invalid
+0x1452004a3 | size=3  | type=cjmp       | invalid
+0x1452004a4 | size=2  | type=cjmp       | invalid
+0x1452004a5 | size=2  | type=cjmp       | invalid
+0x1452004a6 | size=1  | type=           | 
+0x1452004a7 | size=1  | type=io         | invalid
+0x1452004a8 | size=7  | type=mul        | invalid
+0x1452004a9 | size=2  | type=mov        | invalid
+0x1452004aa | size=2  | type=cmp        | invalid
+0x1452004ab | size=3  | type=and        | invalid
+0x1452004ac | size=7  | type=mul        | invalid
+0x1452004ad | size=1  | type=io         | invalid
+0x1452004ae | size=2  | type=cjmp       | invalid
+0x1452004af | size=3  | type=and        | invalid
+0x1452004b0 | size=1  | type=pop        | invalid
+0x1452004b1 | size=1  | type=pop        | invalid
+0x1452004b2 | size=4  | type=mov        | invalid
+0x1452004b3 | size=6  | type=mov        | invalid
+0x1452004b4 | size=5  | type=mov        | invalid
+0x1452004b5 | size=4  | type=mov        | invalid
+0x1452004b6 | size=1  | type=io         | invalid
+0x1452004b7 | size=3  | type=and        | invalid
+0x1452004b8 | size=2  | type=cjmp       | invalid
+0x1452004b9 | size=2  | type=cjmp       | invalid
+0x1452004ba | size=3  | type=cmp        | invalid
+0x1452004bb | size=2  | type=cmp        | invalid
+0x1452004bc | size=3  | type=cmp        | invalid
+0x1452004bd | size=3  | type=mov        | invalid
+0x1452004be | size=1  | type=io         | invalid
+0x1452004bf | size=5  | type=mov        | invalid
+0x1452004c0 | size=4  | type=mov        | invalid
+0x1452004c1 | size=3  | type=mov        | invalid
+0x1452004c2 | size=2  | type=cjmp       | invalid
+0x1452004c3 | size=2  | type=cjmp       | invalid
+0x1452004c4 | size=2  | type=cmp        | invalid
+0x1452004c5 | size=2  | type=cjmp       | invalid
+0x1452004c6 | size=3  | type=mov        | invalid
+0x1452004c7 | size=5  | type=push       | invalid
+0x1452004c8 | size=1  | type=           | 
+0x1452004c9 | size=2  | type=cjmp       | invalid
+0x1452004ca | size=1  | type=pop        | invalid
+0x1452004cb | size=2  | type=cjmp       | invalid
+0x1452004cc | size=2  | type=sub        | invalid
+0x1452004cd | size=3  | type=and        | invalid
+0x1452004ce | size=3  | type=mov        | invalid
+0x1452004cf | size=5  | type=push       | invalid
+0x1452004d0 | size=1  | type=           | 
+0x1452004d1 | size=2  | type=cjmp       | invalid
+0x1452004d2 | size=2  | type=sub        | invalid
+0x1452004d3 | size=3  | type=and        | invalid
+0x1452004d4 | size=2  | type=cjmp       | invalid
+0x1452004d5 | size=2  | type=cjmp       | invalid
+0x1452004d6 | size=2  | type=cjmp       | invalid
+0x1452004d7 | size=2  | type=cjmp       | invalid
+0x1452004d8 | size=4  | type=mov        | invalid
+0x1452004d9 | size=2  | type=cjmp       | invalid
+0x1452004da | size=3  | type=and        | invalid
+0x1452004db | size=1  | type=pop        | invalid
+0x1452004dc | size=1  | type=           | 
+0x1452004dd | size=1  | type=           | 
+0x1452004de | size=2  | type=cjmp       | invalid
+0x1452004df | size=2  | type=cjmp       | invalid
+0x1452004e0 | size=1  | type=           | 
+0x1452004e1 | size=2  | type=cjmp       | invalid
+0x1452004e2 | size=3  | type=cjmp       | invalid
+0x1452004e3 | size=2  | type=cjmp       | invalid
+0x1452004e4 | size=3  | type=cmp        | invalid
+0x1452004e5 | size=2  | type=cmp        | invalid
+0x1452004e6 | size=3  | type=cmp        | invalid
+0x1452004e7 | size=7  | type=mul        | invalid
+0x1452004e8 | size=1  | type=io         | invalid
+0x1452004e9 | size=3  | type=sub        | invalid
+0x1452004ea | size=2  | type=cjmp       | invalid
+0x1452004eb | size=2  | type=cjmp       | invalid
+0x1452004ec | size=2  | type=cjmp       | invalid
+0x1452004ed | size=2  | type=cjmp       | invalid
+0x1452004ee | size=4  | type=mov        | invalid
+0x1452004ef | size=2  | type=cjmp       | invalid
+0x1452004f0 | size=3  | type=and        | invalid
+0x1452004f1 | size=1  | type=pop        | invalid
+0x1452004f2 | size=1  | type=           | 
+0x1452004f3 | size=1  | type=           | 
+0x1452004f4 | size=2  | type=cjmp       | invalid
+0x1452004f5 | size=2  | type=cjmp       | invalid
+0x1452004f6 | size=1  | type=           | 
+0x1452004f7 | size=2  | type=cjmp       | invalid
+0x1452004f8 | size=3  | type=cjmp       | invalid
+[READFILE_WRAPPER_OWNER] 0x145b5a2d0 - 0x145b5a3b1
 
-===========================================================================
-TARGET: ReadFile_Wrapper @ 0x145b5a2d0
-===========================================================================
-[RAW E8 CANDIDATES] 0
-[VALIDATED CALLERS] 0
+--- READFILE WRAPPER @ 0x145b5a2d0 ---
+0x145b5a2d0 | size=5  | type=mov        | mov qword [rsp+0x18], rbx
+0x145b5a2d5 | size=5  | type=mov        | mov qword [rsp+0x20], rbp
+0x145b5a2da | size=1  | type=rpush      | push rdi
+0x145b5a2db | size=2  | type=rpush      | push r12
+0x145b5a2dd | size=2  | type=rpush      | push r13
+0x145b5a2df | size=2  | type=rpush      | push r14
+0x145b5a2e1 | size=2  | type=rpush      | push r15
+0x145b5a2e3 | size=4  | type=sub        | sub rsp, 0x30
+0x145b5a2e7 | size=3  | type=xor        | xor r12d, r12d
+0x145b5a2ea | size=5  | type=mov        | mov qword [rsp+0x68], rsi
+0x145b5a2ef | size=3  | type=mov        | mov ebx, r12d
+0x145b5a2f2 | size=5  | type=mov        | mov dword [rsp+0x60], r12d
+0x145b5a2f7 | size=3  | type=mov        | mov edi, r12d
+0x145b5a2fa | size=3  | type=mov        | mov r14, r8
+0x145b5a2fd | size=3  | type=mov        | mov r15, rdx
+0x145b5a300 | size=3  | type=mov        | mov rbp, rcx
+0x145b5a303 | size=6  | type=mov        | mov r13d, 0xffffffff
+0x145b5a309 | size=7  | type=nop        | nop dword [rax], eax
+0x145b5a310 | size=7  | type=mov        | mov rcx, qword [rbp+0xf8]
+0x145b5a317 | size=4  | type=lea        | lea rdx, qword [rbx+r15*1]
+0x145b5a31b | size=3  | type=mov        | mov r8, r14
+0x145b5a31e | size=5  | type=mov        | mov qword [rsp+0x20], r12
+0x145b5a323 | size=3  | type=sub        | sub r8, rbx
+0x145b5a326 | size=5  | type=lea        | lea r9, qword [rsp+0x60]
+0x145b5a32b | size=3  | type=cmp        | cmp r8, r13
+0x145b5a32e | size=4  | type=cmov       | cmovnle r8d, r13d
+0x145b5a332 | size=6  | type=ircall     | call qword [sym.imp.KERNEL32.dll_ReadFile]
+0x145b5a338 | size=2  | type=acmp       | test eax, eax
+0x145b5a33a | size=2  | type=cjmp       | jnz 0x145b5a36c
+0x145b5a33c | size=6  | type=ircall     | call qword [sym.imp.KERNEL32.dll_GetLastError]
+0x145b5a342 | size=2  | type=mov        | mov esi, eax
+0x145b5a344 | size=5  | type=cmp        | cmp eax, 0x5aa
+0x145b5a349 | size=2  | type=cjmp       | jnz 0x145b5a3a5
+0x145b5a34b | size=5  | type=cmp        | cmp dword [rsp+0x60], r12d
+0x145b5a350 | size=2  | type=cjmp       | jnz 0x145b5a3a5
+0x145b5a352 | size=5  | type=mov        | mov ecx, 0x0a
+0x145b5a357 | size=6  | type=ircall     | call qword [sym.imp.KERNEL32.dll_Sleep]
+0x145b5a35d | size=2  | type=mov        | mov ecx, edi
+0x145b5a35f | size=2  | type=add        | inc edi
+0x145b5a361 | size=3  | type=cmp        | cmp ecx, 0x03
+0x145b5a364 | size=2  | type=cjmp       | jnl 0x145b5a3a5
+0x145b5a366 | size=4  | type=mov        | mov ecx, dword [rsp+0x60]
+0x145b5a36a | size=2  | type=jmp        | jmp 0x145b5a37d
+0x145b5a36c | size=4  | type=mov        | mov ecx, dword [rsp+0x60]
+0x145b5a370 | size=3  | type=mov        | mov edi, r12d
+0x145b5a373 | size=3  | type=add        | add rbx, rcx
+0x145b5a376 | size=7  | type=sub        | sub qword [rbp+0x100], rcx
+0x145b5a37d | size=3  | type=cmp        | cmp r14, rbx
+0x145b5a380 | size=2  | type=cjmp       | jle 0x145b5a386
+0x145b5a382 | size=2  | type=acmp       | test ecx, ecx
+0x145b5a384 | size=2  | type=cjmp       | jnz 0x145b5a310
+0x145b5a386 | size=2  | type=xor        | xor eax, eax
+0x145b5a388 | size=5  | type=mov        | mov rsi, qword [rsp+0x68]
+0x145b5a38d | size=5  | type=mov        | mov rbx, qword [rsp+0x70]
+0x145b5a392 | size=5  | type=mov        | mov rbp, qword [rsp+0x78]
+0x145b5a397 | size=4  | type=add        | add rsp, 0x30
+0x145b5a39b | size=2  | type=pop        | pop r15
+0x145b5a39d | size=2  | type=pop        | pop r14
+0x145b5a39f | size=2  | type=pop        | pop r13
+0x145b5a3a1 | size=2  | type=pop        | pop r12
+0x145b5a3a3 | size=1  | type=pop        | pop rdi
+0x145b5a3a4 | size=1  | type=ret        | ret
 
-===========================================================================
-TARGET: CAS_Digest @ 0x145b63f20
-===========================================================================
-[RAW E8 CANDIDATES] 4
-[VALIDATED CALLERS] 4
+[ANCHOR] Oodle_CALL @ 0x1451fffc3
+[OWNER] 0x1451ffe9c - 0x145200370
 
-[CALL] 0x140bdb2a9 -> 0x145b63f20
-[DECODED] call 0x145b63f20
-[OWNER FUNCTION] 0x140bdb230 - 0x140bdb40c
-0x140bdb279 | mov edx, 0x01
-0x140bdb27e | call qword [rax]
-0x140bdb280 | mov qword [rdi+0x30], r12
-0x140bdb284 | mov r14, qword [0x14a25ee60]
-0x140bdb28b | mov rdx, rsi
-0x140bdb28e | mov rcx, r14
-0x140bdb291 | call 0x145b63290
-0x140bdb296 | test al, al
-0x140bdb298 | jz 0x140bdb3f1
-0x140bdb29e | lea r8, qword [rsp+0x38]
-0x140bdb2a3 | mov rdx, rsi
-0x140bdb2a6 | mov rcx, r14
-0x140bdb2a9 | call 0x145b63f20
-0x140bdb2ae | mov rax, qword [rsp+0x48]
-0x140bdb2b3 | dec rax
-0x140bdb2b6 | cmp rax, 0x7ffffffe
-0x140bdb2bc | jnbe 0x140bdb3f1
-0x140bdb2c2 | mov r8, rsi
+[ANCHOR] Oodle_Function_Start @ 0x1451ffe9c
+[OWNER] 0x1451ffe9c - 0x145200370
 
-[CALL] 0x144c1689e -> 0x145b63f20
-[DECODED] call 0x145b63f20
-[OWNER FUNCTION] 0x144c16840 - 0x144c1696c
-0x144c16875 | mov rdi, rdx
-0x144c16878 | mov r12d, r9d
-0x144c1687b | test rsi, rsi
-0x144c1687e | jz 0x144c1691b
-0x144c16884 | lock inc dword [rsi+0x08]
-0x144c16888 | movsx eax, byte [rdx+0x0f]
-0x144c1688c | shr eax, 0x07
-0x144c1688f | test al, 0x01
-0x144c16891 | jz 0x144c16896
-0x144c16893 | mov rdx, qword [rdx]
-0x144c16896 | lea r8, qword [rsp+0x28]
-0x144c1689b | mov rcx, rsi
-0x144c1689e | call 0x145b63f20
-0x144c168a3 | test al, al
-0x144c168a5 | jz 0x144c1691b
-0x144c168a7 | mov rbp, qword [rsp+0x38]
-0x144c168ac | mov r15, r14
-0x144c168af | test r14d, r14d
+[ANCHOR] Buffer_Manager_Start @ 0x145200390
+[OWNER] 0x145200390 - 0x145200675
 
-[CALL] 0x144c16a37 -> 0x145b63f20
-[DECODED] call 0x145b63f20
-[OWNER FUNCTION] 0x144c169f0 - 0x144c16ab3
-0x144c16a12 | mov rbp, r8
-0x144c16a15 | mov rsi, rdx
-0x144c16a18 | test rdi, rdi
-0x144c16a1b | jz 0x144c16a75
-0x144c16a1d | lock inc dword [rdi+0x08]
-0x144c16a21 | movsx eax, byte [rdx+0x0f]
-0x144c16a25 | shr eax, 0x07
-0x144c16a28 | test al, 0x01
-0x144c16a2a | jz 0x144c16a2f
-0x144c16a2c | mov rdx, qword [rdx]
-0x144c16a2f | lea r8, qword [rsp+0x28]
-0x144c16a34 | mov rcx, rdi
-0x144c16a37 | call 0x145b63f20
-0x144c16a3c | test al, al
-0x144c16a3e | jz 0x144c16a75
-0x144c16a40 | movzx eax, byte [rsp+0x40]
-0x144c16a45 | mov rdx, rsi
-0x144c16a48 | and al, 0x01
+[ANCHOR] ReadFile_CALL @ 0x145b5332
+[OWNER] Not found in .pdata
 
-[CALL] 0x14521e340 -> 0x145b63f20
-[DECODED] call 0x145b63f20
-[OWNER FUNCTION] 0x14521db80 - 0x14521e3e2
-[NOTE] CALL not reached by linear decode from pdata start; context omitted.
-
-===========================================================================
-TARGET: Digest_Helper @ 0x145b61fb0
-===========================================================================
-[RAW E8 CANDIDATES] 19
-[VALIDATED CALLERS] 19
-
-[CALL] 0x14155c086 -> 0x145b61fb0
-[DECODED] call 0x145b61fb0
-[OWNER FUNCTION] 0x14155c020 - 0x14155c21a
-0x14155c053 | mov r15, rdx
-0x14155c056 | xor r13d, r13d
-0x14155c059 | mov edi, r13d
-0x14155c05c | lea rsi, qword [0x148e56838]
-0x14155c063 | lea r8, qword [0x148e5c3c0]
-0x14155c06a | mov rdx, qword [rsi]
-0x14155c06d | mov rcx, r12
-0x14155c070 | call 0x14059e360
-0x14155c075 | mov dword [rsp+0x20], r13d
-0x14155c07a | mov r8, r12
-0x14155c07d | mov rdx, qword [r15+0x10]
-0x14155c081 | lea rcx, qword [rsp+0x30]
-0x14155c086 | call 0x145b61fb0
-0x14155c08b | cmp byte [rbp+0x430], 0x00
-0x14155c092 | jnz 0x14155c0e2
-0x14155c094 | mov rdx, qword [rbp+0x378]
-0x14155c09b | test rdx, rdx
-0x14155c09e | jz 0x14155c0c5
-
-[CALL] 0x144f5ac32 -> 0x145b61fb0
-[DECODED] call 0x145b61fb0
-[OWNER FUNCTION] 0x144f5aa00 - 0x144f5ad40
-[NOTE] CALL not reached by linear decode from pdata start; context omitted.
-
-[CALL] 0x1457722ce -> 0x145b61fb0
-[DECODED] call 0x145b61fb0
-[OWNER FUNCTION] 0x1457721f0 - 0x14577259f
-0x14577228b | mov r8, qword [rcx]
-0x14577228e | mov edx, 0x01
-0x145772293 | mov rcx, rax
-0x145772296 | call r8
-0x145772299 | mov qword [rsp+0x568], rsi
-0x1457722a1 | mov qword [rsp+0x570], rsi
-0x1457722a9 | mov qword [rsp+0x580], rsi
-0x1457722b1 | mov qword [rsp+0x578], r15
-0x1457722b9 | mov dword [rsp+0x20], esi
-0x1457722bd | lea r8, qword [rsp+0x590]
-0x1457722c5 | mov rdx, qword [r14+0x10]
-0x1457722c9 | lea rcx, qword [rsp+0x48]
-0x1457722ce | call 0x145b61fb0
-0x1457722d3 | cmp byte [rsp+0x548], 0x00
-0x1457722db | jz 0x1457722fe
-0x1457722dd | mov rcx, qword [rsp+0x48]
-0x1457722e2 | mov rax, qword [rcx]
-0x1457722e5 | mov r9d, 0x01
-
-[CALL] 0x145b5f02b -> 0x145b61fb0
-[DECODED] call 0x145b61fb0
-[OWNER FUNCTION] 0x145b5eff0 - 0x145b5f121
-0x145b5eff7 | sub rsp, 0x560
-0x145b5effe | mov rax, qword [0x149add000]
-0x145b5f005 | xor rax, rsp
-0x145b5f008 | mov qword [rsp+0x550], rax
-0x145b5f010 | mov r14, r9
-0x145b5f013 | mov rbp, r8
-0x145b5f016 | mov rdi, rcx
-0x145b5f019 | xor ebx, ebx
-0x145b5f01b | mov dword [rsp+0x20], ebx
-0x145b5f01f | mov r8, r9
-0x145b5f022 | mov rdx, qword [rbp+0x10]
-0x145b5f026 | lea rcx, qword [rsp+0x30]
-0x145b5f02b | call 0x145b61fb0
-0x145b5f030 | xor esi, esi
-0x145b5f032 | cmp byte [rsp+0x530], bl
-0x145b5f039 | cmovnz rsi, qword [rsp+0x30]
-0x145b5f03f | mov rdx, qword [rsp+0x478]
-0x145b5f047 | test rdx, rdx
-
-[CALL] 0x145b5f26c -> 0x145b61fb0
-[DECODED] call 0x145b61fb0
-[OWNER FUNCTION] 0x145b5f1f0 - 0x145b5f3bb
-0x145b5f225 | mov qword [rbp+0x480], rax
-0x145b5f22c | lea rax, qword [rbp+0x4a0]
-0x145b5f233 | mov qword [rbp+0x488], rax
-0x145b5f23a | lea rax, qword [rbp+0x69f]
-0x145b5f241 | mov qword [rbp+0x490], rax
-0x145b5f248 | xor edi, edi
-0x145b5f24a | mov qword [rbp+0x498], rdi
-0x145b5f251 | mov byte [rbp+0x4a0], dil
-0x145b5f258 | mov rdx, qword [rcx+0x80]
-0x145b5f25f | mov dword [rsp+0x20], edi
-0x145b5f263 | mov rdx, qword [rdx+0x10]
-0x145b5f267 | lea rcx, qword [rsp+0x60]
-0x145b5f26c | call 0x145b61fb0
-0x145b5f271 | cmp byte [rbp+0x460], dil
-0x145b5f278 | jz 0x145b5f2e1
-0x145b5f27a | mov rdx, qword [rbp+0x188]
-0x145b5f281 | and rdx, 0xfffffffffffffffc
-0x145b5f285 | lea rcx, qword [rbp+0x480]
-
-[CALL] 0x145b62f15 -> 0x145b61fb0
-[DECODED] call 0x145b61fb0
-[OWNER FUNCTION] 0x145b62ed0 - 0x145b63283
-0x145b62ede | push r15
-0x145b62ee0 | lea rbp, qword [rsp-0x610]
-0x145b62ee8 | sub rsp, 0x710
-0x145b62eef | mov rax, qword [0x149add000]
-0x145b62ef6 | xor rax, rsp
-0x145b62ef9 | mov qword [rbp+0x600], rax
-0x145b62f00 | mov r15d, edx
-0x145b62f03 | mov r14, rcx
-0x145b62f06 | xor edi, edi
-0x145b62f08 | mov dword [rsp+0x20], edi
-0x145b62f0c | mov rdx, qword [rcx+0x10]
-0x145b62f10 | lea rcx, qword [rsp+0x38]
-0x145b62f15 | call 0x145b61fb0
-0x145b62f1a | cmp byte [rbp+0x438], dil
-0x145b62f21 | jz 0x145b6320d
-0x145b62f27 | mov esi, r15d
-0x145b62f2a | and esi, 0x02
-0x145b62f2d | jz 0x145b62f8b
-
-[CALL] 0x145b632c6 -> 0x145b61fb0
-[DECODED] call 0x145b61fb0
-[OWNER FUNCTION] 0x145b63290 - 0x145b633ad
-0x145b63290 | mov qword [rsp+0x18], rbx
-0x145b63295 | push rdi
-0x145b63296 | sub rsp, 0x580
-0x145b6329d | mov rax, qword [0x149add000]
-0x145b632a4 | xor rax, rsp
-0x145b632a7 | mov qword [rsp+0x570], rax
-0x145b632af | mov rdi, rcx
-0x145b632b2 | mov dword [rsp+0x20], 0x00
-0x145b632ba | mov r8, rdx
-0x145b632bd | mov rdx, qword [rcx+0x10]
-0x145b632c1 | lea rcx, qword [rsp+0x30]
-0x145b632c6 | call 0x145b61fb0
-0x145b632cb | cmp byte [rsp+0x530], 0x00
-0x145b632d3 | jnz 0x145b632da
-0x145b632d5 | xor dil, dil
-0x145b632d8 | jmp 0x145b6333a
-0x145b632da | mov rcx, qword [rsp+0x30]
-
-[CALL] 0x145b633ee -> 0x145b61fb0
-[DECODED] call 0x145b61fb0
-[OWNER FUNCTION] 0x145b633b0 - 0x145b634ea
-0x145b633b5 | mov qword [rsp+0x20], rsi
-0x145b633ba | push rdi
-0x145b633bb | sub rsp, 0x560
-0x145b633c2 | mov rax, qword [0x149add000]
-0x145b633c9 | xor rax, rsp
-0x145b633cc | mov qword [rsp+0x550], rax
-0x145b633d4 | mov rdi, rdx
-0x145b633d7 | mov rsi, rcx
-0x145b633da | mov dword [rsp+0x20], 0x01
-0x145b633e2 | mov r8, rdx
-0x145b633e5 | mov rdx, qword [rcx+0x10]
-0x145b633e9 | lea rcx, qword [rsp+0x30]
-0x145b633ee | call 0x145b61fb0
-0x145b633f3 | cmp byte [rsp+0x530], 0x00
-0x145b633fb | jnz 0x145b63402
-0x145b633fd | xor dil, dil
-0x145b63400 | jmp 0x145b63473
-0x145b63402 | mov rbx, qword [rsi+0x10]
-
-[CALL] 0x145b63535 -> 0x145b61fb0
-[DECODED] call 0x145b61fb0
-[OWNER FUNCTION] 0x145b634f0 - 0x145b636ba
-0x145b634f5 | lea rbp, qword [rsp-0x998]
-0x145b634fd | sub rsp, 0xa98
-0x145b63504 | mov rax, qword [0x149add000]
-0x145b6350b | xor rax, rsp
-0x145b6350e | mov qword [rbp+0x980], rax
-0x145b63515 | movzx esi, r9b
-0x145b63519 | mov rbx, r8
-0x145b6351c | mov rdi, rcx
-0x145b6351f | mov dword [rsp+0x20], 0x00
-0x145b63527 | mov r8, rdx
-0x145b6352a | mov rdx, qword [rcx+0x10]
-0x145b6352e | lea rcx, qword [rbp+0x460]
-0x145b63535 | call 0x145b61fb0
-0x145b6353a | mov dword [rsp+0x20], 0x00
-0x145b63542 | mov r8, rbx
-0x145b63545 | mov rdx, qword [rdi+0x10]
-0x145b63549 | lea rcx, qword [rsp+0x40]
-0x145b6354e | call 0x145b61fb0
-
-[CALL] 0x145b6354e -> 0x145b61fb0
-[DECODED] call 0x145b61fb0
-[OWNER FUNCTION] 0x145b634f0 - 0x145b636ba
-0x145b63515 | movzx esi, r9b
-0x145b63519 | mov rbx, r8
-0x145b6351c | mov rdi, rcx
-0x145b6351f | mov dword [rsp+0x20], 0x00
-0x145b63527 | mov r8, rdx
-0x145b6352a | mov rdx, qword [rcx+0x10]
-0x145b6352e | lea rcx, qword [rbp+0x460]
-0x145b63535 | call 0x145b61fb0
-0x145b6353a | mov dword [rsp+0x20], 0x00
-0x145b63542 | mov r8, rbx
-0x145b63545 | mov rdx, qword [rdi+0x10]
-0x145b63549 | lea rcx, qword [rsp+0x40]
-0x145b6354e | call 0x145b61fb0
-0x145b63553 | cmp byte [rbp+0x960], 0x00
-0x145b6355a | jz 0x145b635a1
-0x145b6355c | cmp byte [rbp+0x440], 0x00
-0x145b63563 | jz 0x145b635a1
-0x145b63565 | mov rbx, qword [rdi+0x10]
-
-[CALL] 0x145b636fb -> 0x145b61fb0
-[DECODED] call 0x145b61fb0
-[OWNER FUNCTION] 0x145b636c0 - 0x145b637c9
-0x145b636c0 | mov qword [rsp+0x18], rbx
-0x145b636c5 | mov qword [rsp+0x20], rsi
-0x145b636ca | push rdi
-0x145b636cb | sub rsp, 0x560
-0x145b636d2 | mov rax, qword [0x149add000]
-0x145b636d9 | xor rax, rsp
-0x145b636dc | mov qword [rsp+0x550], rax
-0x145b636e4 | mov rsi, rcx
-0x145b636e7 | mov dword [rsp+0x20], 0x00
-0x145b636ef | mov r8, rdx
-0x145b636f2 | mov rdx, qword [rcx+0x10]
-0x145b636f6 | lea rcx, qword [rsp+0x30]
-0x145b636fb | call 0x145b61fb0
-0x145b63700 | cmp byte [rsp+0x530], 0x00
-0x145b63708 | jnz 0x145b6370f
-0x145b6370a | xor dil, dil
-0x145b6370d | jmp 0x145b63752
-0x145b6370f | mov rcx, qword [rsp+0x30]
-
-[CALL] 0x145b63818 -> 0x145b61fb0
-[DECODED] call 0x145b61fb0
-[OWNER FUNCTION] 0x145b637d0 - 0x145b63a80
-0x145b637dc | push r14
-0x145b637de | lea rbp, qword [rsp-0x4b0]
-0x145b637e6 | sub rsp, 0x5b0
-0x145b637ed | mov rax, qword [0x149add000]
-0x145b637f4 | xor rax, rsp
-0x145b637f7 | mov qword [rbp+0x4a8], rax
-0x145b637fe | movzx edi, r8b
-0x145b63802 | mov r14, rcx
-0x145b63805 | mov dword [rsp+0x20], 0x02
-0x145b6380d | mov r8, rdx
-0x145b63810 | mov rdx, qword [rcx+0x10]
-0x145b63814 | lea rcx, qword [rbp-0x78]
-0x145b63818 | call 0x145b61fb0
-0x145b6381d | cmp byte [rbp+0x488], 0x00
-0x145b63824 | jnz 0x145b6382e
-0x145b63826 | xor sil, sil
-0x145b63829 | jmp 0x145b63a0d
-0x145b6382e | xorps xmm0, xmm0
-
-[CALL] 0x145b63ac3 -> 0x145b61fb0
-[DECODED] call 0x145b61fb0
-[OWNER FUNCTION] 0x145b63a80 - 0x145b63ce0
-0x145b63a85 | lea rbp, qword [rsp-0x9c8]
-0x145b63a8d | sub rsp, 0xac8
-0x145b63a94 | mov rax, qword [0x149add000]
-0x145b63a9b | xor rax, rsp
-0x145b63a9e | mov qword [rbp+0x9b0], rax
-0x145b63aa5 | movzx edi, r9b
-0x145b63aa9 | mov rbx, r8
-0x145b63aac | mov rsi, rcx
-0x145b63aaf | mov dword [rsp+0x20], 0x00
-0x145b63ab7 | mov r8, rdx
-0x145b63aba | mov rdx, qword [rcx+0x10]
-0x145b63abe | lea rcx, qword [rsp+0x70]
-0x145b63ac3 | call 0x145b61fb0
-0x145b63ac8 | mov dword [rsp+0x20], 0x00
-0x145b63ad0 | mov r8, rbx
-0x145b63ad3 | mov rdx, qword [rsi+0x10]
-0x145b63ad7 | lea rcx, qword [rbp+0x490]
-0x145b63ade | call 0x145b61fb0
-
-[CALL] 0x145b63ade -> 0x145b61fb0
-[DECODED] call 0x145b61fb0
-[OWNER FUNCTION] 0x145b63a80 - 0x145b63ce0
-0x145b63aa5 | movzx edi, r9b
-0x145b63aa9 | mov rbx, r8
-0x145b63aac | mov rsi, rcx
-0x145b63aaf | mov dword [rsp+0x20], 0x00
-0x145b63ab7 | mov r8, rdx
-0x145b63aba | mov rdx, qword [rcx+0x10]
-0x145b63abe | lea rcx, qword [rsp+0x70]
-0x145b63ac3 | call 0x145b61fb0
-0x145b63ac8 | mov dword [rsp+0x20], 0x00
-0x145b63ad0 | mov r8, rbx
-0x145b63ad3 | mov rdx, qword [rsi+0x10]
-0x145b63ad7 | lea rcx, qword [rbp+0x490]
-0x145b63ade | call 0x145b61fb0
-0x145b63ae3 | cmp byte [rbp+0x470], 0x00
-0x145b63aea | jz 0x145b63b33
-0x145b63aec | cmp byte [rbp+0x990], 0x00
-0x145b63af3 | jz 0x145b63b33
-0x145b63af5 | mov rbx, qword [rsi+0x10]
-
-[CALL] 0x145b63d20 -> 0x145b61fb0
-[DECODED] call 0x145b61fb0
-[OWNER FUNCTION] 0x145b63ce0 - 0x145b63f1d
-0x145b63ce8 | lea rbp, qword [rsp-0x9c0]
-0x145b63cf0 | sub rsp, 0xac0
-0x145b63cf7 | mov rax, qword [0x149add000]
-0x145b63cfe | xor rax, rsp
-0x145b63d01 | mov qword [rbp+0x9b0], rax
-0x145b63d08 | mov rbx, r8
-0x145b63d0b | mov rsi, rcx
-0x145b63d0e | xor edi, edi
-0x145b63d10 | mov dword [rsp+0x20], edi
-0x145b63d14 | mov r8, rdx
-0x145b63d17 | mov rdx, qword [rcx+0x10]
-0x145b63d1b | lea rcx, qword [rsp+0x70]
-0x145b63d20 | call 0x145b61fb0
-0x145b63d25 | mov dword [rsp+0x20], edi
-0x145b63d29 | mov r8, rbx
-0x145b63d2c | mov rdx, qword [rsi+0x10]
-0x145b63d30 | lea rcx, qword [rbp+0x490]
-0x145b63d37 | call 0x145b61fb0
-
-[CALL] 0x145b63d37 -> 0x145b61fb0
-[DECODED] call 0x145b61fb0
-[OWNER FUNCTION] 0x145b63ce0 - 0x145b63f1d
-0x145b63d08 | mov rbx, r8
-0x145b63d0b | mov rsi, rcx
-0x145b63d0e | xor edi, edi
-0x145b63d10 | mov dword [rsp+0x20], edi
-0x145b63d14 | mov r8, rdx
-0x145b63d17 | mov rdx, qword [rcx+0x10]
-0x145b63d1b | lea rcx, qword [rsp+0x70]
-0x145b63d20 | call 0x145b61fb0
-0x145b63d25 | mov dword [rsp+0x20], edi
-0x145b63d29 | mov r8, rbx
-0x145b63d2c | mov rdx, qword [rsi+0x10]
-0x145b63d30 | lea rcx, qword [rbp+0x490]
-0x145b63d37 | call 0x145b61fb0
-0x145b63d3c | cmp byte [rbp+0x470], dil
-0x145b63d43 | jz 0x145b63e63
-0x145b63d49 | cmp byte [rbp+0x990], dil
-0x145b63d50 | jz 0x145b63e63
-0x145b63d56 | mov rbx, qword [rsi+0x10]
-
-[CALL] 0x145b63f57 -> 0x145b61fb0
-[DECODED] call 0x145b61fb0
-[OWNER FUNCTION] 0x145b63f20 - 0x145b6402e
-0x145b63f22 | push rsi
-0x145b63f23 | push rdi
-0x145b63f24 | sub rsp, 0x560
-0x145b63f2b | mov rax, qword [0x149add000]
-0x145b63f32 | xor rax, rsp
-0x145b63f35 | mov qword [rsp+0x550], rax
-0x145b63f3d | mov rsi, r8
-0x145b63f40 | mov rdi, rcx
-0x145b63f43 | mov dword [rsp+0x20], 0x00
-0x145b63f4b | mov r8, rdx
-0x145b63f4e | mov rdx, qword [rcx+0x10]
-0x145b63f52 | lea rcx, qword [rsp+0x30]
-0x145b63f57 | call 0x145b61fb0
-0x145b63f5c | cmp byte [rsp+0x530], 0x00
-0x145b63f64 | jnz 0x145b63f6b
-0x145b63f66 | xor dil, dil
-0x145b63f69 | jmp 0x145b63fc1
-0x145b63f6b | mov rcx, qword [rsp+0x30]
-
-[CALL] 0x145b64066 -> 0x145b61fb0
-[DECODED] call 0x145b61fb0
-[OWNER FUNCTION] 0x145b64030 - 0x145b64100
-0x145b64030 | push rbx
-0x145b64032 | push rdi
-0x145b64033 | sub rsp, 0x568
-0x145b6403a | mov rax, qword [0x149add000]
-0x145b64041 | xor rax, rsp
-0x145b64044 | mov qword [rsp+0x550], rax
-0x145b6404c | mov edi, r9d
-0x145b6404f | mov rbx, r8
-0x145b64052 | mov dword [rsp+0x20], 0x00
-0x145b6405a | mov r8, rdx
-0x145b6405d | mov rdx, qword [rcx+0x10]
-0x145b64061 | lea rcx, qword [rsp+0x30]
-0x145b64066 | call 0x145b61fb0
-0x145b6406b | cmp byte [rsp+0x530], 0x00
-0x145b64073 | jz 0x145b64093
-0x145b64075 | mov rcx, qword [rsp+0x30]
-0x145b6407a | mov rax, qword [rcx]
-0x145b6407d | mov r9d, edi
-
-[CALL] 0x145b64887 -> 0x145b61fb0
-[DECODED] call 0x145b61fb0
-[OWNER FUNCTION] 0x145b64840 - 0x145b64a38
-0x145b6484f | sub rsp, 0x7b0
-0x145b64856 | mov rax, qword [0x149add000]
-0x145b6485d | xor rax, rsp
-0x145b64860 | mov qword [rbp+0x6a0], rax
-0x145b64867 | mov rdi, r9
-0x145b6486a | mov r14d, r8d
-0x145b6486d | mov rbx, rdx
-0x145b64870 | mov rsi, rcx
-0x145b64873 | mov dword [rsp+0x20], 0x01
-0x145b6487b | mov r8, rdx
-0x145b6487e | mov rdx, qword [rcx+0x10]
-0x145b64882 | lea rcx, qword [rsp+0x60]
-0x145b64887 | call 0x145b61fb0
-0x145b6488c | mov r9, qword [rsp+0x60]
-0x145b64891 | mov ecx, dword [r9+0x10]
-0x145b64895 | bt ecx, 0x08
-0x145b64899 | jnb 0x145b649a8
-0x145b6489f | mov rax, qword [r9]
-
-===========================================================================
-TARGET: Chunk_Processor @ 0x145256330
-===========================================================================
-[RAW E8 CANDIDATES] 1
-[VALIDATED CALLERS] 1
-
-[CALL] 0x145253509 -> 0x145256330
-[DECODED] call 0x145256330
-[OWNER FUNCTION] 0x145253470 - 0x14525355e
-0x1452534b9 | mov byte [rbx+0x360], 0x01
-0x1452534c0 | xorps xmm0, xmm0
-0x1452534c3 | mov qword [rbx+0x2d8], rdi
-0x1452534ca | mov dword [rbx+0x320], 0x00
-0x1452534d4 | mov rax, qword [rdi+0x18]
-0x1452534d8 | mov qword [rbx+0x328], rax
-0x1452534df | mov qword [rbx+0x330], rax
-0x1452534e6 | movups xmmword [rbx+0x2e0], xmm0
-0x1452534ed | movups xmmword [rbx+0x2f0], xmm0
-0x1452534f4 | movups xmmword [rbx+0x300], xmm0
-0x1452534fb | movups xmmword [rbx+0x310], xmm0
-0x145253502 | lea rcx, qword [rbx+0x260]
-0x145253509 | call 0x145256330
-0x14525350e | test al, al
-0x145253510 | jnz 0x145253522
-0x145253512 | mov eax, 0x01
-0x145253517 | mov rbx, qword [rsp+0x30]
-0x14525351c | add rsp, 0x20
-
-===========================================================================
-TARGET: Stream_Prepare @ 0x1452518b0
-===========================================================================
-[RAW E8 CANDIDATES] 4
-[VALIDATED CALLERS] 4
-
-[CALL] 0x145251cc5 -> 0x1452518b0
-[DECODED] call 0x1452518b0
-[OWNER FUNCTION] 0x145251c70 - 0x145251d23
-0x145251c9e | mov rbx, qword [rsp+0x50]
-0x145251ca3 | add rsp, 0x20
-0x145251ca7 | pop rdi
-0x145251ca8 | pop rsi
-0x145251ca9 | pop rbp
-0x145251caa | ret
-0x145251cab | or dword [rbx+0x50], 0x01
-0x145251caf | mov r8d, dword [rbx+0x0c]
-0x145251cb3 | mov rdx, rbp
-0x145251cb6 | mov rcx, qword [rbx]
-0x145251cb9 | and r8d, 0xffffff
-0x145251cc0 | mov qword [rsp+0x48], r15
-0x145251cc5 | call 0x1452518b0
-0x145251cca | movzx ecx, byte [rbx+0x0f]
-0x145251cce | movzx r15d, al
-0x145251cd2 | mov byte [rbp+0x28], cl
-0x145251cd5 | test al, al
-0x145251cd7 | jnz 0x145251db6
-
-[CALL] 0x145251da9 -> 0x1452518b0
-[DECODED] call 0x1452518b0
-[OWNER FUNCTION] 0x145251d5f - 0x145251def
-0x145251d84 | jbe 0x145251dd9
-0x145251d86 | mov eax, edx
-0x145251d88 | lea rdi, qword [rbx+0x08]
-0x145251d8c | xor eax, r8d
-0x145251d8f | and eax, 0xffffff
-0x145251d94 | xor eax, edx
-0x145251d96 | mov edx, dword [rdi]
-0x145251d98 | xor edx, r8d
-0x145251d9b | mov dword [rbx+0x0c], eax
-0x145251d9e | and edx, 0xffffff
-0x145251da4 | xor dword [rdi], edx
-0x145251da6 | mov rdx, rbp
-0x145251da9 | call 0x1452518b0
-0x145251dae | movzx r15d, al
-0x145251db2 | test al, al
-0x145251db4 | jz 0x145251dd9
-0x145251db6 | mov eax, dword [rbx+0x0c]
-0x145251db9 | and dword [rbx+0x50], 0xfffffffe
-
-[CALL] 0x145253626 -> 0x1452518b0
-[DECODED] call 0x1452518b0
-[OWNER FUNCTION] 0x1452535f7 - 0x1452536e8
-0x1452535f7 | mov qword [rsp+0x80], r13
-0x1452535ff | mov qword [rsp+0xd0], rsi
-0x145253607 | mov qword [rsp+0x88], rdi
-0x14525360f | nop
-0x145253610 | mov r8d, r12d
-0x145253613 | lea rdx, qword [rsp+0x30]
-0x145253618 | cmp ebp, r12d
-0x14525361b | lea rcx, qword [r15+0x128]
-0x145253622 | cmovb r8d, ebp
-0x145253626 | call 0x1452518b0
-0x14525362b | test al, al
-0x14525362d | jz 0x1452536cb
-0x145253633 | mov esi, dword [rsp+0x40]
-0x145253637 | mov rcx, r14
-0x14525363a | mov rdx, qword [rsp+0x30]
-
-[CALL] 0x145256393 -> 0x1452518b0
-[DECODED] call 0x1452518b0
-[OWNER FUNCTION] 0x145256330 - 0x14525672b
-0x145256369 | mov dword [rsp+0x88], eax
-0x145256370 | cmp qword [rbp], 0x00
-0x145256375 | mov edx, 0x10000
-0x14525637a | jnz 0x1452563c6
-0x14525637c | test al, al
-0x14525637e | jz 0x1452563af
-0x145256380 | mov rcx, qword [r13]
-0x145256384 | cmp r12d, edx
-0x145256387 | mov edi, r12d
-0x14525638a | cmovnbe edi, edx
-0x14525638d | mov rdx, rbp
-0x145256390 | mov r8d, edi
-0x145256393 | call 0x1452518b0
-0x145256398 | test al, al
-0x14525639a | jz 0x1452566ed
-0x1452563a0 | mov dword [rbp+0x18], edi
-0x1452563a3 | mov dword [rbp+0x1c], edi
-0x1452563a6 | mov dword [rbp+0x20], edi
-
-===========================================================================
-TARGET: Buffer_Manager @ 0x145200390
-===========================================================================
-[RAW E8 CANDIDATES] 3
-[VALIDATED CALLERS] 3
-
-[CALL] 0x145200684 -> 0x145200390
-[DECODED] call 0x145200390
-[OWNER FUNCTION] 0x145200680 - 0x145200690
-0x145200680 | sub rsp, 0x28
-0x145200684 | call 0x145200390
-0x145200689 | mov al, 0x01
-0x14520068b | add rsp, 0x28
-0x14520068f | ret
-0x145200690 | xor eax, eax
-0x145200692 | mov dword [rcx+0x14], 0x196b0000
-
-[CALL] 0x145256655 -> 0x145200390
-[DECODED] call 0x145200390
-[OWNER FUNCTION] 0x145256330 - 0x14525672b
-[NOTE] CALL not reached by linear decode from pdata start; context omitted.
-
-[CALL] 0x145256707 -> 0x145200390
-[DECODED] call 0x145200390
-[OWNER FUNCTION] 0x145256330 - 0x14525672b
-[NOTE] CALL not reached by linear decode from pdata start; context omitted.
-
-===========================================================================
-TARGET: Buffer_Helper @ 0x145b603a0
-===========================================================================
-[RAW E8 CANDIDATES] 3
-[VALIDATED CALLERS] 3
-
-[CALL] 0x14155c113 -> 0x145b603a0
-[DECODED] call 0x145b603a0
-[OWNER FUNCTION] 0x14155c020 - 0x14155c21a
-0x14155c0dc | nop
-0x14155c0dd | jmp 0x14155c1db
-0x14155c0e2 | mov rcx, qword [rsp+0x30]
-0x14155c0e7 | test rcx, rcx
-0x14155c0ea | jnz 0x14155c175
-0x14155c0f0 | mov rbx, qword [r15+0x10]
-0x14155c0f4 | mov rcx, rbx
-0x14155c0f7 | call qword [sym.imp.KERNEL32.dll_EnterCriticalSection]
-0x14155c0fd | mov rdx, qword [rbp+0x158]
-0x14155c104 | and rdx, 0xfffffffffffffffc
-0x14155c108 | lea r8, qword [rbp+0x450]
-0x14155c10f | mov rcx, qword [r15+0x10]
-0x14155c113 | call 0x145b603a0
-0x14155c118 | movzx r14d, al
-0x14155c11c | test rbx, rbx
-0x14155c11f | 
-0xffffffffffffffff | invalid
-0x14155c121 | invalid
-
-[CALL] 0x145b63309 -> 0x145b603a0
-[DECODED] call 0x145b603a0
-[OWNER FUNCTION] 0x145b63290 - 0x145b633ad
-0x145b632d5 | xor dil, dil
-0x145b632d8 | jmp 0x145b6333a
-0x145b632da | mov rcx, qword [rsp+0x30]
-0x145b632df | test rcx, rcx
-0x145b632e2 | jnz 0x145b63321
-0x145b632e4 | mov rbx, qword [rdi+0x10]
-0x145b632e8 | mov rcx, rbx
-0x145b632eb | call qword [sym.imp.KERNEL32.dll_EnterCriticalSection]
-0x145b632f1 | mov rdx, qword [rsp+0x258]
-0x145b632f9 | and rdx, 0xfffffffffffffffc
-0x145b632fd | lea r8, qword [rsp+0x550]
-0x145b63305 | mov rcx, qword [rdi+0x10]
-0x145b63309 | call 0x145b603a0
-0x145b6330e | movzx edi, al
-0x145b63311 | test rbx, rbx
-0x145b63314 | jz 0x145b6333a
-0x145b63316 | mov rcx, rbx
-0x145b63319 | call qword [sym.imp.KERNEL32.dll_LeaveCriticalSection]
-
-[CALL] 0x145b63f95 -> 0x145b603a0
-[DECODED] call 0x145b603a0
-[OWNER FUNCTION] 0x145b63f20 - 0x145b6402e
-0x145b63f66 | xor dil, dil
-0x145b63f69 | jmp 0x145b63fc1
-0x145b63f6b | mov rcx, qword [rsp+0x30]
-0x145b63f70 | test rcx, rcx
-0x145b63f73 | jnz 0x145b63fad
-0x145b63f75 | mov rbx, qword [rdi+0x10]
-0x145b63f79 | mov rcx, rbx
-0x145b63f7c | call qword [sym.imp.KERNEL32.dll_EnterCriticalSection]
-0x145b63f82 | mov rdx, qword [rsp+0x258]
-0x145b63f8a | and rdx, 0xfffffffffffffffc
-0x145b63f8e | mov r8, rsi
-0x145b63f91 | mov rcx, qword [rdi+0x10]
-0x145b63f95 | call 0x145b603a0
-0x145b63f9a | movzx edi, al
-0x145b63f9d | test rbx, rbx
-0x145b63fa0 | jz 0x145b63fc1
-0x145b63fa2 | mov rcx, rbx
-0x145b63fa5 | call qword [sym.imp.KERNEL32.dll_LeaveCriticalSection]
-
-[V10 COMPLETE]
-
+[V11 COMPLETE]
