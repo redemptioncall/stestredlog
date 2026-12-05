@@ -2530,3 +2530,2280 @@ FINAL SUMMARY
 Elapsed: 27.26 seconds
 Analysis completed.
 Rizin closed.
+
+==========================================================================================
+BF6 TARGETED RE ANALYSIS V6
+==========================================================================================
+EXE: D:\SteamLibrary\steamapps\common\Battlefield 6\bf6.exe
+IMAGE BASE: 0x140000000
+PE IMAGE BASE: 0x140000000
+PDATA ENTRIES: 631017
+
+[EXECUTABLE SECTIONS]
+.text: 0x140001000 - 0x1472c1a00
+ctr: 0x1472c2000 - 0x1483dea00
+.vlizer: 0x14b9c2000 - 0x14c4b0200
+
+[RIZIN READY]
+
+======================================================================
+STAGE 1 - TARGET FUNCTIONS
+======================================================================
+
+----------------------------------------------------------------------
+[NO PDATA ENTRY] 0x146dfeeae section=.text
+
+----------------------------------------------------------------------
+[FUNCTION] target=0x1452535a0
+  start=0x1452535a0 end=0x1452535f7
+  size=0x57 unwind_rva=0x9923584
+  0x1452535a0 | push rbx                       | push rbx
+  0x1452535a2 | push rbp                       | push rbp
+  0x1452535a3 | push r12                       | push r12
+  0x1452535a5 | push r14                       | push r14
+  0x1452535a7 | push r15                       | push r15
+  0x1452535a9 | sub rsp, 0x90                  | sub rsp, 0x90
+  0x1452535b0 | mov rax, qword [rip+0x4889a49] | mov rax, qword [0x149add000]
+  0x1452535b7 | xor rax, rsp                   | xor rax, rsp
+  0x1452535ba | mov qword [rsp+0x70], rax      | mov qword [rsp+0x70], rax
+  0x1452535bf | mov rax, qword [rcx+0x118]     | mov rax, qword [rcx+0x118]
+  0x1452535c6 | mov ebp, r8d                   | mov ebp, r8d
+  0x1452535c9 | mov rbx, rdx                   | mov rbx, rdx
+  0x1452535cc | mov qword [rsp+0x20], rdx      | mov qword [rsp+0x20], rdx
+  0x1452535d1 | mov r15, rcx                   | mov r15, rcx
+  0x1452535d4 | mov r14, rdx                   | mov r14, rdx
+  0x1452535d7 | mov r9, qword [rax+0xa8]       | mov r9, qword [rax+0xa8]
+  0x1452535de | mov r12, qword [r9]            | mov r12, qword [r9]
+  0x1452535e1 | test r12, r12                  | test r12, r12
+  0x1452535e4 | jz 0x1452535ee                 | jz 0x1452535ee
+  0x1452535e6 | mov r12d, dword [r12+0xc2468]  | mov r12d, dword [r12+0xc2468]
+  0x1452535ee | test r8d, r8d                  | test r8d, r8d
+  0x1452535f1 | jz 0x1452536e8                 | jz 0x1452536e8
+
+----------------------------------------------------------------------
+[FUNCTION] target=0x1452518b0
+  start=0x1452518b0 end=0x145251973
+  size=0xc3 unwind_rva=0x93f2a40
+  0x1452518b0 | mov qword [rsp+0x08], rbx      | mov qword [rsp+0x08], rbx
+  0x1452518b5 | mov qword [rsp+0x10], rbp      | mov qword [rsp+0x10], rbp
+  0x1452518ba | mov qword [rsp+0x18], rsi      | mov qword [rsp+0x18], rsi
+  0x1452518bf | push rdi                       | push rdi
+  0x1452518c0 | push r14                       | push r14
+  0x1452518c2 | push r15                       | push r15
+  0x1452518c4 | sub rsp, 0x30                  | sub rsp, 0x30
+  0x1452518c8 | mov rbx, qword [rcx+0x18]      | mov rbx, qword [rcx+0x18]
+  0x1452518cc | xor edi, edi                   | xor edi, edi
+  0x1452518ce | mov ebp, r8d                   | mov ebp, r8d
+  0x1452518d1 | mov rsi, rdx                   | mov rsi, rdx
+  0x1452518d4 | mov r14, rcx                   | mov r14, rcx
+  0x1452518d7 | test rbx, rbx                  | test rbx, rbx
+  0x1452518da | jz 0x1452518e4                 | jz 0x1452518e4
+  0x1452518dc | mov ebx, dword [rbx+0x10]      | mov ebx, dword [rbx+0x10]
+  0x1452518df | sub ebx, dword [rcx+0x24]      | sub ebx, dword [rcx+0x24]
+  0x1452518e2 | jmp 0x1452518e6                | jmp 0x1452518e6
+  0x1452518e4 | mov ebx, edi                   | mov ebx, edi
+  0x1452518e6 | mov rcx, qword [rcx+0x08]      | mov rcx, qword [rcx+0x08]
+  0x1452518ea | mov rax, qword [rcx]           | mov rax, qword [rcx]
+  0x1452518ed | call qword [rax+0x18]          | call qword [rax+0x18]
+  0x1452518f0 | add eax, ebx                   | add eax, ebx
+  0x1452518f2 | cmp eax, ebp                   | cmp eax, ebp
+  0x1452518f4 | jnb 0x1452518fa                | jnb 0x1452518fa
+  0x1452518f6 | xor al, al                     | xor al, al
+  0x1452518f8 | jmp 0x14525195a                | jmp 0x14525195a
+  0x1452518fa | xorps xmm0, xmm0               | xorps xmm0, xmm0
+  0x1452518fd | movups xmmword [rsi], xmm0     | movups xmmword [rsi], xmm0
+  0x145251900 | movups xmmword [rsi+0x10], xmm0 | movups xmmword [rsi+0x10], xmm0
+  0x145251904 | movups xmmword [rsi+0x20], xmm0 | movups xmmword [rsi+0x20], xmm0
+  0x145251908 | movups xmmword [rsi+0x30], xmm0 | movups xmmword [rsi+0x30], xmm0
+  0x14525190c | test ebp, ebp                  | test ebp, ebp
+  0x14525190e | jz 0x145251958                 | jz 0x145251958
+  0x145251910 | cmp edi, 0x02                  | cmp edi, 0x02
+  0x145251913 | jnb 0x145251958                | jnb 0x145251958
+  0x145251915 | mov rcx, r14                   | mov rcx, r14
+  0x145251918 | call 0x145251840               | call 0x145251840
+  0x14525191d | lea r9, qword [rsi+rdi*8]      | lea r9, qword [rsi+rdi*8]
+  0x145251921 | mov edx, ebp                   | mov edx, ebp
+  0x145251923 | lea rax, qword [rsi+0x10]      | lea rax, qword [rsi+0x10]
+  0x145251927 | lea rax, qword [rax+rdi*4]     | lea rax, qword [rax+rdi*4]
+  0x14525192b | lea r8, qword [r9+0x30]        | lea r8, qword [r9+0x30]
+  0x14525192f | mov qword [rsp+0x20], rax      | mov qword [rsp+0x20], rax
+  0x145251934 | lea rcx, qword [r14+0x18]      | lea rcx, qword [r14+0x18]
+  0x145251938 | call 0x145234cd0               | call 0x145234cd0
+  0x14525193d | mov r9, qword [rsi+rdi*8+0x30] | mov r9, qword [rsi+rdi*8+0x30]
+  0x145251942 | lock inc dword [r9+0x220]      | lock inc dword [r9+0x220]
+  0x14525194a | mov eax, dword [rsi+rdi*4+0x10] | mov eax, dword [rsi+rdi*4+0x10]
+  0x14525194e | inc edi                        | inc edi
+  0x145251950 | add dword [r14+0x30], eax      | add dword [r14+0x30], eax
+  0x145251954 | sub ebp, eax                   | sub ebp, eax
+  0x145251956 | jnz 0x145251910                | jnz 0x145251910
+  0x145251958 | mov al, 0x01                   | mov al, 0x01
+  0x14525195a | mov rbx, qword [rsp+0x50]      | mov rbx, qword [rsp+0x50]
+  0x14525195f | mov rbp, qword [rsp+0x58]      | mov rbp, qword [rsp+0x58]
+  0x145251964 | mov rsi, qword [rsp+0x60]      | mov rsi, qword [rsp+0x60]
+  0x145251969 | add rsp, 0x30                  | add rsp, 0x30
+  0x14525196d | pop r15                        | pop r15
+  0x14525196f | pop r14                        | pop r14
+  0x145251971 | pop rdi                        | pop rdi
+  0x145251972 | ret                            | ret
+
+----------------------------------------------------------------------
+[FUNCTION] target=0x145256655
+  start=0x145256330 end=0x14525672b
+  size=0x3fb unwind_rva=0x942cfe0
+  0x145256330 | mov qword [rsp+0x18], rbx      | mov qword [rsp+0x18], rbx
+  0x145256335 | push rbp                       | push rbp
+  0x145256336 | push rsi                       | push rsi
+  0x145256337 | push rdi                       | push rdi
+  0x145256338 | push r12                       | push r12
+  0x14525633a | push r13                       | push r13
+  0x14525633c | push r14                       | push r14
+  0x14525633e | push r15                       | push r15
+  0x145256340 | sub rsp, 0x40                  | sub rsp, 0x40
+  0x145256344 | mov r13, qword [rcx+0x58]      | mov r13, qword [rcx+0x58]
+  0x145256348 | mov rbx, rcx                   | mov rbx, rcx
+  0x14525634b | mov rcx, qword [rcx+0x78]      | mov rcx, qword [rcx+0x78]
+  0x14525634f | lea rbp, qword [rbx+0x80]      | lea rbp, qword [rbx+0x80]
+  0x145256356 | mov r12d, dword [rcx+0x08]     | mov r12d, dword [rcx+0x08]
+  0x14525635a | mov eax, dword [rcx+0x0c]      | mov eax, dword [rcx+0x0c]
+  0x14525635d | sub r12d, dword [rbx+0xc0]     | sub r12d, dword [rbx+0xc0]
+  0x145256364 | shr eax, 0x09                  | shr eax, 0x09
+  0x145256367 | and al, 0x01                   | and al, 0x01
+  0x145256369 | mov dword [rsp+0x88], eax      | mov dword [rsp+0x88], eax
+  0x145256370 | cmp qword [rbp], 0x00          | cmp qword [rbp], 0x00
+  0x145256375 | mov edx, 0x10000               | mov edx, 0x10000
+  0x14525637a | jnz 0x1452563c6                | jnz 0x1452563c6
+  0x14525637c | test al, al                    | test al, al
+  0x14525637e | jz 0x1452563af                 | jz 0x1452563af
+  0x145256380 | mov rcx, qword [r13]           | mov rcx, qword [r13]
+  0x145256384 | cmp r12d, edx                  | cmp r12d, edx
+  0x145256387 | mov edi, r12d                  | mov edi, r12d
+  0x14525638a | cmovnbe edi, edx               | cmovnbe edi, edx
+  0x14525638d | mov rdx, rbp                   | mov rdx, rbp
+  0x145256390 | mov r8d, edi                   | mov r8d, edi
+  0x145256393 | call 0x1452518b0               | call 0x1452518b0
+  0x145256398 | test al, al                    | test al, al
+  0x14525639a | jz 0x1452566ed                 | jz 0x1452566ed
+  0x1452563a0 | mov dword [rbp+0x18], edi      | mov dword [rbp+0x18], edi
+  0x1452563a3 | mov dword [rbp+0x1c], edi      | mov dword [rbp+0x1c], edi
+  0x1452563a6 | mov dword [rbp+0x20], edi      | mov dword [rbp+0x20], edi
+  0x1452563a9 | mov byte [rbp+0x28], 0x0b      | mov byte [rbp+0x28], 0x0b
+  0x1452563ad | jmp 0x1452563c6                | jmp 0x1452563c6
+  0x1452563af | mov r8d, dword [rcx+0x0c]      | mov r8d, dword [rcx+0x0c]
+  0x1452563b3 | mov rdx, rbp                   | mov rdx, rbp
+  0x1452563b6 | mov rcx, r13                   | mov rcx, r13
+  0x1452563b9 | call 0x145251c70               | call 0x145251c70
+  0x1452563be | test al, al                    | test al, al
+  0x1452563c0 | jz 0x1452566ed                 | jz 0x1452566ed
+  0x1452563c6 | mov rdx, qword [rbx+0x78]      | mov rdx, qword [rbx+0x78]
+  0x1452563ca | lea rdi, qword [rbx+0xc8]      | lea rdi, qword [rbx+0xc8]
+  0x1452563d1 | mov eax, dword [rbx+0x98]      | mov eax, dword [rbx+0x98]
+  0x1452563d7 | mov r15d, dword [rbx+0xa0]     | mov r15d, dword [rbx+0xa0]
+  0x1452563de | mov r8d, dword [rdx+0x0c]      | mov r8d, dword [rdx+0x0c]
+  0x1452563e2 | and r8d, 0xfffffffe            | and r8d, 0xfffffffe
+  0x1452563e6 | cmp eax, dword [rbx+0x9c]      | cmp eax, dword [rbx+0x9c]
+  0x1452563ec | mov rax, qword [rdi]           | mov rax, qword [rdi]
+  0x1452563ef | cmovb r8d, dword [rdx+0x0c]    | cmovb r8d, dword [rdx+0x0c]
+  0x1452563f4 | cmp rax, qword [rdx+0x20]      | cmp rax, qword [rdx+0x20]
+  0x1452563f8 | jz 0x145256484                 | jz 0x145256484
+  0x1452563fe | mov eax, dword [rax+0x08]      | mov eax, dword [rax+0x08]
+  0x145256401 | and eax, 0xf0000000            | and eax, 0xf0000000
+  0x145256406 | cmp eax, 0x10000000            | cmp eax, 0x10000000
+  0x14525640b | jnz 0x145256484                | jnz 0x145256484
+  0x14525640d | mov rdx, qword [rbx+0xb0]      | mov rdx, qword [rbx+0xb0]
+  0x145256414 | mov sil, 0x01                  | mov sil, 0x01
+  0x145256417 | test rdx, rdx                  | test rdx, rdx
+  0x14525641a | jz 0x145256444                 | jz 0x145256444
+  0x14525641c | mov rcx, qword [r13]           | mov rcx, qword [r13]
+  0x145256420 | mov eax, 0xffffffff            | mov eax, 0xffffffff
+  0x145256425 | lock xadd dword [rdx+0x220], eax | lock xadd dword [rdx+0x220], eax
+  0x14525642d | invalid                        | 
+  0x14525642e | invalid                        | 
+  0x14525642f | clc                            | clc
+  0x145256431 | invalid                        | invalid
+  0x145256432 | invalid                        | invalid
+  0x145256433 | invalid                        | invalid
+  0x145256434 | invalid                        | invalid
+  0x145256435 | invalid                        | invalid
+  0x145256436 | invalid                        | invalid
+  0x145256437 | invalid                        | invalid
+  0x145256438 | invalid                        | invalid
+  0x145256439 | invalid                        | invalid
+  0x14525643a | invalid                        | 
+  0x14525643b | invalid                        | invalid
+  0x14525643c | invalid                        | invalid
+  0x14525643d | invalid                        | 
+  0x14525643e | invalid                        | invalid
+  0x14525643f | invalid                        | invalid
+  0x145256440 | invalid                        | invalid
+  0x145256441 | invalid                        | invalid
+  0x145256442 | invalid                        | invalid
+  0x145256443 | invalid                        | invalid
+  0x145256444 | invalid                        | invalid
+  0x145256445 | invalid                        | invalid
+  0x145256446 | invalid                        | invalid
+  0x145256447 | invalid                        | invalid
+  0x145256448 | invalid                        | invalid
+  0x145256449 | invalid                        | invalid
+  0x14525644a | invalid                        | invalid
+  0x14525644b | invalid                        | invalid
+  0x14525644c | invalid                        | invalid
+  0x14525644d | invalid                        | invalid
+  0x14525644e | invalid                        | invalid
+  0x14525644f | invalid                        | invalid
+  0x145256450 | invalid                        | invalid
+  0x145256451 | invalid                        | invalid
+  0x145256452 | invalid                        | invalid
+  0x145256453 | invalid                        | invalid
+  0x145256454 | invalid                        | invalid
+  0x145256455 | invalid                        | invalid
+  0x145256456 | invalid                        | invalid
+  0x145256457 | invalid                        | invalid
+  0x145256458 | invalid                        | invalid
+  0x145256459 | invalid                        | invalid
+  0x14525645a | invalid                        | invalid
+  0x14525645b | invalid                        | invalid
+  0x14525645c | invalid                        | invalid
+  0x14525645d | invalid                        | invalid
+  0x14525645e | invalid                        | invalid
+  0x14525645f | invalid                        | invalid
+  0x145256460 | invalid                        | invalid
+  0x145256461 | invalid                        | invalid
+  0x145256462 | invalid                        | invalid
+  0x145256463 | invalid                        | invalid
+  0x145256464 | invalid                        | invalid
+  0x145256465 | invalid                        | invalid
+  0x145256466 | invalid                        | invalid
+  0x145256467 | invalid                        | invalid
+  0x145256468 | invalid                        | invalid
+  0x145256469 | invalid                        | invalid
+  0x14525646a | invalid                        | invalid
+  0x14525646b | invalid                        | invalid
+  0x14525646c | invalid                        | invalid
+  0x14525646d | invalid                        | invalid
+  0x14525646e | invalid                        | invalid
+  0x14525646f | invalid                        | invalid
+  0x145256470 | invalid                        | invalid
+  0x145256471 | invalid                        | invalid
+  0x145256472 | invalid                        | invalid
+  0x145256473 | invalid                        | invalid
+  0x145256474 | invalid                        | invalid
+  0x145256475 | invalid                        | invalid
+  0x145256476 | invalid                        | invalid
+  0x145256477 | invalid                        | invalid
+  0x145256478 | invalid                        | invalid
+  0x145256479 | invalid                        | invalid
+  0x14525647a | invalid                        | invalid
+  0x14525647b | invalid                        | invalid
+  0x14525647c | invalid                        | invalid
+  0x14525647d | invalid                        | invalid
+  0x14525647e | invalid                        | invalid
+  0x14525647f | invalid                        | invalid
+  0x145256480 | invalid                        | invalid
+  0x145256481 | invalid                        | invalid
+  0x145256482 | invalid                        | invalid
+  0x145256483 | invalid                        | invalid
+  0x145256484 | invalid                        | invalid
+  0x145256485 | invalid                        | invalid
+  0x145256486 | invalid                        | invalid
+  0x145256487 | invalid                        | invalid
+  0x145256488 | invalid                        | invalid
+  0x145256489 | invalid                        | invalid
+  0x14525648a | invalid                        | invalid
+  0x14525648b | invalid                        | invalid
+  0x14525648c | invalid                        | invalid
+  0x14525648d | invalid                        | invalid
+  0x14525648e | invalid                        | invalid
+  0x14525648f | invalid                        | invalid
+  0x145256490 | invalid                        | invalid
+  0x145256491 | invalid                        | invalid
+  0x145256492 | invalid                        | invalid
+  0x145256493 | invalid                        | invalid
+  0x145256494 | invalid                        | invalid
+  0x145256495 | invalid                        | invalid
+  0x145256496 | invalid                        | invalid
+  0x145256497 | invalid                        | invalid
+  0x145256498 | invalid                        | invalid
+  0x145256499 | invalid                        | invalid
+  0x14525649a | invalid                        | invalid
+  0x14525649b | invalid                        | invalid
+  0x14525649c | invalid                        | invalid
+  0x14525649d | invalid                        | invalid
+  0x14525649e | invalid                        | invalid
+  0x14525649f | invalid                        | invalid
+  0x1452564a0 | invalid                        | invalid
+  0x1452564a1 | invalid                        | invalid
+  0x1452564a2 | invalid                        | invalid
+  0x1452564a3 | invalid                        | invalid
+  0x1452564a4 | invalid                        | invalid
+  0x1452564a5 | invalid                        | invalid
+  0x1452564a6 | invalid                        | invalid
+  0x1452564a7 | invalid                        | invalid
+  0x1452564a8 | invalid                        | invalid
+  0x1452564a9 | invalid                        | invalid
+  0x1452564aa | invalid                        | invalid
+  0x1452564ab | invalid                        | invalid
+  0x1452564ac | invalid                        | invalid
+  0x1452564ad | invalid                        | invalid
+  0x1452564ae | invalid                        | invalid
+  0x1452564af | invalid                        | invalid
+  0x1452564b0 | invalid                        | invalid
+  0x1452564b1 | invalid                        | invalid
+  0x1452564b2 | invalid                        | invalid
+  0x1452564b3 | invalid                        | invalid
+  0x1452564b4 | invalid                        | invalid
+  0x1452564b5 | invalid                        | invalid
+  0x1452564b6 | invalid                        | invalid
+  0x1452564b7 | invalid                        | invalid
+  0x1452564b8 | invalid                        | invalid
+  0x1452564b9 | invalid                        | invalid
+  0x1452564ba | invalid                        | invalid
+  0x1452564bb | invalid                        | invalid
+  0x1452564bc | invalid                        | invalid
+  0x1452564bd | invalid                        | invalid
+  0x1452564be | invalid                        | invalid
+  0x1452564bf | invalid                        | invalid
+  0x1452564c0 | invalid                        | invalid
+  0x1452564c1 | invalid                        | invalid
+  0x1452564c2 | invalid                        | invalid
+  0x1452564c3 | invalid                        | invalid
+  0x1452564c4 | invalid                        | invalid
+  0x1452564c5 | invalid                        | invalid
+  0x1452564c6 | invalid                        | invalid
+  0x1452564c7 | invalid                        | invalid
+  0x1452564c8 | invalid                        | invalid
+  0x1452564c9 | invalid                        | invalid
+  0x1452564ca | invalid                        | invalid
+  0x1452564cb | invalid                        | invalid
+  0x1452564cc | invalid                        | invalid
+  0x1452564cd | invalid                        | invalid
+  0x1452564ce | invalid                        | invalid
+  0x1452564cf | invalid                        | invalid
+  0x1452564d0 | invalid                        | invalid
+  0x1452564d1 | invalid                        | invalid
+  0x1452564d2 | invalid                        | invalid
+  0x1452564d3 | invalid                        | invalid
+  0x1452564d4 | invalid                        | invalid
+  0x1452564d5 | invalid                        | invalid
+  0x1452564d6 | invalid                        | invalid
+  0x1452564d7 | invalid                        | invalid
+  0x1452564d8 | invalid                        | invalid
+  0x1452564d9 | invalid                        | invalid
+  0x1452564da | invalid                        | invalid
+  0x1452564db | invalid                        | invalid
+  0x1452564dc | invalid                        | invalid
+  0x1452564dd | invalid                        | invalid
+  0x1452564de | invalid                        | invalid
+  0x1452564df | invalid                        | invalid
+  0x1452564e0 | invalid                        | invalid
+  0x1452564e1 | invalid                        | invalid
+  0x1452564e2 | invalid                        | invalid
+  0x1452564e3 | invalid                        | invalid
+  0x1452564e4 | invalid                        | invalid
+  0x1452564e5 | invalid                        | invalid
+  0x1452564e6 | invalid                        | invalid
+  0x1452564e7 | invalid                        | invalid
+  0x1452564e8 | invalid                        | invalid
+  0x1452564e9 | invalid                        | invalid
+  0x1452564ea | invalid                        | invalid
+  0x1452564eb | invalid                        | invalid
+  0x1452564ec | invalid                        | invalid
+  0x1452564ed | invalid                        | invalid
+  0x1452564ee | invalid                        | invalid
+  0x1452564ef | invalid                        | invalid
+  0x1452564f0 | invalid                        | invalid
+  0x1452564f1 | invalid                        | invalid
+  0x1452564f2 | invalid                        | invalid
+  0x1452564f3 | invalid                        | invalid
+  0x1452564f4 | invalid                        | invalid
+  0x1452564f5 | invalid                        | invalid
+  0x1452564f6 | invalid                        | invalid
+  0x1452564f7 | invalid                        | invalid
+  0x1452564f8 | invalid                        | invalid
+  0x1452564f9 | invalid                        | invalid
+  0x1452564fa | invalid                        | invalid
+  0x1452564fb | invalid                        | invalid
+  0x1452564fc | invalid                        | invalid
+  0x1452564fd | invalid                        | invalid
+  0x1452564fe | invalid                        | invalid
+  0x1452564ff | invalid                        | invalid
+  0x145256500 | invalid                        | invalid
+  0x145256501 | invalid                        | invalid
+  0x145256502 | invalid                        | invalid
+  0x145256503 | invalid                        | invalid
+  0x145256504 | invalid                        | invalid
+  0x145256505 | invalid                        | invalid
+  0x145256506 | invalid                        | invalid
+  0x145256507 | invalid                        | invalid
+  0x145256508 | invalid                        | invalid
+  0x145256509 | invalid                        | invalid
+  0x14525650a | invalid                        | invalid
+  0x14525650b | invalid                        | invalid
+  0x14525650c | invalid                        | invalid
+  0x14525650d | invalid                        | invalid
+  0x14525650e | invalid                        | invalid
+  0x14525650f | invalid                        | invalid
+  0x145256510 | invalid                        | invalid
+  0x145256511 | invalid                        | invalid
+  0x145256512 | invalid                        | invalid
+  0x145256513 | invalid                        | invalid
+  0x145256514 | invalid                        | invalid
+  0x145256515 | invalid                        | invalid
+  0x145256516 | invalid                        | invalid
+  0x145256517 | invalid                        | invalid
+  0x145256518 | invalid                        | invalid
+  0x145256519 | invalid                        | invalid
+  0x14525651a | invalid                        | invalid
+  0x14525651b | invalid                        | invalid
+  0x14525651c | invalid                        | invalid
+  0x14525651d | invalid                        | invalid
+  0x14525651e | invalid                        | invalid
+  0x14525651f | invalid                        | invalid
+  0x145256520 | invalid                        | invalid
+  0x145256521 | invalid                        | invalid
+  0x145256522 | invalid                        | invalid
+  0x145256523 | invalid                        | invalid
+  0x145256524 | invalid                        | invalid
+  0x145256525 | invalid                        | invalid
+  0x145256526 | invalid                        | invalid
+  0x145256527 | invalid                        | invalid
+  0x145256528 | invalid                        | invalid
+  0x145256529 | invalid                        | invalid
+  0x14525652a | invalid                        | invalid
+  0x14525652b | invalid                        | invalid
+  0x14525652c | invalid                        | invalid
+  0x14525652d | invalid                        | invalid
+  0x14525652e | invalid                        | invalid
+  0x14525652f | invalid                        | invalid
+  0x145256530 | invalid                        | invalid
+  0x145256531 | invalid                        | invalid
+  0x145256532 | invalid                        | invalid
+  0x145256533 | invalid                        | invalid
+  0x145256534 | invalid                        | invalid
+  0x145256535 | invalid                        | invalid
+  0x145256536 | invalid                        | invalid
+  0x145256537 | invalid                        | invalid
+  0x145256538 | invalid                        | invalid
+  0x145256539 | invalid                        | invalid
+  0x14525653a | invalid                        | invalid
+  0x14525653b | invalid                        | invalid
+  0x14525653c | invalid                        | invalid
+  0x14525653d | invalid                        | invalid
+  0x14525653e | invalid                        | invalid
+  0x14525653f | invalid                        | invalid
+  0x145256540 | invalid                        | invalid
+  0x145256541 | invalid                        | invalid
+  0x145256542 | invalid                        | invalid
+  0x145256543 | invalid                        | invalid
+  0x145256544 | invalid                        | invalid
+  0x145256545 | invalid                        | invalid
+  0x145256546 | invalid                        | invalid
+  0x145256547 | invalid                        | invalid
+  0x145256548 | invalid                        | invalid
+  0x145256549 | invalid                        | invalid
+  0x14525654a | invalid                        | invalid
+  0x14525654b | invalid                        | invalid
+  0x14525654c | invalid                        | invalid
+  0x14525654d | invalid                        | 
+  0x14525654e | invalid                        | invalid
+  0x14525654f | invalid                        | invalid
+  0x145256550 | invalid                        | invalid
+  0x145256551 | invalid                        | invalid
+  0x145256552 | invalid                        | invalid
+  0x145256553 | invalid                        | invalid
+  0x145256554 | invalid                        | invalid
+  0x145256555 | invalid                        | invalid
+  0x145256556 | invalid                        | invalid
+  0x145256557 | invalid                        | invalid
+  0x145256558 | invalid                        | invalid
+  0x145256559 | invalid                        | invalid
+  0x14525655a | invalid                        | invalid
+  0x14525655b | invalid                        | invalid
+  0x14525655c | invalid                        | invalid
+  0x14525655d | invalid                        | invalid
+  0x14525655e | invalid                        | invalid
+  0x14525655f | invalid                        | invalid
+  0x145256560 | invalid                        | invalid
+  0x145256561 | invalid                        | invalid
+  0x145256562 | invalid                        | invalid
+  0x145256563 | invalid                        | invalid
+  0x145256564 | invalid                        | invalid
+  0x145256565 | invalid                        | invalid
+  0x145256566 | invalid                        | invalid
+  0x145256567 | invalid                        | invalid
+  0x145256568 | invalid                        | invalid
+  0x145256569 | invalid                        | invalid
+  0x14525656a | invalid                        | invalid
+  0x14525656b | invalid                        | invalid
+  0x14525656c | invalid                        | invalid
+  0x14525656d | invalid                        | invalid
+  0x14525656e | invalid                        | invalid
+  0x14525656f | invalid                        | invalid
+  0x145256570 | invalid                        | invalid
+  0x145256571 | invalid                        | invalid
+  0x145256572 | invalid                        | invalid
+  0x145256573 | invalid                        | invalid
+  0x145256574 | invalid                        | invalid
+  0x145256575 | invalid                        | invalid
+  0x145256576 | invalid                        | invalid
+  0x145256577 | invalid                        | invalid
+  0x145256578 | invalid                        | invalid
+  0x145256579 | invalid                        | invalid
+  0x14525657a | invalid                        | invalid
+
+----------------------------------------------------------------------
+[ALREADY DUMPED] 0x145256707 function=0x145256330
+
+----------------------------------------------------------------------
+[FUNCTION] target=0x145200390
+  start=0x145200390 end=0x145200675
+  size=0x2e5 unwind_rva=0x9440250
+  0x145200390 | mov qword [rsp+0x10], rdx      | mov qword [rsp+0x10], rdx
+  0x145200395 | mov qword [rsp+0x08], rcx      | mov qword [rsp+0x08], rcx
+  0x14520039a | push rbx                       | push rbx
+  0x14520039b | push rbp                       | push rbp
+  0x14520039c | push rsi                       | push rsi
+  0x14520039d | push rdi                       | push rdi
+  0x14520039e | push r12                       | push r12
+  0x1452003a0 | push r13                       | push r13
+  0x1452003a2 | push r14                       | push r14
+  0x1452003a4 | push r15                       | push r15
+  0x1452003a6 | sub rsp, 0x48                  | sub rsp, 0x48
+  0x1452003aa | mov ecx, dword [rdx+0x34]      | mov ecx, dword [rdx+0x34]
+  0x1452003ad | mov rdi, rdx                   | mov rdi, rdx
+  0x1452003b0 | mov r8, qword [rdx+0x20]       | mov r8, qword [rdx+0x20]
+  0x1452003b4 | mov eax, ecx                   | mov eax, ecx
+  0x1452003b6 | shr eax, 0x01                  | shr eax, 0x01
+  0x1452003b8 | or eax, ecx                    | or eax, ecx
+  0x1452003ba | mov qword [rsp+0xa8], r8       | mov qword [rsp+0xa8], r8
+  0x1452003c2 | test al, 0x01                  | test al, 0x01
+  0x1452003c4 | jz 0x14520058a                 | jz 0x14520058a
+  0x1452003ca | call 0x140caee80               | call 0x140caee80
+  0x1452003cf | mov rbx, rax                   | mov rbx, rax
+  0x1452003d2 | mov qword [rsp+0x20], rax      | mov qword [rsp+0x20], rax
+  0x1452003d7 | mov qword [rsp+0x28], 0x00     | mov qword [rsp+0x28], 0x00
+  0x1452003e0 | mov esi, 0x10000               | mov esi, 0x10000
+  0x1452003e5 | mov dword [rsp+0x3c], 0x01     | mov dword [rsp+0x3c], 0x01
+  0x1452003ed | mov rcx, qword [rax]           | mov rcx, qword [rax]
+  0x1452003f0 | mov edx, dword [rax+0x08]      | mov edx, dword [rax+0x08]
+  0x1452003f3 | mov qword [rsp+0x30], rcx      | mov qword [rsp+0x30], rcx
+  0x1452003f8 | mov ecx, dword [rax+0x0c]      | mov ecx, dword [rax+0x0c]
+  0x1452003fb | mov dword [rsp+0x38], ecx      | mov dword [rsp+0x38], ecx
+  0x1452003ff | add rcx, 0x0f                  | add rcx, 0x0f
+  0x145200403 | and rcx, 0xfffffffffffffff0    | and rcx, 0xfffffffffffffff0
+  0x145200407 | lea rax, qword [rcx+0x10010]   | lea rax, qword [rcx+0x10010]
+  0x14520040e | cmp rax, rdx                   | cmp rax, rdx
+  0x145200411 | jnbe 0x14520041d               | jnbe 0x14520041d
+  0x145200413 | mov r15, qword [rbx]           | mov r15, qword [rbx]
+  0x145200416 | add r15, rcx                   | add r15, rcx
+  0x145200419 | add ecx, esi                   | add ecx, esi
+  0x14520041b | jmp 0x14520045a                | jmp 0x14520045a
+  0x14520041d | mov r8, qword [rbx]            | mov r8, qword [rbx]
+  0x145200420 | test r8, r8                    | test r8, r8
+  0x145200423 | jz 0x145200444                 | jz 0x145200444
+  0x145200425 | mov dword [r8+rdx*1-0x0c], edx | mov dword [r8+rdx*1-0x0c], edx
+  0x14520042a | lea rcx, qword [rdx-0x10]      | lea rcx, qword [rdx-0x10]
+  0x14520042e | add rcx, r8                    | add rcx, r8
+  0x145200431 | mov eax, ecx                   | mov eax, ecx
+  0x145200433 | sub eax, dword [rbx]           | sub eax, dword [rbx]
+  0x145200435 | mov dword [rcx], eax           | mov dword [rcx], eax
+  0x145200437 | mov rax, qword [rbx+0x10]      | mov rax, qword [rbx+0x10]
+  0x14520043b | mov qword [r8+rdx*1-0x08], rax | mov qword [r8+rdx*1-0x08], rax
+  0x145200440 | mov qword [rbx+0x10], rcx      | mov qword [rbx+0x10], rcx
+  0x145200444 | lea rdx, qword [rbx+0x08]      | lea rdx, qword [rbx+0x08]
+  0x145200448 | mov ecx, 0x10010               | mov ecx, 0x10010
+  0x14520044d | call 0x140caf030               | call 0x140caf030
+  0x145200452 | mov r15, rax                   | mov r15, rax
+  0x145200455 | mov qword [rbx], rax           | mov qword [rbx], rax
+  0x145200458 | mov ecx, esi                   | mov ecx, esi
+  0x14520045a | mov dword [rbx+0x0c], ecx      | mov dword [rbx+0x0c], ecx
+  0x14520045d | mov r10d, dword [rbx+0x08]     | mov r10d, dword [rbx+0x08]
+  0x145200461 | mov edx, ecx                   | mov edx, ecx
+  0x145200463 | lea rcx, qword [rdx+0x10010]   | lea rcx, qword [rdx+0x10010]
+  0x14520046a | cmp rcx, r10                   | cmp rcx, r10
+  0x14520046d | jnbe 0x14520047d               | jnbe 0x14520047d
+  0x14520046f | mov rax, qword [rbx]           | mov rax, qword [rbx]
+  0x145200472 | lea esi, qword [rdx+0x10000]   | lea esi, qword [rdx+0x10000]
+  0x145200478 | add rax, rdx                   | add rax, rdx
+  0x14520047b | jmp 0x1452004b7                | jmp 0x1452004b7
+  0x14520047d | mov r9, qword [rbx]            | mov r9, qword [rbx]
+  0x145200480 | test r9, r9                    | test r9, r9
+  0x145200483 | jz 0x1452004a6                 | jz 0x1452004a6
+  0x145200485 | mov dword [r9+r10*1-0x0c], r10d | mov dword [r9+r10*1-0x0c], r10d
+  0x14520048a | lea r8, qword [r10-0x10]       | lea r8, qword [r10-0x10]
+  0x14520048e | invalid                        | 
+  0x14520048f | invalid                        | 
+  0x145200491 | invalid                        | invalid
+  0x145200492 | invalid                        | invalid
+  0x145200493 | invalid                        | invalid
+  0x145200494 | invalid                        | invalid
+  0x145200495 | invalid                        | invalid
+  0x145200496 | invalid                        | invalid
+  0x145200497 | invalid                        | invalid
+  0x145200498 | invalid                        | invalid
+  0x145200499 | invalid                        | invalid
+  0x14520049a | invalid                        | 
+  0x14520049b | invalid                        | invalid
+  0x14520049c | invalid                        | invalid
+  0x14520049d | invalid                        | 
+  0x14520049e | invalid                        | invalid
+  0x14520049f | invalid                        | invalid
+  0x1452004a0 | invalid                        | invalid
+  0x1452004a1 | invalid                        | invalid
+  0x1452004a2 | invalid                        | invalid
+  0x1452004a3 | invalid                        | invalid
+  0x1452004a4 | invalid                        | invalid
+  0x1452004a5 | invalid                        | invalid
+  0x1452004a6 | invalid                        | invalid
+  0x1452004a7 | invalid                        | invalid
+  0x1452004a8 | invalid                        | invalid
+  0x1452004a9 | invalid                        | invalid
+  0x1452004aa | invalid                        | invalid
+  0x1452004ab | invalid                        | invalid
+  0x1452004ac | invalid                        | invalid
+  0x1452004ad | invalid                        | invalid
+  0x1452004ae | invalid                        | invalid
+  0x1452004af | invalid                        | invalid
+  0x1452004b0 | invalid                        | invalid
+  0x1452004b1 | invalid                        | invalid
+  0x1452004b2 | invalid                        | invalid
+  0x1452004b3 | invalid                        | invalid
+  0x1452004b4 | invalid                        | invalid
+  0x1452004b5 | invalid                        | invalid
+  0x1452004b6 | invalid                        | invalid
+  0x1452004b7 | invalid                        | invalid
+  0x1452004b8 | invalid                        | invalid
+  0x1452004b9 | invalid                        | invalid
+  0x1452004ba | invalid                        | invalid
+  0x1452004bb | invalid                        | invalid
+  0x1452004bc | invalid                        | invalid
+  0x1452004bd | invalid                        | invalid
+  0x1452004be | invalid                        | invalid
+  0x1452004bf | invalid                        | invalid
+  0x1452004c0 | invalid                        | invalid
+  0x1452004c1 | invalid                        | invalid
+  0x1452004c2 | invalid                        | invalid
+  0x1452004c3 | invalid                        | invalid
+  0x1452004c4 | invalid                        | invalid
+  0x1452004c5 | invalid                        | invalid
+  0x1452004c6 | invalid                        | invalid
+  0x1452004c7 | invalid                        | invalid
+  0x1452004c8 | invalid                        | invalid
+  0x1452004c9 | invalid                        | invalid
+  0x1452004ca | invalid                        | invalid
+  0x1452004cb | invalid                        | invalid
+  0x1452004cc | invalid                        | invalid
+  0x1452004cd | invalid                        | invalid
+  0x1452004ce | invalid                        | invalid
+  0x1452004cf | invalid                        | invalid
+  0x1452004d0 | invalid                        | invalid
+  0x1452004d1 | invalid                        | invalid
+  0x1452004d2 | invalid                        | invalid
+  0x1452004d3 | invalid                        | invalid
+  0x1452004d4 | invalid                        | invalid
+  0x1452004d5 | invalid                        | invalid
+  0x1452004d6 | invalid                        | invalid
+  0x1452004d7 | invalid                        | invalid
+  0x1452004d8 | invalid                        | invalid
+  0x1452004d9 | invalid                        | invalid
+  0x1452004da | invalid                        | invalid
+  0x1452004db | invalid                        | invalid
+  0x1452004dc | invalid                        | invalid
+  0x1452004dd | invalid                        | invalid
+  0x1452004de | invalid                        | invalid
+  0x1452004df | invalid                        | invalid
+  0x1452004e0 | invalid                        | invalid
+  0x1452004e1 | invalid                        | invalid
+  0x1452004e2 | invalid                        | invalid
+  0x1452004e3 | invalid                        | invalid
+  0x1452004e4 | invalid                        | invalid
+  0x1452004e5 | invalid                        | invalid
+  0x1452004e6 | invalid                        | invalid
+  0x1452004e7 | invalid                        | invalid
+  0x1452004e8 | invalid                        | invalid
+  0x1452004e9 | invalid                        | invalid
+  0x1452004ea | invalid                        | invalid
+  0x1452004eb | invalid                        | invalid
+  0x1452004ec | invalid                        | invalid
+  0x1452004ed | invalid                        | invalid
+  0x1452004ee | invalid                        | invalid
+  0x1452004ef | invalid                        | invalid
+  0x1452004f0 | invalid                        | invalid
+  0x1452004f1 | invalid                        | invalid
+  0x1452004f2 | invalid                        | invalid
+  0x1452004f3 | invalid                        | invalid
+  0x1452004f4 | invalid                        | invalid
+  0x1452004f5 | invalid                        | invalid
+  0x1452004f6 | invalid                        | invalid
+  0x1452004f7 | invalid                        | invalid
+  0x1452004f8 | invalid                        | invalid
+  0x1452004f9 | invalid                        | invalid
+  0x1452004fa | invalid                        | invalid
+  0x1452004fb | invalid                        | invalid
+  0x1452004fc | invalid                        | invalid
+  0x1452004fd | invalid                        | invalid
+  0x1452004fe | invalid                        | invalid
+  0x1452004ff | invalid                        | invalid
+  0x145200500 | invalid                        | invalid
+  0x145200501 | invalid                        | invalid
+  0x145200502 | invalid                        | invalid
+  0x145200503 | invalid                        | invalid
+  0x145200504 | invalid                        | invalid
+  0x145200505 | invalid                        | invalid
+  0x145200506 | invalid                        | invalid
+  0x145200507 | invalid                        | invalid
+  0x145200508 | invalid                        | invalid
+  0x145200509 | invalid                        | invalid
+  0x14520050a | invalid                        | invalid
+  0x14520050b | invalid                        | invalid
+  0x14520050c | invalid                        | invalid
+  0x14520050d | invalid                        | invalid
+  0x14520050e | invalid                        | invalid
+  0x14520050f | invalid                        | invalid
+  0x145200510 | invalid                        | invalid
+  0x145200511 | invalid                        | invalid
+  0x145200512 | invalid                        | invalid
+  0x145200513 | invalid                        | invalid
+  0x145200514 | invalid                        | invalid
+  0x145200515 | invalid                        | invalid
+  0x145200516 | invalid                        | invalid
+  0x145200517 | invalid                        | invalid
+  0x145200518 | invalid                        | invalid
+  0x145200519 | invalid                        | invalid
+  0x14520051a | invalid                        | invalid
+  0x14520051b | invalid                        | invalid
+  0x14520051c | invalid                        | invalid
+  0x14520051d | invalid                        | invalid
+  0x14520051e | invalid                        | invalid
+  0x14520051f | invalid                        | invalid
+  0x145200520 | invalid                        | invalid
+  0x145200521 | invalid                        | invalid
+  0x145200522 | invalid                        | invalid
+  0x145200523 | invalid                        | invalid
+  0x145200524 | invalid                        | invalid
+  0x145200525 | invalid                        | invalid
+  0x145200526 | invalid                        | invalid
+  0x145200527 | invalid                        | invalid
+  0x145200528 | invalid                        | invalid
+  0x145200529 | invalid                        | invalid
+  0x14520052a | invalid                        | invalid
+  0x14520052b | invalid                        | invalid
+  0x14520052c | invalid                        | invalid
+  0x14520052d | invalid                        | invalid
+  0x14520052e | invalid                        | invalid
+  0x14520052f | invalid                        | invalid
+  0x145200530 | invalid                        | invalid
+  0x145200531 | invalid                        | invalid
+  0x145200532 | invalid                        | invalid
+  0x145200533 | invalid                        | invalid
+  0x145200534 | invalid                        | invalid
+  0x145200535 | invalid                        | invalid
+  0x145200536 | invalid                        | invalid
+  0x145200537 | invalid                        | invalid
+  0x145200538 | invalid                        | invalid
+  0x145200539 | invalid                        | invalid
+  0x14520053a | invalid                        | invalid
+  0x14520053b | invalid                        | invalid
+  0x14520053c | invalid                        | invalid
+  0x14520053d | invalid                        | invalid
+  0x14520053e | invalid                        | invalid
+  0x14520053f | invalid                        | invalid
+  0x145200540 | invalid                        | invalid
+  0x145200541 | invalid                        | invalid
+  0x145200542 | invalid                        | invalid
+  0x145200543 | invalid                        | invalid
+  0x145200544 | invalid                        | invalid
+  0x145200545 | invalid                        | invalid
+  0x145200546 | invalid                        | invalid
+  0x145200547 | invalid                        | invalid
+  0x145200548 | invalid                        | invalid
+  0x145200549 | invalid                        | invalid
+  0x14520054a | invalid                        | invalid
+  0x14520054b | invalid                        | invalid
+  0x14520054c | invalid                        | invalid
+  0x14520054d | invalid                        | invalid
+  0x14520054e | invalid                        | invalid
+  0x14520054f | invalid                        | invalid
+  0x145200550 | invalid                        | invalid
+  0x145200551 | invalid                        | invalid
+  0x145200552 | invalid                        | invalid
+  0x145200553 | invalid                        | invalid
+  0x145200554 | invalid                        | invalid
+  0x145200555 | invalid                        | invalid
+  0x145200556 | invalid                        | invalid
+  0x145200557 | invalid                        | invalid
+  0x145200558 | invalid                        | invalid
+  0x145200559 | invalid                        | invalid
+  0x14520055a | invalid                        | invalid
+  0x14520055b | invalid                        | invalid
+  0x14520055c | invalid                        | invalid
+  0x14520055d | invalid                        | invalid
+  0x14520055e | invalid                        | invalid
+  0x14520055f | invalid                        | invalid
+  0x145200560 | invalid                        | invalid
+  0x145200561 | invalid                        | invalid
+  0x145200562 | invalid                        | invalid
+  0x145200563 | invalid                        | invalid
+  0x145200564 | invalid                        | invalid
+  0x145200565 | invalid                        | invalid
+  0x145200566 | invalid                        | invalid
+  0x145200567 | invalid                        | invalid
+  0x145200568 | invalid                        | invalid
+  0x145200569 | invalid                        | invalid
+  0x14520056a | invalid                        | invalid
+  0x14520056b | invalid                        | invalid
+  0x14520056c | invalid                        | invalid
+  0x14520056d | invalid                        | invalid
+  0x14520056e | invalid                        | invalid
+  0x14520056f | invalid                        | invalid
+  0x145200570 | invalid                        | invalid
+  0x145200571 | invalid                        | invalid
+  0x145200572 | invalid                        | invalid
+  0x145200573 | invalid                        | invalid
+  0x145200574 | invalid                        | invalid
+  0x145200575 | invalid                        | invalid
+  0x145200576 | invalid                        | invalid
+  0x145200577 | invalid                        | invalid
+  0x145200578 | invalid                        | invalid
+  0x145200579 | invalid                        | invalid
+  0x14520057a | invalid                        | invalid
+  0x14520057b | invalid                        | invalid
+  0x14520057c | invalid                        | invalid
+  0x14520057d | invalid                        | invalid
+  0x14520057e | invalid                        | invalid
+  0x14520057f | invalid                        | invalid
+  0x145200580 | invalid                        | invalid
+  0x145200581 | invalid                        | invalid
+  0x145200582 | invalid                        | invalid
+  0x145200583 | invalid                        | invalid
+  0x145200584 | invalid                        | invalid
+  0x145200585 | invalid                        | invalid
+  0x145200586 | invalid                        | invalid
+  0x145200587 | invalid                        | invalid
+  0x145200588 | invalid                        | invalid
+  0x145200589 | invalid                        | invalid
+  0x14520058a | invalid                        | invalid
+  0x14520058b | invalid                        | invalid
+  0x14520058c | invalid                        | invalid
+  0x14520058d | invalid                        | invalid
+  0x14520058e | invalid                        | invalid
+  0x14520058f | invalid                        | invalid
+  0x145200590 | invalid                        | invalid
+  0x145200591 | invalid                        | invalid
+  0x145200592 | invalid                        | invalid
+  0x145200593 | invalid                        | invalid
+  0x145200594 | invalid                        | invalid
+  0x145200595 | invalid                        | invalid
+  0x145200596 | invalid                        | invalid
+  0x145200597 | invalid                        | invalid
+  0x145200598 | invalid                        | invalid
+  0x145200599 | invalid                        | invalid
+  0x14520059a | invalid                        | invalid
+  0x14520059b | invalid                        | invalid
+  0x14520059c | invalid                        | invalid
+  0x14520059d | invalid                        | invalid
+  0x14520059e | invalid                        | invalid
+  0x14520059f | invalid                        | invalid
+  0x1452005a0 | invalid                        | invalid
+  0x1452005a1 | invalid                        | invalid
+  0x1452005a2 | invalid                        | invalid
+  0x1452005a3 | invalid                        | invalid
+  0x1452005a4 | invalid                        | invalid
+  0x1452005a5 | invalid                        | invalid
+  0x1452005a6 | invalid                        | invalid
+  0x1452005a7 | invalid                        | invalid
+  0x1452005a8 | invalid                        | invalid
+  0x1452005a9 | invalid                        | invalid
+  0x1452005aa | invalid                        | invalid
+  0x1452005ab | invalid                        | invalid
+  0x1452005ac | invalid                        | invalid
+  0x1452005ad | invalid                        | 
+  0x1452005ae | invalid                        | invalid
+  0x1452005af | invalid                        | invalid
+  0x1452005b0 | invalid                        | invalid
+  0x1452005b1 | invalid                        | invalid
+  0x1452005b2 | invalid                        | invalid
+  0x1452005b3 | invalid                        | invalid
+  0x1452005b4 | invalid                        | invalid
+  0x1452005b5 | invalid                        | invalid
+  0x1452005b6 | invalid                        | invalid
+
+----------------------------------------------------------------------
+[FUNCTION] target=0x145b61fb0
+  start=0x145b61fb0 end=0x145b622bc
+  size=0x30c unwind_rva=0x99bf7fc
+  0x145b61fb0 | mov qword [rsp+0x20], rbx      | mov qword [rsp+0x20], rbx
+  0x145b61fb5 | push rbp                       | push rbp
+  0x145b61fb6 | push rsi                       | push rsi
+  0x145b61fb7 | push rdi                       | push rdi
+  0x145b61fb8 | push r12                       | push r12
+  0x145b61fba | push r13                       | push r13
+  0x145b61fbc | push r14                       | push r14
+  0x145b61fbe | push r15                       | push r15
+  0x145b61fc0 | sub rsp, 0x290                 | sub rsp, 0x290
+  0x145b61fc7 | mov rax, qword [rip+0x3f7b032] | mov rax, qword [0x149add000]
+  0x145b61fce | xor rax, rsp                   | xor rax, rsp
+  0x145b61fd1 | mov qword [rsp+0x280], rax     | mov qword [rsp+0x280], rax
+  0x145b61fd9 | mov rsi, r8                    | mov rsi, r8
+  0x145b61fdc | mov r15, rdx                   | mov r15, rdx
+  0x145b61fdf | mov rbx, rcx                   | mov rbx, rcx
+  0x145b61fe2 | xor edx, edx                   | xor edx, edx
+  0x145b61fe4 | mov qword [rcx], rdx           | mov qword [rcx], rdx
+  0x145b61fe7 | add rcx, 0x28                  | add rcx, 0x28
+  0x145b61feb | mov qword [rbx+0x08], rcx      | mov qword [rbx+0x08], rcx
+  0x145b61fef | mov qword [rbx+0x10], rcx      | mov qword [rbx+0x10], rcx
+  0x145b61ff3 | lea rax, qword [rcx+0x1ff]     | lea rax, qword [rcx+0x1ff]
+  0x145b61ffa | mov qword [rbx+0x18], rax      | mov qword [rbx+0x18], rax
+  0x145b61ffe | mov qword [rbx+0x20], rdx      | mov qword [rbx+0x20], rdx
+  0x145b62002 | mov byte [rcx], dl             | mov byte [rcx], dl
+  0x145b62004 | lea r14, qword [rbx+0x228]     | lea r14, qword [rbx+0x228]
+  0x145b6200b | lea rcx, qword [r14+0x20]      | lea rcx, qword [r14+0x20]
+  0x145b6200f | mov qword [r14], rcx           | mov qword [r14], rcx
+  0x145b62012 | mov qword [r14+0x08], rcx      | mov qword [r14+0x08], rcx
+  0x145b62016 | lea rax, qword [rcx+0x1ff]     | lea rax, qword [rcx+0x1ff]
+  0x145b6201d | mov qword [r14+0x10], rax      | mov qword [r14+0x10], rax
+  0x145b62021 | mov qword [r14+0x18], rdx      | mov qword [r14+0x18], rdx
+  0x145b62025 | mov byte [rcx], dl             | mov byte [rcx], dl
+  0x145b62027 | lea r13, qword [rbx+0x448]     | lea r13, qword [rbx+0x448]
+  0x145b6202e | lea rax, qword [r13+0x28]      | lea rax, qword [r13+0x28]
+  0x145b62032 | mov qword [r13+0x18], rdx      | mov qword [r13+0x18], rdx
+  0x145b62036 | mov qword [r13+0x20], rax      | mov qword [r13+0x20], rax
+  0x145b6203a | mov qword [r13+0x08], rax      | mov qword [r13+0x08], rax
+  0x145b6203e | mov qword [r13], rax           | mov qword [r13], rax
+  0x145b62042 | sub rax, 0xffffffffffffff80    | sub rax, 0xffffffffffffff80
+  0x145b62046 | mov qword [r13+0x10], rax      | mov qword [r13+0x10], rax
+  0x145b6204a | mov qword [r13+0xa8], rdx      | mov qword [r13+0xa8], rdx
+  0x145b62051 | mov qword [r13+0xb0], rdx      | mov qword [r13+0xb0], rdx
+  0x145b62058 | mov byte [rbx+0x500], dl       | mov byte [rbx+0x500], dl
+  0x145b6205e | mov dword [rbx+0x504], edx     | mov dword [rbx+0x504], edx
+  0x145b62064 | mov rdi, 0xffffffffffffffff    | mov rdi, 0xffffffffffffffff
+  0x145b6206b | nop dword [rax+rax*1], eax     | nop dword [rax+rax*1], eax
+  0x145b62070 | lea rdi, qword [rdi+0x01]      | lea rdi, qword [rdi+0x01]
+  0x145b62074 | cmp byte [r8+rdi*1], dl        | cmp byte [r8+rdi*1], dl
+  0x145b62078 | jnz 0x145b62070                | jnz 0x145b62070
+  0x145b6207a | mov rbp, rdx                   | mov rbp, rdx
+  0x145b6207d | cmp byte [r8], 0x7b            | cmp byte [r8], 0x7b
+  0x145b62081 | jnz 0x145b620e0                | jnz 0x145b620e0
+  0x145b62083 | mov edx, 0x7d                  | mov edx, 0x7d
+  0x145b62088 | mov rcx, rsi                   | mov rcx, rsi
+  0x145b6208b | call qword [rip+0x287e08f]     | call qword [sym.imp.VCRUNTIME140.dll_strchr]
+  0x145b62091 | mov rbp, rax                   | mov rbp, rax
+  0x145b62094 | test rax, rax                  | test rax, rax
+  0x145b62097 | jz 0x145b620e0                 | jz 0x145b620e0
+  0x145b62099 | movzx eax, byte [rsi+0x01]     | movzx eax, byte [rsi+0x01]
+  0x145b6209d | cmp al, 0x2f                   | cmp al, 0x2f
+  0x145b6209f | jz 0x145b620c0                 | jz 0x145b620c0
+  0x145b620a1 | cmp al, 0x5c                   | cmp al, 0x5c
+  0x145b620a3 | jz 0x145b620c0                 | jz 0x145b620c0
+  0x145b620a5 | lea rdx, qword [r15+0x40]      | lea rdx, qword [r15+0x40]
+  0x145b620a9 | movsx eax, byte [rdx+0x0f]     | movsx eax, byte [rdx+0x0f]
+  0x145b620ad | shr eax, 0x07                  | shr eax, 0x07
+  0x145b620b1 | invalid                        | invalid
+  0x145b620b2 | invalid                        | invalid
+  0x145b620b3 | invalid                        | invalid
+  0x145b620b4 | invalid                        | invalid
+  0x145b620b5 | invalid                        | invalid
+  0x145b620b6 | invalid                        | invalid
+  0x145b620b7 | invalid                        | invalid
+  0x145b620b8 | invalid                        | invalid
+  0x145b620b9 | invalid                        | invalid
+  0x145b620ba | invalid                        | invalid
+  0x145b620bb | invalid                        | invalid
+  0x145b620bc | invalid                        | invalid
+  0x145b620bd | invalid                        | 
+  0x145b620be | invalid                        | invalid
+  0x145b620bf | invalid                        | invalid
+  0x145b620c0 | invalid                        | invalid
+  0x145b620c1 | invalid                        | invalid
+  0x145b620c2 | invalid                        | invalid
+  0x145b620c3 | invalid                        | invalid
+  0x145b620c4 | invalid                        | invalid
+  0x145b620c5 | invalid                        | invalid
+  0x145b620c6 | invalid                        | invalid
+  0x145b620c7 | invalid                        | invalid
+  0x145b620c8 | invalid                        | invalid
+  0x145b620c9 | invalid                        | invalid
+  0x145b620ca | invalid                        | invalid
+  0x145b620cb | invalid                        | invalid
+  0x145b620cc | invalid                        | invalid
+  0x145b620cd | invalid                        | invalid
+  0x145b620ce | invalid                        | invalid
+  0x145b620cf | invalid                        | invalid
+  0x145b620d0 | invalid                        | invalid
+  0x145b620d1 | invalid                        | invalid
+  0x145b620d2 | invalid                        | invalid
+  0x145b620d3 | invalid                        | invalid
+  0x145b620d4 | invalid                        | invalid
+  0x145b620d5 | invalid                        | invalid
+  0x145b620d6 | invalid                        | invalid
+  0x145b620d7 | invalid                        | 
+  0x145b620d8 | invalid                        | invalid
+  0x145b620d9 | invalid                        | invalid
+  0x145b620da | invalid                        | invalid
+  0x145b620db | invalid                        | invalid
+  0x145b620dc | invalid                        | invalid
+  0x145b620dd | invalid                        | invalid
+  0x145b620de | invalid                        | invalid
+  0x145b620df | invalid                        | invalid
+  0x145b620e0 | invalid                        | invalid
+  0x145b620e1 | invalid                        | invalid
+  0x145b620e2 | invalid                        | invalid
+  0x145b620e3 | invalid                        | invalid
+  0x145b620e4 | invalid                        | invalid
+  0x145b620e5 | invalid                        | invalid
+  0x145b620e6 | invalid                        | invalid
+  0x145b620e7 | invalid                        | invalid
+  0x145b620e8 | invalid                        | invalid
+  0x145b620e9 | invalid                        | invalid
+  0x145b620ea | invalid                        | invalid
+  0x145b620eb | invalid                        | invalid
+  0x145b620ec | invalid                        | invalid
+  0x145b620ed | invalid                        | invalid
+  0x145b620ee | invalid                        | invalid
+  0x145b620ef | invalid                        | invalid
+  0x145b620f0 | invalid                        | invalid
+  0x145b620f1 | invalid                        | invalid
+  0x145b620f2 | invalid                        | invalid
+  0x145b620f3 | invalid                        | invalid
+  0x145b620f4 | invalid                        | invalid
+  0x145b620f5 | invalid                        | invalid
+  0x145b620f6 | invalid                        | invalid
+  0x145b620f7 | invalid                        | invalid
+  0x145b620f8 | invalid                        | 
+  0x145b620f9 | invalid                        | invalid
+  0x145b620fa | invalid                        | invalid
+  0x145b620fb | invalid                        | invalid
+  0x145b620fc | invalid                        | invalid
+  0x145b620fd | invalid                        | invalid
+  0x145b620fe | invalid                        | 
+  0x145b620ff | invalid                        | invalid
+  0x145b62100 | invalid                        | invalid
+  0x145b62101 | invalid                        | invalid
+  0x145b62102 | invalid                        | invalid
+  0x145b62103 | invalid                        | invalid
+  0x145b62104 | invalid                        | invalid
+  0x145b62105 | invalid                        | invalid
+  0x145b62106 | invalid                        | invalid
+  0x145b62107 | invalid                        | invalid
+  0x145b62108 | invalid                        | invalid
+  0x145b62109 | invalid                        | invalid
+  0x145b6210a | invalid                        | 
+  0x145b6210b | invalid                        | 
+  0x145b6210c | invalid                        | invalid
+  0x145b6210d | invalid                        | invalid
+  0x145b6210e | invalid                        | 
+  0x145b6210f | invalid                        | invalid
+  0x145b62110 | invalid                        | invalid
+  0x145b62111 | invalid                        | invalid
+  0x145b62112 | invalid                        | invalid
+  0x145b62113 | invalid                        | invalid
+  0x145b62114 | invalid                        | invalid
+  0x145b62115 | invalid                        | invalid
+  0x145b62116 | invalid                        | invalid
+  0x145b62117 | invalid                        | invalid
+  0x145b62118 | invalid                        | invalid
+  0x145b62119 | invalid                        | invalid
+  0x145b6211a | invalid                        | invalid
+  0x145b6211b | invalid                        | invalid
+  0x145b6211c | invalid                        | invalid
+  0x145b6211d | invalid                        | invalid
+  0x145b6211e | invalid                        | invalid
+  0x145b6211f | invalid                        | invalid
+  0x145b62120 | invalid                        | invalid
+  0x145b62121 | invalid                        | 
+  0x145b62122 | invalid                        | 
+  0x145b62123 | invalid                        | invalid
+  0x145b62124 | invalid                        | invalid
+  0x145b62125 | invalid                        | 
+  0x145b62126 | invalid                        | invalid
+  0x145b62127 | invalid                        | invalid
+  0x145b62128 | invalid                        | invalid
+  0x145b62129 | invalid                        | invalid
+  0x145b6212a | invalid                        | invalid
+  0x145b6212b | invalid                        | invalid
+  0x145b6212c | invalid                        | invalid
+  0x145b6212d | invalid                        | invalid
+  0x145b6212e | invalid                        | invalid
+  0x145b6212f | invalid                        | invalid
+  0x145b62130 | invalid                        | invalid
+  0x145b62131 | invalid                        | invalid
+  0x145b62132 | invalid                        | invalid
+  0x145b62133 | invalid                        | invalid
+  0x145b62134 | invalid                        | invalid
+  0x145b62135 | invalid                        | invalid
+  0x145b62136 | invalid                        | invalid
+  0x145b62137 | invalid                        | 
+  0x145b62138 | invalid                        | invalid
+  0x145b62139 | invalid                        | invalid
+  0x145b6213a | invalid                        | invalid
+  0x145b6213b | invalid                        | invalid
+  0x145b6213c | invalid                        | invalid
+  0x145b6213d | invalid                        | invalid
+  0x145b6213e | invalid                        | invalid
+  0x145b6213f | invalid                        | invalid
+  0x145b62140 | invalid                        | invalid
+  0x145b62141 | invalid                        | invalid
+  0x145b62142 | invalid                        | invalid
+  0x145b62143 | invalid                        | invalid
+  0x145b62144 | invalid                        | invalid
+  0x145b62145 | invalid                        | invalid
+  0x145b62146 | invalid                        | invalid
+  0x145b62147 | invalid                        | invalid
+  0x145b62148 | invalid                        | invalid
+  0x145b62149 | invalid                        | invalid
+  0x145b6214a | invalid                        | invalid
+  0x145b6214b | invalid                        | invalid
+  0x145b6214c | invalid                        | invalid
+  0x145b6214d | invalid                        | 
+  0x145b6214e | invalid                        | invalid
+  0x145b6214f | invalid                        | invalid
+  0x145b62150 | invalid                        | invalid
+  0x145b62151 | invalid                        | invalid
+  0x145b62152 | invalid                        | invalid
+  0x145b62153 | invalid                        | invalid
+  0x145b62154 | invalid                        | invalid
+  0x145b62155 | invalid                        | invalid
+  0x145b62156 | invalid                        | invalid
+  0x145b62157 | invalid                        | invalid
+  0x145b62158 | invalid                        | invalid
+  0x145b62159 | invalid                        | invalid
+  0x145b6215a | invalid                        | invalid
+  0x145b6215b | invalid                        | invalid
+  0x145b6215c | invalid                        | invalid
+  0x145b6215d | invalid                        | invalid
+  0x145b6215e | invalid                        | invalid
+  0x145b6215f | invalid                        | invalid
+  0x145b62160 | invalid                        | invalid
+  0x145b62161 | invalid                        | invalid
+  0x145b62162 | invalid                        | invalid
+  0x145b62163 | invalid                        | 
+  0x145b62164 | invalid                        | invalid
+  0x145b62165 | invalid                        | invalid
+  0x145b62166 | invalid                        | invalid
+  0x145b62167 | invalid                        | invalid
+  0x145b62168 | invalid                        | invalid
+  0x145b62169 | invalid                        | invalid
+  0x145b6216a | invalid                        | invalid
+  0x145b6216b | invalid                        | invalid
+  0x145b6216c | invalid                        | invalid
+  0x145b6216d | invalid                        | invalid
+  0x145b6216e | invalid                        | invalid
+  0x145b6216f | invalid                        | invalid
+  0x145b62170 | invalid                        | invalid
+  0x145b62171 | invalid                        | invalid
+  0x145b62172 | invalid                        | invalid
+  0x145b62173 | invalid                        | invalid
+  0x145b62174 | invalid                        | invalid
+  0x145b62175 | invalid                        | invalid
+  0x145b62176 | invalid                        | invalid
+  0x145b62177 | invalid                        | invalid
+  0x145b62178 | invalid                        | invalid
+  0x145b62179 | invalid                        | invalid
+  0x145b6217a | invalid                        | invalid
+  0x145b6217b | invalid                        | invalid
+  0x145b6217c | invalid                        | invalid
+  0x145b6217d | invalid                        | invalid
+  0x145b6217e | invalid                        | invalid
+  0x145b6217f | invalid                        | invalid
+  0x145b62180 | invalid                        | invalid
+  0x145b62181 | invalid                        | invalid
+  0x145b62182 | invalid                        | invalid
+  0x145b62183 | invalid                        | 
+  0x145b62184 | invalid                        | invalid
+  0x145b62185 | invalid                        | invalid
+  0x145b62186 | invalid                        | invalid
+  0x145b62187 | invalid                        | invalid
+  0x145b62188 | invalid                        | invalid
+  0x145b62189 | invalid                        | invalid
+  0x145b6218a | invalid                        | invalid
+  0x145b6218b | invalid                        | invalid
+  0x145b6218c | invalid                        | invalid
+  0x145b6218d | invalid                        | invalid
+  0x145b6218e | invalid                        | invalid
+  0x145b6218f | invalid                        | invalid
+  0x145b62190 | invalid                        | invalid
+  0x145b62191 | invalid                        | invalid
+  0x145b62192 | invalid                        | invalid
+  0x145b62193 | invalid                        | 
+  0x145b62194 | invalid                        | invalid
+  0x145b62195 | invalid                        | invalid
+  0x145b62196 | invalid                        | invalid
+  0x145b62197 | invalid                        | invalid
+  0x145b62198 | invalid                        | invalid
+  0x145b62199 | invalid                        | invalid
+  0x145b6219a | invalid                        | invalid
+  0x145b6219b | invalid                        | invalid
+  0x145b6219c | invalid                        | invalid
+  0x145b6219d | invalid                        | invalid
+  0x145b6219e | invalid                        | invalid
+  0x145b6219f | invalid                        | invalid
+  0x145b621a0 | invalid                        | invalid
+  0x145b621a1 | invalid                        | invalid
+  0x145b621a2 | invalid                        | invalid
+  0x145b621a3 | invalid                        | 
+  0x145b621a4 | invalid                        | invalid
+  0x145b621a5 | invalid                        | invalid
+  0x145b621a6 | invalid                        | invalid
+  0x145b621a7 | invalid                        | invalid
+  0x145b621a8 | invalid                        | invalid
+  0x145b621a9 | invalid                        | invalid
+  0x145b621aa | invalid                        | invalid
+  0x145b621ab | invalid                        | invalid
+  0x145b621ac | invalid                        | invalid
+  0x145b621ad | invalid                        | invalid
+  0x145b621ae | invalid                        | invalid
+  0x145b621af | invalid                        | invalid
+  0x145b621b0 | invalid                        | invalid
+  0x145b621b1 | invalid                        | invalid
+  0x145b621b2 | invalid                        | invalid
+  0x145b621b3 | invalid                        | invalid
+  0x145b621b4 | invalid                        | invalid
+  0x145b621b5 | invalid                        | invalid
+  0x145b621b6 | invalid                        | invalid
+  0x145b621b7 | invalid                        | invalid
+  0x145b621b8 | invalid                        | invalid
+  0x145b621b9 | invalid                        | invalid
+  0x145b621ba | invalid                        | invalid
+  0x145b621bb | invalid                        | invalid
+  0x145b621bc | invalid                        | invalid
+  0x145b621bd | invalid                        | invalid
+  0x145b621be | invalid                        | invalid
+  0x145b621bf | invalid                        | invalid
+  0x145b621c0 | invalid                        | invalid
+  0x145b621c1 | invalid                        | invalid
+  0x145b621c2 | invalid                        | invalid
+  0x145b621c3 | invalid                        | invalid
+  0x145b621c4 | invalid                        | invalid
+  0x145b621c5 | invalid                        | invalid
+  0x145b621c6 | invalid                        | invalid
+  0x145b621c7 | invalid                        | invalid
+  0x145b621c8 | invalid                        | invalid
+  0x145b621c9 | invalid                        | invalid
+  0x145b621ca | invalid                        | invalid
+  0x145b621cb | invalid                        | invalid
+  0x145b621cc | invalid                        | invalid
+  0x145b621cd | invalid                        | invalid
+  0x145b621ce | invalid                        | invalid
+  0x145b621cf | invalid                        | invalid
+  0x145b621d0 | invalid                        | invalid
+  0x145b621d1 | invalid                        | invalid
+  0x145b621d2 | invalid                        | invalid
+  0x145b621d3 | invalid                        | invalid
+  0x145b621d4 | invalid                        | invalid
+  0x145b621d5 | invalid                        | invalid
+  0x145b621d6 | invalid                        | invalid
+  0x145b621d7 | invalid                        | invalid
+  0x145b621d8 | invalid                        | invalid
+  0x145b621d9 | invalid                        | invalid
+  0x145b621da | invalid                        | invalid
+  0x145b621db | invalid                        | invalid
+  0x145b621dc | invalid                        | invalid
+  0x145b621dd | invalid                        | invalid
+  0x145b621de | invalid                        | invalid
+  0x145b621df | invalid                        | invalid
+  0x145b621e0 | invalid                        | invalid
+  0x145b621e1 | invalid                        | invalid
+  0x145b621e2 | invalid                        | invalid
+  0x145b621e3 | invalid                        | invalid
+  0x145b621e4 | invalid                        | invalid
+  0x145b621e5 | invalid                        | invalid
+  0x145b621e6 | invalid                        | invalid
+  0x145b621e7 | invalid                        | invalid
+  0x145b621e8 | invalid                        | invalid
+  0x145b621e9 | invalid                        | invalid
+  0x145b621ea | invalid                        | invalid
+  0x145b621eb | invalid                        | invalid
+  0x145b621ec | invalid                        | invalid
+  0x145b621ed | invalid                        | invalid
+  0x145b621ee | invalid                        | invalid
+  0x145b621ef | invalid                        | invalid
+  0x145b621f0 | invalid                        | invalid
+  0x145b621f1 | invalid                        | invalid
+  0x145b621f2 | invalid                        | invalid
+  0x145b621f3 | invalid                        | invalid
+
+----------------------------------------------------------------------
+[FUNCTION] target=0x145b63f20
+  start=0x145b63f20 end=0x145b6402e
+  size=0x10e unwind_rva=0x99bfb10
+  0x145b63f20 | push rbx                       | push rbx
+  0x145b63f22 | push rsi                       | push rsi
+  0x145b63f23 | push rdi                       | push rdi
+  0x145b63f24 | sub rsp, 0x560                 | sub rsp, 0x560
+  0x145b63f2b | mov rax, qword [rip+0x3f790ce] | mov rax, qword [0x149add000]
+  0x145b63f32 | xor rax, rsp                   | xor rax, rsp
+  0x145b63f35 | mov qword [rsp+0x550], rax     | mov qword [rsp+0x550], rax
+  0x145b63f3d | mov rsi, r8                    | mov rsi, r8
+  0x145b63f40 | mov rdi, rcx                   | mov rdi, rcx
+  0x145b63f43 | mov dword [rsp+0x20], 0x00     | mov dword [rsp+0x20], 0x00
+  0x145b63f4b | mov r8, rdx                    | mov r8, rdx
+  0x145b63f4e | mov rdx, qword [rcx+0x10]      | mov rdx, qword [rcx+0x10]
+  0x145b63f52 | lea rcx, qword [rsp+0x30]      | lea rcx, qword [rsp+0x30]
+  0x145b63f57 | call 0x145b61fb0               | call 0x145b61fb0
+  0x145b63f5c | cmp byte [rsp+0x530], 0x00     | cmp byte [rsp+0x530], 0x00
+  0x145b63f64 | jnz 0x145b63f6b                | jnz 0x145b63f6b
+  0x145b63f66 | xor dil, dil                   | xor dil, dil
+  0x145b63f69 | jmp 0x145b63fc1                | jmp 0x145b63fc1
+  0x145b63f6b | mov rcx, qword [rsp+0x30]      | mov rcx, qword [rsp+0x30]
+  0x145b63f70 | test rcx, rcx                  | test rcx, rcx
+  0x145b63f73 | jnz 0x145b63fad                | jnz 0x145b63fad
+  0x145b63f75 | mov rbx, qword [rdi+0x10]      | mov rbx, qword [rdi+0x10]
+  0x145b63f79 | mov rcx, rbx                   | mov rcx, rbx
+  0x145b63f7c | call qword [rip+0x287b6c6]     | call qword [sym.imp.KERNEL32.dll_EnterCriticalSection]
+  0x145b63f82 | mov rdx, qword [rsp+0x258]     | mov rdx, qword [rsp+0x258]
+  0x145b63f8a | and rdx, 0xfffffffffffffffc    | and rdx, 0xfffffffffffffffc
+  0x145b63f8e | mov r8, rsi                    | mov r8, rsi
+  0x145b63f91 | mov rcx, qword [rdi+0x10]      | mov rcx, qword [rdi+0x10]
+  0x145b63f95 | call 0x145b603a0               | call 0x145b603a0
+  0x145b63f9a | movzx edi, al                  | movzx edi, al
+  0x145b63f9d | test rbx, rbx                  | test rbx, rbx
+  0x145b63fa0 | jz 0x145b63fc1                 | jz 0x145b63fc1
+  0x145b63fa2 | mov rcx, rbx                   | mov rcx, rbx
+  0x145b63fa5 | call qword [rip+0x287b6a5]     | call qword [sym.imp.KERNEL32.dll_LeaveCriticalSection]
+  0x145b63fab | jmp 0x145b63fc1                | jmp 0x145b63fc1
+  0x145b63fad | mov rax, qword [rcx]           | mov rax, qword [rcx]
+  0x145b63fb0 | mov r8, rsi                    | mov r8, rsi
+  0x145b63fb3 | lea rdx, qword [rsp+0x538]     | lea rdx, qword [rsp+0x538]
+  0x145b63fbb | call qword [rax+0x20]          | call qword [rax+0x20]
+  0x145b63fbe | movzx edi, al                  | movzx edi, al
+  0x145b63fc1 | mov rdx, qword [rsp+0x478]     | mov rdx, qword [rsp+0x478]
+  0x145b63fc9 | test rdx, rdx                  | test rdx, rdx
+  0x145b63fcc | jz 0x145b63ff6                 | jz 0x145b63ff6
+  0x145b63fce | mov r8, qword [rsp+0x488]      | mov r8, qword [rsp+0x488]
+  0x145b63fd6 | sub r8, rdx                    | sub r8, rdx
+  0x145b63fd9 | and r8, 0xfffffffffffffff0     | and r8, 0xfffffffffffffff0
+  0x145b63fdd | cmp rdx, qword [rsp+0x498]     | cmp rdx, qword [rsp+0x498]
+  0x145b63fe5 | jz 0x145b63ff6                 | jz 0x145b63ff6
+  0x145b63fe7 | lea rcx, qword [rsp+0x490]     | lea rcx, qword [rsp+0x490]
+  0x145b63fef | call qword [rip+0x3f88d3b]     | call qword [0x149aecd30]
+  0x145b63ff5 | nop                            | nop
+  0x145b63ff6 | lea rcx, qword [rsp+0x258]     | lea rcx, qword [rsp+0x258]
+  0x145b63ffe | call 0x140cbb270               | call 0x140cbb270
+  0x145b64003 | nop                            | nop
+  0x145b64004 | lea rcx, qword [rsp+0x38]      | lea rcx, qword [rsp+0x38]
+  0x145b64009 | call 0x140cbb270               | call 0x140cbb270
+  0x145b6400e | nop                            | nop
+  0x145b6400f | movzx eax, dil                 | movzx eax, dil
+  0x145b64013 | mov rcx, qword [rsp+0x550]     | mov rcx, qword [rsp+0x550]
+  0x145b6401b | xor rcx, rsp                   | xor rcx, rsp
+  0x145b6401e | invalid                        | 
+  0x145b6401f | invalid                        | 
+  0x145b64021 | invalid                        | invalid
+  0x145b64022 | invalid                        | invalid
+  0x145b64023 | invalid                        | invalid
+  0x145b64024 | invalid                        | invalid
+  0x145b64025 | invalid                        | invalid
+  0x145b64026 | invalid                        | invalid
+  0x145b64027 | invalid                        | invalid
+  0x145b64028 | invalid                        | invalid
+  0x145b64029 | invalid                        | invalid
+  0x145b6402a | invalid                        | invalid
+  0x145b6402b | invalid                        | invalid
+  0x145b6402c | invalid                        | invalid
+  0x145b6402d | invalid                        | invalid
+
+----------------------------------------------------------------------
+[FUNCTION] target=0x145b603a0
+  start=0x145b603a0 end=0x145b604b2
+  size=0x112 unwind_rva=0x99bf68c
+  0x145b603a0 | mov qword [rsp+0x20], rbx      | mov qword [rsp+0x20], rbx
+  0x145b603a5 | push rbp                       | push rbp
+  0x145b603a6 | push rsi                       | push rsi
+  0x145b603a7 | push rdi                       | push rdi
+  0x145b603a8 | sub rsp, 0xe0                  | sub rsp, 0xe0
+  0x145b603af | mov rax, qword [rip+0x3f7cc4a] | mov rax, qword [0x149add000]
+  0x145b603b6 | xor rax, rsp                   | xor rax, rsp
+  0x145b603b9 | mov qword [rsp+0xd8], rax      | mov qword [rsp+0xd8], rax
+  0x145b603c1 | lea rax, qword [rsp+0x48]      | lea rax, qword [rsp+0x48]
+  0x145b603c6 | mov qword [rsp+0x38], 0x00     | mov qword [rsp+0x38], 0x00
+  0x145b603cf | mov qword [rsp+0x40], rax      | mov qword [rsp+0x40], rax
+  0x145b603d4 | mov rdi, rcx                   | mov rdi, rcx
+  0x145b603d7 | lea rax, qword [rsp+0x48]      | lea rax, qword [rsp+0x48]
+  0x145b603dc | mov rbp, r8                    | mov rbp, r8
+  0x145b603df | mov qword [rsp+0x28], rax      | mov qword [rsp+0x28], rax
+  0x145b603e4 | lea rcx, qword [rsp+0x20]      | lea rcx, qword [rsp+0x20]
+  0x145b603e9 | lea rax, qword [rsp+0x48]      | lea rax, qword [rsp+0x48]
+  0x145b603ee | mov qword [rsp+0x20], rax      | mov qword [rsp+0x20], rax
+  0x145b603f3 | lea rax, qword [rsp+0xc8]      | lea rax, qword [rsp+0xc8]
+  0x145b603fb | mov qword [rsp+0x30], rax      | mov qword [rsp+0x30], rax
+  0x145b60400 | call 0x145b5eb80               | call 0x145b5eb80
+  0x145b60405 | mov rsi, qword [rsp+0x20]      | mov rsi, qword [rsp+0x20]
+  0x145b6040a | mov rcx, qword [rdi+0x38]      | mov rcx, qword [rdi+0x38]
+  0x145b6040e | mov rbx, rsi                   | mov rbx, rsi
+  0x145b60411 | mov rdi, qword [rsp+0x28]      | mov rdi, qword [rsp+0x28]
+  0x145b60416 | cmp rsi, rdi                   | cmp rsi, rdi
+  0x145b60419 | jz 0x145b6043d                 | jz 0x145b6043d
+  0x145b6041b | nop dword [rax+rax*1], eax     | nop dword [rax+rax*1], eax
+  0x145b60420 | mov r8, qword [rbx+0x08]       | mov r8, qword [rbx+0x08]
+  0x145b60424 | mov rdx, qword [rbx]           | mov rdx, qword [rbx]
+  0x145b60427 | call 0x145b619e0               | call 0x145b619e0
+  0x145b6042c | mov rcx, rax                   | mov rcx, rax
+  0x145b6042f | test rax, rax                  | test rax, rax
+  0x145b60432 | jz 0x145b604ae                 | jz 0x145b604ae
+  0x145b60434 | add rbx, 0x10                  | add rbx, 0x10
+  0x145b60438 | cmp rbx, rdi                   | cmp rbx, rdi
+  0x145b6043b | jnz 0x145b60420                | jnz 0x145b60420
+  0x145b6043d | xorps xmm0, xmm0               | xorps xmm0, xmm0
+  0x145b60440 | mov eax, 0x01                  | mov eax, 0x01
+  0x145b60445 | movups xmmword [rbp], xmm0     | movups xmmword [rbp], xmm0
+  0x145b60449 | mov edx, 0x05                  | mov edx, 0x05
+  0x145b6044e | mov bl, 0x01                   | mov bl, 0x01
+  0x145b60450 | movups xmmword [rbp+0x10], xmm0 | movups xmmword [rbp+0x10], xmm0
+  0x145b60454 | mov byte [rbp+0x18], 0x01      | mov byte [rbp+0x18], 0x01
+  0x145b60458 | cmp qword [rcx], 0x00          | cmp qword [rcx], 0x00
+  0x145b6045c | cmovnz eax, edx                | cmovnz eax, edx
+  0x145b6045f | mov byte [rbp+0x18], al        | mov byte [rbp+0x18], al
+  0x145b60462 | test rsi, rsi                  | test rsi, rsi
+  0x145b60465 | jz 0x145b60488                 | jz 0x145b60488
+  0x145b60467 | cmp rsi, qword [rsp+0x40]      | cmp rsi, qword [rsp+0x40]
+  0x145b6046c | jz 0x145b60488                 | jz 0x145b60488
+  0x145b6046e | mov r8, qword [rsp+0x30]       | mov r8, qword [rsp+0x30]
+  0x145b60473 | lea rcx, qword [rsp+0x38]      | lea rcx, qword [rsp+0x38]
+  0x145b60478 | sub r8, rsi                    | sub r8, rsi
+  0x145b6047b | mov rdx, rsi                   | mov rdx, rsi
+  0x145b6047e | and r8, 0xfffffffffffffff0     | and r8, 0xfffffffffffffff0
+  0x145b60482 | call qword [rip+0x3f8c8a8]     | call qword [0x149aecd30]
+  0x145b60488 | movzx eax, bl                  | movzx eax, bl
+  0x145b6048b | mov rcx, qword [rsp+0xd8]      | mov rcx, qword [rsp+0xd8]
+  0x145b60493 | xor rcx, rsp                   | xor rcx, rsp
+  0x145b60496 | call 0x146dfc5b0               | call 0x146dfc5b0
+  0x145b6049b | invalid                        | 
+  0x145b6049c | invalid                        | 
+  0x145b6049d | pushfq                         | pushfq
+  0x145b6049e | and al, 0x18                   | and al, 0x18
+  0x145b604a1 | invalid                        | invalid
+  0x145b604a2 | invalid                        | invalid
+  0x145b604a3 | invalid                        | invalid
+  0x145b604a4 | invalid                        | invalid
+  0x145b604a5 | invalid                        | invalid
+  0x145b604a6 | invalid                        | invalid
+  0x145b604a7 | invalid                        | invalid
+  0x145b604a8 | invalid                        | 
+  0x145b604a9 | invalid                        | invalid
+  0x145b604aa | invalid                        | invalid
+  0x145b604ab | invalid                        | invalid
+  0x145b604ac | invalid                        | invalid
+  0x145b604ad | invalid                        | invalid
+  0x145b604ae | invalid                        | invalid
+  0x145b604af | invalid                        | invalid
+  0x145b604b0 | invalid                        | invalid
+  0x145b604b1 | invalid                        | invalid
+
+----------------------------------------------------------------------
+[FUNCTION] target=0x14261fe10
+  start=0x14261fe10 end=0x14261fe63
+  size=0x53 unwind_rva=0x93f6420
+  0x14261fe10 | sub rsp, 0x78                  | sub rsp, 0x78
+  0x14261fe14 | mov rax, qword [rsp+0xa8]      | mov rax, qword [rsp+0xa8]
+  0x14261fe1c | mov dword [rsp+0x68], 0x03     | mov dword [rsp+0x68], 0x03
+  0x14261fe24 | mov qword [rsp+0x60], rax      | mov qword [rsp+0x60], rax
+  0x14261fe29 | mov rax, qword [rsp+0xa0]      | mov rax, qword [rsp+0xa0]
+  0x14261fe31 | mov qword [rsp+0x58], rax      | mov qword [rsp+0x58], rax
+  0x14261fe36 | xor eax, eax                   | xor eax, eax
+  0x14261fe38 | mov qword [rsp+0x50], rax      | mov qword [rsp+0x50], rax
+  0x14261fe3d | mov qword [rsp+0x48], rax      | mov qword [rsp+0x48], rax
+  0x14261fe42 | mov qword [rsp+0x40], rax      | mov qword [rsp+0x40], rax
+  0x14261fe47 | mov qword [rsp+0x38], rax      | mov qword [rsp+0x38], rax
+  0x14261fe4c | mov dword [rsp+0x30], eax      | mov dword [rsp+0x30], eax
+  0x14261fe50 | mov dword [rsp+0x28], eax      | mov dword [rsp+0x28], eax
+  0x14261fe54 | mov dword [rsp+0x20], eax      | mov dword [rsp+0x20], eax
+  0x14261fe58 | call qword [rip+0x5dc108a]     | call qword [sym.imp.oo2core_9_win64.dll_OodleLZ_Decompress]
+  0x14261fe5e | add rsp, 0x78                  | add rsp, 0x78
+  0x14261fe62 | ret                            | ret
+
+----------------------------------------------------------------------
+[FUNCTION] target=0x1451fffc3
+  start=0x1451ffe9c end=0x145200370
+  size=0x4d4 unwind_rva=0x991de50
+  0x1451ffe9c | mov qword [rsp+0xf8], r13      | mov qword [rsp+0xf8], r13
+  0x1451ffea4 | cmp cl, 0x08                   | cmp cl, 0x08
+  0x1451ffea7 | jnbe 0x1451fffeb               | jnbe 0x1451fffeb
+  0x1451ffead | test cl, 0x01                  | test cl, 0x01
+  0x1451ffeb0 | jnz 0x1451fffeb                | jnz 0x1451fffeb
+  0x1451ffeb6 | movzx ecx, al                  | movzx ecx, al
+  0x1451ffeb9 | call 0x14261fda0               | call 0x14261fda0
+  0x1451ffebe | xor ebx, ebx                   | xor ebx, ebx
+  0x1451ffec0 | mov rdi, 0xffffffffffffffff    | mov rdi, 0xffffffffffffffff
+  0x1451ffec7 | cmp eax, edi                   | cmp eax, edi
+  0x1451ffec9 | jz 0x1451ffed8                 | jz 0x1451ffed8
+  0x1451ffecb | mov rdx, rdi                   | mov rdx, rdi
+  0x1451ffece | mov ecx, eax                   | mov ecx, eax
+  0x1451ffed0 | call qword [rip+0x31e101a]     | call qword [sym.imp.oo2core_9_win64.dll_OodleLZDecoder_MemorySizeNeeded]
+  0x1451ffed6 | jmp 0x1451ffeda                | jmp 0x1451ffeda
+  0x1451ffed8 | mov eax, ebx                   | mov eax, ebx
+  0x1451ffeda | movsxd r13, eax                | movsxd r13, eax
+  0x1451ffedd | mov qword [rbp+0x67], r13      | mov qword [rbp+0x67], r13
+  0x1451ffee1 | call 0x140caee80               | call 0x140caee80
+  0x1451ffee6 | mov r15, rax                   | mov r15, rax
+  0x1451ffee9 | mov qword [rbp-0x49], rax      | mov qword [rbp-0x49], rax
+  0x1451ffeed | mov qword [rbp-0x41], rbx      | mov qword [rbp-0x41], rbx
+  0x1451ffef1 | mov rbx, r13                   | mov rbx, r13
+  0x1451ffef4 | mov rcx, qword [rax]           | mov rcx, qword [rax]
+  0x1451ffef7 | mov edx, dword [r15+0x08]      | mov edx, dword [r15+0x08]
+  0x1451ffefb | mov qword [rbp-0x39], rcx      | mov qword [rbp-0x39], rcx
+  0x1451ffeff | mov ecx, dword [rax+0x0c]      | mov ecx, dword [rax+0x0c]
+  0x1451fff02 | mov eax, 0x01                  | mov eax, 0x01
+  0x1451fff07 | cmp r13, rax                   | cmp r13, rax
+  0x1451fff0a | mov dword [rbp-0x31], ecx      | mov dword [rbp-0x31], ecx
+  0x1451fff0d | mov dword [rbp-0x2d], eax      | mov dword [rbp-0x2d], eax
+  0x1451fff10 | cmovb rbx, rax                 | cmovb rbx, rax
+  0x1451fff14 | add rcx, 0x0f                  | add rcx, 0x0f
+  0x1451fff18 | and rcx, 0xfffffffffffffff0    | and rcx, 0xfffffffffffffff0
+  0x1451fff1c | lea rax, qword [rcx+0x10]      | lea rax, qword [rcx+0x10]
+  0x1451fff20 | add rax, rbx                   | add rax, rbx
+  0x1451fff23 | cmp rax, rdx                   | cmp rax, rdx
+  0x1451fff26 | jnbe 0x1451fff32               | jnbe 0x1451fff32
+  0x1451fff28 | mov r13, qword [r15]           | mov r13, qword [r15]
+  0x1451fff2b | add r13, rcx                   | add r13, rcx
+  0x1451fff2e | add ebx, ecx                   | add ebx, ecx
+  0x1451fff30 | jmp 0x1451fff6d                | jmp 0x1451fff6d
+  0x1451fff32 | mov r8, qword [r15]            | mov r8, qword [r15]
+  0x1451fff35 | test r8, r8                    | test r8, r8
+  0x1451fff38 | jz 0x1451fff5a                 | jz 0x1451fff5a
+  0x1451fff3a | mov dword [r8+rdx*1-0x0c], edx | mov dword [r8+rdx*1-0x0c], edx
+  0x1451fff3f | lea rcx, qword [rdx-0x10]      | lea rcx, qword [rdx-0x10]
+  0x1451fff43 | add rcx, r8                    | add rcx, r8
+  0x1451fff46 | mov eax, ecx                   | mov eax, ecx
+  0x1451fff48 | sub eax, dword [r15]           | sub eax, dword [r15]
+  0x1451fff4b | mov dword [rcx], eax           | mov dword [rcx], eax
+  0x1451fff4d | mov rax, qword [r15+0x10]      | mov rax, qword [r15+0x10]
+  0x1451fff51 | mov qword [r8+rdx*1-0x08], rax | mov qword [r8+rdx*1-0x08], rax
+  0x1451fff56 | mov qword [r15+0x10], rcx      | mov qword [r15+0x10], rcx
+  0x1451fff5a | lea rcx, qword [rbx+0x10]      | lea rcx, qword [rbx+0x10]
+  0x1451fff5e | lea rdx, qword [r15+0x08]      | lea rdx, qword [r15+0x08]
+  0x1451fff62 | call 0x140caf030               | call 0x140caf030
+  0x1451fff67 | mov r13, rax                   | mov r13, rax
+  0x1451fff6a | mov qword [r15], rax           | mov qword [r15], rax
+  0x1451fff6d | mov dword [r15+0x0c], ebx      | mov dword [r15+0x0c], ebx
+  0x1451fff71 | mov r15, qword [rsi+0x08]      | mov r15, qword [rsi+0x08]
+  0x1451fff75 | test r15, r15                  | test r15, r15
+  0x1451fff78 | jnz 0x1451fff82                | jnz 0x1451fff82
+  0x1451fff7a | mov edx, dword [rsi+0x28]      | mov edx, dword [rsi+0x28]
+  0x1451fff7d | mov rcx, qword [rsi]           | mov rcx, qword [rsi]
+  0x1451fff80 | jmp 0x1451fffae                | jmp 0x1451fffae
+  0x1451fff82 | mov r8d, dword [rsi+0x28]      | mov r8d, dword [rsi+0x28]
+  0x1451fff86 | mov rcx, r14                   | mov rcx, r14
+  0x1451fff89 | mov ebx, dword [rsi+0x2c]      | mov ebx, dword [rsi+0x2c]
+  0x1451fff8c | mov rdx, qword [rsi]           | mov rdx, qword [rsi]
+  0x1451fff8f | add ebx, r8d                   | add ebx, r8d
+  0x1451fff92 | call 0x146dfeeae               | call 0x146dfeeae
+  0x1451fff97 | mov ecx, dword [rsi+0x28]      | mov ecx, dword [rsi+0x28]
+  0x1451fff9a | invalid                        | 
+  0x1451fff9b | invalid                        | 
+  0x1451fff9d | invalid                        | invalid
+  0x1451fff9e | invalid                        | invalid
+  0x1451fff9f | invalid                        | invalid
+  0x1451fffa0 | invalid                        | invalid
+  0x1451fffa1 | invalid                        | invalid
+  0x1451fffa2 | invalid                        | invalid
+  0x1451fffa3 | invalid                        | invalid
+  0x1451fffa4 | invalid                        | invalid
+  0x1451fffa5 | invalid                        | invalid
+  0x1451fffa6 | invalid                        | invalid
+  0x1451fffa7 | invalid                        | invalid
+  0x1451fffa8 | invalid                        | invalid
+  0x1451fffa9 | invalid                        | invalid
+  0x1451fffaa | invalid                        | invalid
+  0x1451fffab | invalid                        | invalid
+  0x1451fffac | invalid                        | invalid
+  0x1451fffad | invalid                        | invalid
+  0x1451fffae | invalid                        | invalid
+  0x1451fffaf | invalid                        | invalid
+  0x1451fffb0 | invalid                        | invalid
+  0x1451fffb1 | invalid                        | invalid
+  0x1451fffb2 | invalid                        | invalid
+  0x1451fffb3 | invalid                        | invalid
+  0x1451fffb4 | invalid                        | invalid
+  0x1451fffb5 | invalid                        | invalid
+  0x1451fffb6 | invalid                        | invalid
+  0x1451fffb7 | invalid                        | invalid
+  0x1451fffb8 | invalid                        | invalid
+  0x1451fffb9 | invalid                        | invalid
+  0x1451fffba | invalid                        | invalid
+  0x1451fffbb | invalid                        | invalid
+  0x1451fffbc | invalid                        | invalid
+  0x1451fffbd | invalid                        | invalid
+  0x1451fffbe | invalid                        | invalid
+  0x1451fffbf | invalid                        | invalid
+  0x1451fffc0 | invalid                        | invalid
+  0x1451fffc1 | invalid                        | invalid
+  0x1451fffc2 | invalid                        | invalid
+  0x1451fffc3 | invalid                        | invalid
+  0x1451fffc4 | invalid                        | invalid
+  0x1451fffc5 | invalid                        | invalid
+  0x1451fffc6 | invalid                        | invalid
+  0x1451fffc7 | invalid                        | invalid
+  0x1451fffc8 | invalid                        | invalid
+  0x1451fffc9 | invalid                        | invalid
+  0x1451fffca | invalid                        | invalid
+  0x1451fffcb | invalid                        | invalid
+  0x1451fffcc | invalid                        | invalid
+  0x1451fffcd | invalid                        | invalid
+  0x1451fffce | invalid                        | invalid
+  0x1451fffcf | invalid                        | invalid
+  0x1451fffd0 | invalid                        | invalid
+  0x1451fffd1 | invalid                        | invalid
+  0x1451fffd2 | invalid                        | invalid
+  0x1451fffd3 | invalid                        | invalid
+  0x1451fffd4 | invalid                        | invalid
+  0x1451fffd5 | invalid                        | invalid
+  0x1451fffd6 | invalid                        | invalid
+  0x1451fffd7 | invalid                        | invalid
+  0x1451fffd8 | invalid                        | invalid
+  0x1451fffd9 | invalid                        | invalid
+  0x1451fffda | invalid                        | invalid
+  0x1451fffdb | invalid                        | invalid
+  0x1451fffdc | invalid                        | invalid
+  0x1451fffdd | invalid                        | invalid
+  0x1451fffde | invalid                        | invalid
+  0x1451fffdf | invalid                        | invalid
+  0x1451fffe0 | invalid                        | invalid
+  0x1451fffe1 | invalid                        | invalid
+  0x1451fffe2 | invalid                        | invalid
+  0x1451fffe3 | invalid                        | invalid
+  0x1451fffe4 | invalid                        | invalid
+  0x1451fffe5 | invalid                        | invalid
+  0x1451fffe6 | invalid                        | invalid
+  0x1451fffe7 | invalid                        | invalid
+  0x1451fffe8 | invalid                        | invalid
+  0x1451fffe9 | invalid                        | invalid
+  0x1451fffea | invalid                        | invalid
+  0x1451fffeb | invalid                        | invalid
+  0x1451fffec | invalid                        | invalid
+  0x1451fffed | invalid                        | invalid
+  0x1451fffee | invalid                        | invalid
+  0x1451fffef | invalid                        | invalid
+  0x1451ffff0 | invalid                        | invalid
+  0x1451ffff1 | invalid                        | invalid
+  0x1451ffff2 | invalid                        | invalid
+  0x1451ffff3 | invalid                        | invalid
+  0x1451ffff4 | invalid                        | invalid
+  0x1451ffff5 | invalid                        | invalid
+  0x1451ffff6 | invalid                        | invalid
+  0x1451ffff7 | invalid                        | invalid
+  0x1451ffff8 | invalid                        | invalid
+  0x1451ffff9 | invalid                        | invalid
+  0x1451ffffa | invalid                        | invalid
+  0x1451ffffb | invalid                        | invalid
+  0x1451ffffc | invalid                        | invalid
+  0x1451ffffd | invalid                        | invalid
+  0x1451ffffe | invalid                        | invalid
+  0x1451fffff | invalid                        | invalid
+  0x145200000 | invalid                        | invalid
+  0x145200001 | invalid                        | invalid
+  0x145200002 | invalid                        | invalid
+  0x145200003 | invalid                        | invalid
+  0x145200004 | invalid                        | invalid
+  0x145200005 | invalid                        | invalid
+  0x145200006 | invalid                        | invalid
+  0x145200007 | invalid                        | invalid
+  0x145200008 | invalid                        | invalid
+  0x145200009 | invalid                        | invalid
+  0x14520000a | invalid                        | invalid
+  0x14520000b | invalid                        | invalid
+  0x14520000c | invalid                        | invalid
+  0x14520000d | invalid                        | invalid
+  0x14520000e | invalid                        | invalid
+  0x14520000f | invalid                        | invalid
+  0x145200010 | invalid                        | invalid
+  0x145200011 | invalid                        | invalid
+  0x145200012 | invalid                        | invalid
+  0x145200013 | invalid                        | invalid
+  0x145200014 | invalid                        | invalid
+  0x145200015 | invalid                        | invalid
+  0x145200016 | invalid                        | invalid
+  0x145200017 | invalid                        | invalid
+  0x145200018 | invalid                        | invalid
+  0x145200019 | invalid                        | invalid
+  0x14520001a | invalid                        | invalid
+  0x14520001b | invalid                        | invalid
+  0x14520001c | invalid                        | invalid
+  0x14520001d | invalid                        | invalid
+  0x14520001e | invalid                        | invalid
+  0x14520001f | invalid                        | invalid
+  0x145200020 | invalid                        | invalid
+  0x145200021 | invalid                        | invalid
+  0x145200022 | invalid                        | invalid
+  0x145200023 | invalid                        | invalid
+  0x145200024 | invalid                        | invalid
+  0x145200025 | invalid                        | invalid
+  0x145200026 | invalid                        | invalid
+  0x145200027 | invalid                        | invalid
+  0x145200028 | invalid                        | invalid
+  0x145200029 | invalid                        | invalid
+  0x14520002a | invalid                        | invalid
+  0x14520002b | invalid                        | invalid
+  0x14520002c | invalid                        | invalid
+  0x14520002d | invalid                        | invalid
+  0x14520002e | invalid                        | invalid
+  0x14520002f | invalid                        | invalid
+  0x145200030 | invalid                        | invalid
+  0x145200031 | invalid                        | invalid
+  0x145200032 | invalid                        | invalid
+  0x145200033 | invalid                        | invalid
+  0x145200034 | invalid                        | invalid
+  0x145200035 | invalid                        | invalid
+  0x145200036 | invalid                        | invalid
+  0x145200037 | invalid                        | invalid
+  0x145200038 | invalid                        | invalid
+  0x145200039 | invalid                        | invalid
+  0x14520003a | invalid                        | invalid
+  0x14520003b | invalid                        | invalid
+  0x14520003c | invalid                        | invalid
+  0x14520003d | invalid                        | invalid
+  0x14520003e | invalid                        | invalid
+  0x14520003f | invalid                        | invalid
+  0x145200040 | invalid                        | invalid
+  0x145200041 | invalid                        | invalid
+  0x145200042 | invalid                        | invalid
+  0x145200043 | invalid                        | invalid
+  0x145200044 | invalid                        | invalid
+  0x145200045 | invalid                        | invalid
+  0x145200046 | invalid                        | invalid
+  0x145200047 | invalid                        | invalid
+  0x145200048 | invalid                        | invalid
+  0x145200049 | invalid                        | invalid
+  0x14520004a | invalid                        | invalid
+  0x14520004b | invalid                        | invalid
+  0x14520004c | invalid                        | invalid
+  0x14520004d | invalid                        | invalid
+  0x14520004e | invalid                        | invalid
+  0x14520004f | invalid                        | invalid
+  0x145200050 | invalid                        | invalid
+  0x145200051 | invalid                        | invalid
+  0x145200052 | invalid                        | invalid
+  0x145200053 | invalid                        | invalid
+  0x145200054 | invalid                        | invalid
+  0x145200055 | invalid                        | invalid
+  0x145200056 | invalid                        | invalid
+  0x145200057 | invalid                        | invalid
+  0x145200058 | invalid                        | invalid
+  0x145200059 | invalid                        | invalid
+  0x14520005a | invalid                        | invalid
+  0x14520005b | invalid                        | invalid
+  0x14520005c | invalid                        | invalid
+  0x14520005d | invalid                        | invalid
+  0x14520005e | invalid                        | invalid
+  0x14520005f | invalid                        | invalid
+  0x145200060 | invalid                        | invalid
+  0x145200061 | invalid                        | invalid
+  0x145200062 | invalid                        | invalid
+  0x145200063 | invalid                        | invalid
+  0x145200064 | invalid                        | invalid
+  0x145200065 | invalid                        | invalid
+  0x145200066 | invalid                        | invalid
+  0x145200067 | invalid                        | invalid
+  0x145200068 | invalid                        | invalid
+  0x145200069 | invalid                        | invalid
+  0x14520006a | invalid                        | invalid
+  0x14520006b | invalid                        | invalid
+  0x14520006c | invalid                        | invalid
+  0x14520006d | invalid                        | invalid
+  0x14520006e | invalid                        | invalid
+  0x14520006f | invalid                        | invalid
+  0x145200070 | invalid                        | invalid
+  0x145200071 | invalid                        | invalid
+  0x145200072 | invalid                        | invalid
+  0x145200073 | invalid                        | invalid
+  0x145200074 | invalid                        | invalid
+  0x145200075 | invalid                        | invalid
+  0x145200076 | invalid                        | invalid
+  0x145200077 | invalid                        | invalid
+  0x145200078 | invalid                        | invalid
+  0x145200079 | invalid                        | invalid
+  0x14520007a | invalid                        | invalid
+  0x14520007b | invalid                        | invalid
+  0x14520007c | invalid                        | invalid
+  0x14520007d | invalid                        | invalid
+  0x14520007e | invalid                        | invalid
+  0x14520007f | invalid                        | invalid
+  0x145200080 | invalid                        | invalid
+  0x145200081 | invalid                        | invalid
+  0x145200082 | invalid                        | invalid
+  0x145200083 | invalid                        | invalid
+  0x145200084 | invalid                        | invalid
+  0x145200085 | invalid                        | invalid
+  0x145200086 | invalid                        | invalid
+  0x145200087 | invalid                        | invalid
+  0x145200088 | invalid                        | invalid
+  0x145200089 | invalid                        | invalid
+  0x14520008a | invalid                        | invalid
+  0x14520008b | invalid                        | invalid
+  0x14520008c | invalid                        | invalid
+  0x14520008d | invalid                        | invalid
+  0x14520008e | invalid                        | invalid
+  0x14520008f | invalid                        | invalid
+  0x145200090 | invalid                        | invalid
+  0x145200091 | invalid                        | invalid
+  0x145200092 | invalid                        | invalid
+  0x145200093 | invalid                        | invalid
+  0x145200094 | invalid                        | invalid
+  0x145200095 | invalid                        | invalid
+  0x145200096 | invalid                        | invalid
+  0x145200097 | invalid                        | invalid
+  0x145200098 | invalid                        | invalid
+  0x145200099 | invalid                        | invalid
+  0x14520009a | invalid                        | invalid
+  0x14520009b | invalid                        | invalid
+  0x14520009c | invalid                        | invalid
+  0x14520009d | invalid                        | invalid
+  0x14520009e | invalid                        | invalid
+  0x14520009f | invalid                        | invalid
+  0x1452000a0 | invalid                        | invalid
+  0x1452000a1 | invalid                        | invalid
+  0x1452000a2 | invalid                        | invalid
+  0x1452000a3 | invalid                        | invalid
+  0x1452000a4 | invalid                        | invalid
+  0x1452000a5 | invalid                        | invalid
+  0x1452000a6 | invalid                        | invalid
+  0x1452000a7 | invalid                        | invalid
+  0x1452000a8 | invalid                        | invalid
+  0x1452000a9 | invalid                        | invalid
+  0x1452000aa | invalid                        | invalid
+  0x1452000ab | invalid                        | invalid
+  0x1452000ac | invalid                        | invalid
+  0x1452000ad | invalid                        | invalid
+  0x1452000ae | invalid                        | invalid
+  0x1452000af | invalid                        | invalid
+  0x1452000b0 | invalid                        | invalid
+  0x1452000b1 | invalid                        | invalid
+  0x1452000b2 | invalid                        | invalid
+  0x1452000b3 | invalid                        | invalid
+  0x1452000b4 | invalid                        | invalid
+  0x1452000b5 | invalid                        | invalid
+  0x1452000b6 | invalid                        | invalid
+  0x1452000b7 | invalid                        | invalid
+  0x1452000b8 | invalid                        | invalid
+  0x1452000b9 | invalid                        | invalid
+  0x1452000ba | invalid                        | invalid
+  0x1452000bb | invalid                        | invalid
+  0x1452000bc | invalid                        | invalid
+  0x1452000bd | invalid                        | invalid
+  0x1452000be | invalid                        | invalid
+  0x1452000bf | invalid                        | invalid
+  0x1452000c0 | invalid                        | invalid
+  0x1452000c1 | invalid                        | invalid
+  0x1452000c2 | invalid                        | invalid
+  0x1452000c3 | invalid                        | invalid
+  0x1452000c4 | invalid                        | invalid
+  0x1452000c5 | invalid                        | invalid
+  0x1452000c6 | invalid                        | invalid
+  0x1452000c7 | invalid                        | invalid
+  0x1452000c8 | invalid                        | invalid
+  0x1452000c9 | invalid                        | invalid
+  0x1452000ca | invalid                        | invalid
+  0x1452000cb | invalid                        | invalid
+  0x1452000cc | invalid                        | invalid
+  0x1452000cd | invalid                        | invalid
+  0x1452000ce | invalid                        | invalid
+  0x1452000cf | invalid                        | invalid
+  0x1452000d0 | invalid                        | invalid
+  0x1452000d1 | invalid                        | invalid
+  0x1452000d2 | invalid                        | invalid
+  0x1452000d3 | invalid                        | invalid
+  0x1452000d4 | invalid                        | invalid
+  0x1452000d5 | invalid                        | invalid
+  0x1452000d6 | invalid                        | invalid
+  0x1452000d7 | invalid                        | invalid
+  0x1452000d8 | invalid                        | invalid
+  0x1452000d9 | invalid                        | invalid
+  0x1452000da | invalid                        | invalid
+  0x1452000db | invalid                        | invalid
+  0x1452000dc | invalid                        | invalid
+  0x1452000dd | invalid                        | invalid
+  0x1452000de | invalid                        | invalid
+  0x1452000df | invalid                        | invalid
+  0x1452000e0 | invalid                        | invalid
+
+----------------------------------------------------------------------
+[FUNCTION] target=0x145234cd0
+  start=0x145234cd0 end=0x145234d4e
+  size=0x7e unwind_rva=0x93f1b64
+  0x145234cd0 | mov qword [rsp+0x08], rbx      | mov qword [rsp+0x08], rbx
+  0x145234cd5 | mov qword [rsp+0x10], rdi      | mov qword [rsp+0x10], rdi
+  0x145234cda | mov r11, qword [rcx]           | mov r11, qword [rcx]
+  0x145234cdd | mov ebx, edx                   | mov ebx, edx
+  0x145234cdf | mov r10d, dword [rcx+0x08]     | mov r10d, dword [rcx+0x08]
+  0x145234ce3 | mov rdi, rcx                   | mov rdi, rcx
+  0x145234ce6 | mov qword [r8], r11            | mov qword [r8], r11
+  0x145234ce9 | lea rdx, qword [r11+r10*8]     | lea rdx, qword [r11+r10*8]
+  0x145234ced | mov rax, qword [rcx]           | mov rax, qword [rcx]
+  0x145234cf0 | mov r8d, dword [rcx+0x10]      | mov r8d, dword [rcx+0x10]
+  0x145234cf4 | add r8, qword [rax]            | add r8, qword [rax]
+  0x145234cf7 | mov qword [r9], r8             | mov qword [r9], r8
+  0x145234cfa | mov eax, dword [rdx+0x20]      | mov eax, dword [rdx+0x20]
+  0x145234cfd | sub eax, dword [rcx+0x10]      | sub eax, dword [rcx+0x10]
+  0x145234d00 | cmp eax, ebx                   | cmp eax, ebx
+  0x145234d02 | cmovb ebx, eax                 | cmovb ebx, eax
+  0x145234d05 | mov rax, qword [rsp+0x28]      | mov rax, qword [rsp+0x28]
+  0x145234d0a | mov dword [rax], ebx           | mov dword [rax], ebx
+  0x145234d0c | add dword [rcx+0x10], ebx      | add dword [rcx+0x10], ebx
+  0x145234d0f | mov eax, dword [rax]           | mov eax, dword [rax]
+  0x145234d11 | add dword [rdi+0x0c], eax      | add dword [rdi+0x0c], eax
+  0x145234d14 | mov ecx, dword [rcx+0x10]      | mov ecx, dword [rcx+0x10]
+  0x145234d17 | cmp ecx, dword [rdx+0x20]      | cmp ecx, dword [rdx+0x20]
+  0x145234d1a | jnz 0x145234d43                | jnz 0x145234d43
+  0x145234d1c | mov eax, dword [rdi+0x08]      | mov eax, dword [rdi+0x08]
+  0x145234d1f | mov rcx, qword [rdi]           | mov rcx, qword [rdi]
+  0x145234d22 | inc eax                        | inc eax
+  0x145234d24 | mov dword [rdi+0x08], eax      | mov dword [rdi+0x08], eax
+  0x145234d27 | cmp eax, dword [rcx+0x18]      | cmp eax, dword [rcx+0x18]
+  0x145234d2a | jnb 0x145234d3e                | jnb 0x145234d3e
+  0x145234d2c | mov ecx, dword [rcx+rax*8+0x1c] | mov ecx, dword [rcx+rax*8+0x1c]
+  0x145234d30 | mov dword [rdi+0x10], ecx      | mov dword [rdi+0x10], ecx
+  0x145234d33 | mov rbx, qword [rsp+0x08]      | mov rbx, qword [rsp+0x08]
+  0x145234d38 | mov rdi, qword [rsp+0x10]      | mov rdi, qword [rsp+0x10]
+  0x145234d3d | ret                            | ret
+  0x145234d3e | xor ecx, ecx                   | xor ecx, ecx
+  0x145234d40 | mov dword [rdi+0x10], ecx      | mov dword [rdi+0x10], ecx
+  0x145234d43 | mov rbx, qword [rsp+0x08]      | mov rbx, qword [rsp+0x08]
+  0x145234d48 | mov rdi, qword [rsp+0x10]      | mov rdi, qword [rsp+0x10]
+  0x145234d4d | ret                            | ret
+
+----------------------------------------------------------------------
+[FUNCTION] target=0x145251840
+  start=0x145251840 end=0x1452518ab
+  size=0x6b unwind_rva=0x93f02e4
+  0x145251840 | mov qword [rsp+0x08], rbx      | mov qword [rsp+0x08], rbx
+  0x145251845 | push rdi                       | push rdi
+  0x145251846 | sub rsp, 0x20                  | sub rsp, 0x20
+  0x14525184a | mov rdx, qword [rcx+0x18]      | mov rdx, qword [rcx+0x18]
+  0x14525184e | mov rbx, rcx                   | mov rbx, rcx
+  0x145251851 | test rdx, rdx                  | test rdx, rdx
+  0x145251854 | jz 0x14525187b                 | jz 0x14525187b
+  0x145251856 | mov eax, dword [rdx+0x10]      | mov eax, dword [rdx+0x10]
+  0x145251859 | cmp dword [rcx+0x24], eax      | cmp dword [rcx+0x24], eax
+  0x14525185c | jb 0x1452518a0                 | jb 0x1452518a0
+  0x14525185e | mov eax, 0xffffffff            | mov eax, 0xffffffff
+  0x145251863 | lock xadd dword [rdx+0x220], eax | lock xadd dword [rdx+0x220], eax
+  0x14525186b | cmp ax, 0x01                   | cmp ax, 0x01
+  0x14525186f | jnz 0x14525187b                | jnz 0x14525187b
+  0x145251871 | mov rcx, qword [rcx+0x10]      | mov rcx, qword [rcx+0x10]
+  0x145251875 | mov rax, qword [rcx]           | mov rax, qword [rcx]
+  0x145251878 | call qword [rax+0x10]          | call qword [rax+0x10]
+  0x14525187b | mov rcx, qword [rbx+0x08]      | mov rcx, qword [rbx+0x08]
+  0x14525187f | mov rax, qword [rcx]           | mov rax, qword [rcx]
+  0x145251882 | call qword [rax]               | call qword [rax]
+  0x145251884 | xor ecx, ecx                   | xor ecx, ecx
+  0x145251886 | mov qword [rbx+0x18], rax      | mov qword [rbx+0x18], rax
+  0x14525188a | mov qword [rbx+0x20], rcx      | mov qword [rbx+0x20], rcx
+  0x14525188e | test rax, rax                  | test rax, rax
+  0x145251891 | jz 0x145251896                 | jz 0x145251896
+  0x145251893 | mov ecx, dword [rax+0x1c]      | mov ecx, dword [rax+0x1c]
+  0x145251896 | mov dword [rbx+0x28], ecx      | mov dword [rbx+0x28], ecx
+  0x145251899 | or dword [rax+0x220], 0x01     | or dword [rax+0x220], 0x01
+  0x1452518a0 | mov rbx, qword [rsp+0x30]      | mov rbx, qword [rsp+0x30]
+  0x1452518a5 | add rsp, 0x20                  | add rsp, 0x20
+  0x1452518a9 | pop rdi                        | pop rdi
+  0x1452518aa | ret                            | ret
+
+----------------------------------------------------------------------
+[ALREADY DUMPED] 0x145256330 function=0x145256330
+
+----------------------------------------------------------------------
+[FUNCTION] target=0x142620990
+  start=0x142620990 end=0x142620a60
+  size=0xd0 unwind_rva=0x93f2998
+  0x142620990 | mov qword [rsp+0x10], rbx      | mov qword [rsp+0x10], rbx
+  0x142620995 | mov qword [rsp+0x18], rbp      | mov qword [rsp+0x18], rbp
+  0x14262099a | mov qword [rsp+0x20], rsi      | mov qword [rsp+0x20], rsi
+  0x14262099f | push rdi                       | push rdi
+  0x1426209a0 | push r14                       | push r14
+  0x1426209a2 | push r15                       | push r15
+  0x1426209a4 | sub rsp, 0x30                  | sub rsp, 0x30
+  0x1426209a8 | mov rdi, r8                    | mov rdi, r8
+  0x1426209ab | mov r15, rdx                   | mov r15, rdx
+  0x1426209ae | mov rsi, rcx                   | mov rsi, rcx
+  0x1426209b1 | call qword [rip+0x5dbec91]     | call qword [sym.imp.KERNEL32.dll_EnterCriticalSection]
+  0x1426209b7 | mov r14, qword [rip+0x7b81352] | mov r14, qword [0x14a1a1d10]
+  0x1426209be | mov rbx, 0xffffffffffffffff    | mov rbx, 0xffffffffffffffff
+  0x1426209c5 | inc rbx                        | inc rbx
+  0x1426209c8 | cmp byte [rdi+rbx*1], 0x00     | cmp byte [rdi+rbx*1], 0x00
+  0x1426209cc | jnz 0x1426209c5                | jnz 0x1426209c5
+  0x1426209ce | test ebx, ebx                  | test ebx, ebx
+  0x1426209d0 | jnz 0x1426209db                | jnz 0x1426209db
+  0x1426209d2 | lea rbp, qword [rip+0x7b6b663] | lea rbp, qword [0x14a18c03c]
+  0x1426209d9 | jmp 0x142620a13                | jmp 0x142620a13
+  0x1426209db | movzx eax, byte [rsp+0x50]     | movzx eax, byte [rsp+0x50]
+  0x1426209e0 | lea edx, qword [rbx+0x01]      | lea edx, qword [rbx+0x01]
+  0x1426209e3 | mov r9d, dword [rip+0x7fbddde] | mov r9d, dword [0x14a5de7c8]
+  0x1426209ea | mov r8d, 0x04                  | mov r8d, 0x04
+  0x1426209f0 | mov rcx, r14                   | mov rcx, r14
+  0x1426209f3 | mov byte [rsp+0x20], al        | mov byte [rsp+0x20], al
+  0x1426209f7 | call 0x140cab810               | call 0x140cab810
+  0x1426209fc | mov ebx, ebx                   | mov ebx, ebx
+  0x1426209fe | mov rdx, rdi                   | mov rdx, rdi
+  0x142620a01 | mov r8d, ebx                   | mov r8d, ebx
+  0x142620a04 | mov rcx, rax                   | mov rcx, rax
+  0x142620a07 | mov rbp, rax                   | mov rbp, rax
+  0x142620a0a | call 0x146dfeeae               | call 0x146dfeeae
+  0x142620a0f | mov byte [rbx+rbp*1], 0x00     | mov byte [rbx+rbp*1], 0x00
+  0x142620a13 | lea rcx, qword [rsi+0xc0]      | lea rcx, qword [rsi+0xc0]
+  0x142620a1a | mov qword [rsp+0x50], rbp      | mov qword [rsp+0x50], rbp
+  0x142620a1f | mov r9, r14                    | mov r9, r14
+  0x142620a22 | lea r8, qword [rsp+0x50]       | lea r8, qword [rsp+0x50]
+  0x142620a27 | mov rdx, r15                   | mov rdx, r15
+  0x142620a2a | call 0x142621e20               | call 0x142621e20
+  0x142620a2f | lea rcx, qword [rsp+0x50]      | lea rcx, qword [rsp+0x50]
+  0x142620a34 | call 0x14053aa80               | call 0x14053aa80
+  0x142620a39 | test rsi, rsi                  | test rsi, rsi
+  0x142620a3c | jz 0x142620a47                 | jz 0x142620a47
+  0x142620a3e | mov rcx, rsi                   | mov rcx, rsi
+  0x142620a41 | call qword [rip+0x5dbec09]     | call qword [sym.imp.KERNEL32.dll_LeaveCriticalSection]
+  0x142620a47 | mov rbx, qword [rsp+0x58]      | mov rbx, qword [rsp+0x58]
+  0x142620a4c | mov rbp, qword [rsp+0x60]      | mov rbp, qword [rsp+0x60]
+  0x142620a51 | mov rsi, qword [rsp+0x68]      | mov rsi, qword [rsp+0x68]
+  0x142620a56 | add rsp, 0x30                  | add rsp, 0x30
+  0x142620a5a | pop r15                        | pop r15
+  0x142620a5c | pop r14                        | pop r14
+  0x142620a5e | pop rdi                        | pop rdi
+  0x142620a5f | ret                            | ret
+
+----------------------------------------------------------------------
+[FUNCTION] target=0x14261ff70
+  start=0x14261ff70 end=0x14261ffe5
+  size=0x75 unwind_rva=0x93f13a8
+  0x14261ff70 | sub rsp, 0x38                  | sub rsp, 0x38
+  0x14261ff74 | mov rax, qword [rip+0x7b81d9d] | mov rax, qword [0x14a1a1d18]
+  0x14261ff7b | test rax, rax                  | test rax, rax
+  0x14261ff7e | jnz 0x14261ffe0                | jnz 0x14261ffe0
+  0x14261ff80 | mov rcx, qword [rip+0x7b81d89] | mov rcx, qword [0x14a1a1d10]
+  0x14261ff87 | test rcx, rcx                  | test rcx, rcx
+  0x14261ff8a | jnz 0x14261ff9a                | jnz 0x14261ff9a
+  0x14261ff8c | mov rcx, qword [rip+0x7b73f55] | mov rcx, qword [0x14a193ee8]
+  0x14261ff93 | mov qword [rip+0x7b81d76], rcx | mov qword [0x14a1a1d10], rcx
+  0x14261ff9a | movzx eax, byte [rsp+0x40]     | movzx eax, byte [rsp+0x40]
+  0x14261ff9f | mov edx, 0x380                 | mov edx, 0x380
+  0x14261ffa4 | mov r9d, dword [rip+0x7fbe81d] | mov r9d, dword [0x14a5de7c8]
+  0x14261ffab | mov r8d, 0x10                  | mov r8d, 0x10
+  0x14261ffb1 | mov byte [rsp+0x20], al        | mov byte [rsp+0x20], al
+  0x14261ffb5 | call 0x140cab810               | call 0x140cab810
+  0x14261ffba | test rax, rax                  | test rax, rax
+  0x14261ffbd | jz 0x14261ffd3                 | jz 0x14261ffd3
+  0x14261ffbf | mov rcx, rax                   | mov rcx, rax
+  0x14261ffc2 | call 0x14261fff0               | call 0x14261fff0
+  0x14261ffc7 | mov qword [rip+0x7b81d4a], rax | mov qword [0x14a1a1d18], rax
+  0x14261ffce | add rsp, 0x38                  | add rsp, 0x38
+  0x14261ffd2 | ret                            | ret
+  0x14261ffd3 | mov qword [rip+0x7b81d3a], 0x00 | mov qword [0x14a1a1d18], 0x00
+  0x14261ffde | xor eax, eax                   | xor eax, eax
+  0x14261ffe0 | add rsp, 0x38                  | add rsp, 0x38
+  0x14261ffe4 | ret                            | ret
+
+======================================================================
+STAGE 2 - CALLSITE ARGUMENT CONTEXT
+======================================================================
+
+----------------------------------------------------------------------
+[CALLSITE CONTEXT] 0x14521e340
+Containing function: 0x14521db80 - 0x14521e3e2
+     0x14521de1c | invalid                        | invalid
+     0x14521de1d | invalid                        | invalid
+     0x14521de1e | invalid                        | invalid
+     0x14521de1f | invalid                        | invalid
+     0x14521de20 | invalid                        | invalid
+     0x14521de21 | invalid                        | invalid
+     0x14521de22 | invalid                        | invalid
+     0x14521de23 | invalid                        | invalid
+     0x14521de24 | invalid                        | invalid
+     0x14521de25 | invalid                        | invalid
+     0x14521de26 | invalid                        | invalid
+     0x14521de27 | invalid                        | invalid
+     0x14521de28 | invalid                        | invalid
+     0x14521de29 | invalid                        | invalid
+     0x14521de2a | invalid                        | invalid
+     0x14521de2b | invalid                        | invalid
+     0x14521de2c | invalid                        | invalid
+     0x14521de2d | invalid                        | invalid
+ >>> 0x14521de2e | invalid                        | invalid
+
+----------------------------------------------------------------------
+[CALLSITE CONTEXT] 0x1452535a0
+Containing function: 0x1452535a0 - 0x1452535f7
+ >>> 0x1452535a0 | push rbx                       | push rbx
+     0x1452535a2 | push rbp                       | push rbp
+     0x1452535a3 | push r12                       | push r12
+     0x1452535a5 | push r14                       | push r14
+     0x1452535a7 | push r15                       | push r15
+     0x1452535a9 | sub rsp, 0x90                  | sub rsp, 0x90
+     0x1452535b0 | mov rax, qword [rip+0x4889a49] | mov rax, qword [0x149add000]
+     0x1452535b7 | xor rax, rsp                   | xor rax, rsp
+     0x1452535ba | mov qword [rsp+0x70], rax      | mov qword [rsp+0x70], rax
+     0x1452535bf | mov rax, qword [rcx+0x118]     | mov rax, qword [rcx+0x118]
+     0x1452535c6 | mov ebp, r8d                   | mov ebp, r8d
+     0x1452535c9 | mov rbx, rdx                   | mov rbx, rdx
+     0x1452535cc | mov qword [rsp+0x20], rdx      | mov qword [rsp+0x20], rdx
+
+----------------------------------------------------------------------
+[CALLSITE CONTEXT] 0x1451fffc3
+Containing function: 0x1451ffe9c - 0x145200370
+     0x1451fffb1 | invalid                        | invalid
+     0x1451fffb2 | invalid                        | invalid
+     0x1451fffb3 | invalid                        | invalid
+     0x1451fffb4 | invalid                        | invalid
+     0x1451fffb5 | invalid                        | invalid
+     0x1451fffb6 | invalid                        | invalid
+     0x1451fffb7 | invalid                        | invalid
+     0x1451fffb8 | invalid                        | invalid
+     0x1451fffb9 | invalid                        | invalid
+     0x1451fffba | invalid                        | invalid
+     0x1451fffbb | invalid                        | invalid
+     0x1451fffbc | invalid                        | invalid
+     0x1451fffbd | invalid                        | invalid
+     0x1451fffbe | invalid                        | invalid
+     0x1451fffbf | invalid                        | invalid
+     0x1451fffc0 | invalid                        | invalid
+     0x1451fffc1 | invalid                        | invalid
+     0x1451fffc2 | invalid                        | invalid
+ >>> 0x1451fffc3 | invalid                        | invalid
+     0x1451fffc4 | invalid                        | invalid
+     0x1451fffc5 | invalid                        | invalid
+     0x1451fffc6 | invalid                        | invalid
+     0x1451fffc7 | invalid                        | invalid
+     0x1451fffc8 | invalid                        | invalid
+     0x1451fffc9 | invalid                        | invalid
+     0x1451fffca | invalid                        | invalid
+     0x1451fffcb | invalid                        | invalid
+     0x1451fffcc | invalid                        | invalid
+     0x1451fffcd | invalid                        | invalid
+     0x1451fffce | invalid                        | invalid
+     0x1451fffcf | invalid                        | invalid
+
+----------------------------------------------------------------------
+[CALLSITE CONTEXT] 0x145256655
+Containing function: 0x145256330 - 0x14525672b
+     0x1452565cc | invalid                        | invalid
+     0x1452565cd | invalid                        | invalid
+     0x1452565ce | invalid                        | invalid
+     0x1452565cf | invalid                        | invalid
+     0x1452565d0 | invalid                        | invalid
+     0x1452565d1 | invalid                        | invalid
+     0x1452565d2 | invalid                        | invalid
+     0x1452565d3 | invalid                        | invalid
+     0x1452565d4 | invalid                        | invalid
+     0x1452565d5 | invalid                        | invalid
+     0x1452565d6 | invalid                        | invalid
+     0x1452565d7 | invalid                        | invalid
+     0x1452565d8 | invalid                        | invalid
+     0x1452565d9 | invalid                        | invalid
+     0x1452565da | invalid                        | invalid
+     0x1452565db | invalid                        | invalid
+     0x1452565dc | invalid                        | invalid
+     0x1452565dd | invalid                        | invalid
+ >>> 0x1452565de | invalid                        | invalid
+
+----------------------------------------------------------------------
+[CALLSITE CONTEXT] 0x145256707
+Containing function: 0x145256330 - 0x14525672b
+     0x1452565cc | invalid                        | invalid
+     0x1452565cd | invalid                        | invalid
+     0x1452565ce | invalid                        | invalid
+     0x1452565cf | invalid                        | invalid
+     0x1452565d0 | invalid                        | invalid
+     0x1452565d1 | invalid                        | invalid
+     0x1452565d2 | invalid                        | invalid
+     0x1452565d3 | invalid                        | invalid
+     0x1452565d4 | invalid                        | invalid
+     0x1452565d5 | invalid                        | invalid
+     0x1452565d6 | invalid                        | invalid
+     0x1452565d7 | invalid                        | invalid
+     0x1452565d8 | invalid                        | invalid
+     0x1452565d9 | invalid                        | invalid
+     0x1452565da | invalid                        | invalid
+     0x1452565db | invalid                        | invalid
+     0x1452565dc | invalid                        | invalid
+     0x1452565dd | invalid                        | invalid
+ >>> 0x1452565de | invalid                        | invalid
+
+======================================================================
+STAGE 3 - INDIRECT CALLS
+======================================================================
+
+[INDIRECT CALLSITE] 0x14261fe58
+     0x14261fe18 | test al, 0x00                  | test al, 0x00
+     0x14261fe1a | add byte [rax], al             | add byte [rax], al
+     0x14261fe1c | mov dword [rsp+0x68], 0x03     | mov dword [rsp+0x68], 0x03
+     0x14261fe24 | mov qword [rsp+0x60], rax      | mov qword [rsp+0x60], rax
+     0x14261fe29 | mov rax, qword [rsp+0xa0]      | mov rax, qword [rsp+0xa0]
+     0x14261fe31 | mov qword [rsp+0x58], rax      | mov qword [rsp+0x58], rax
+     0x14261fe36 | xor eax, eax                   | xor eax, eax
+     0x14261fe38 | mov qword [rsp+0x50], rax      | mov qword [rsp+0x50], rax
+     0x14261fe3d | mov qword [rsp+0x48], rax      | mov qword [rsp+0x48], rax
+     0x14261fe42 | mov qword [rsp+0x40], rax      | mov qword [rsp+0x40], rax
+     0x14261fe47 | mov qword [rsp+0x38], rax      | mov qword [rsp+0x38], rax
+     0x14261fe4c | mov dword [rsp+0x30], eax      | mov dword [rsp+0x30], eax
+     0x14261fe50 | mov dword [rsp+0x28], eax      | mov dword [rsp+0x28], eax
+     0x14261fe54 | mov dword [rsp+0x20], eax      | mov dword [rsp+0x20], eax
+ >>> 0x14261fe58 | call qword [rip+0x5dc108a]     | call qword [sym.imp.oo2core_9_win64.dll_OodleLZ_Decompress]
+     0x14261fe5e | add rsp, 0x78                  | add rsp, 0x78
+     0x14261fe62 | ret                            | ret
+     0x14261fe63 | int3                           | int3
+     0x14261fe64 | int3                           | int3
+     0x14261fe65 | int3                           | int3
+[RIP RELATIVE SLOT] next_ip=0x14261fe5e disp=0x5dc108a slot=0x1483e0ee8
+[SLOT MEMORY]
+0x1483e0ee8  0x0000000009accb1e                       ........
+
+
+======================================================================
+STAGE 4 - IMPORT TABLE
+======================================================================
+{'ordinal': 14, 'bind': 'NONE', 'type': 'FUNC', 'name': 'AreFileApisANSI', 'libname': 'KERNEL32.dll', 'plt': 5506986696}
+{'ordinal': 19, 'bind': 'NONE', 'type': 'FUNC', 'name': 'FileTimeToDosDateTime', 'libname': 'KERNEL32.dll', 'plt': 5506986736}
+{'ordinal': 20, 'bind': 'NONE', 'type': 'FUNC', 'name': 'MoveFileW', 'libname': 'KERNEL32.dll', 'plt': 5506986744}
+{'ordinal': 21, 'bind': 'NONE', 'type': 'FUNC', 'name': 'CopyFileW', 'libname': 'KERNEL32.dll', 'plt': 5506986752}
+{'ordinal': 22, 'bind': 'NONE', 'type': 'FUNC', 'name': 'SetFileInformationByHandle', 'libname': 'KERNEL32.dll', 'plt': 5506986760}
+{'ordinal': 38, 'bind': 'NONE', 'type': 'FUNC', 'name': 'FindNextFileA', 'libname': 'KERNEL32.dll', 'plt': 5506986888}
+{'ordinal': 41, 'bind': 'NONE', 'type': 'FUNC', 'name': 'FileTimeToLocalFileTime', 'libname': 'KERNEL32.dll', 'plt': 5506986912}
+{'ordinal': 46, 'bind': 'NONE', 'type': 'FUNC', 'name': 'K32GetMappedFileNameW', 'libname': 'KERNEL32.dll', 'plt': 5506986952}
+{'ordinal': 47, 'bind': 'NONE', 'type': 'FUNC', 'name': 'GetFileType', 'libname': 'KERNEL32.dll', 'plt': 5506986960}
+{'ordinal': 48, 'bind': 'NONE', 'type': 'FUNC', 'name': 'GetFileSize', 'libname': 'KERNEL32.dll', 'plt': 5506986968}
+{'ordinal': 53, 'bind': 'NONE', 'type': 'FUNC', 'name': 'GetFileAttributesW', 'libname': 'KERNEL32.dll', 'plt': 5506987008}
+{'ordinal': 67, 'bind': 'NONE', 'type': 'FUNC', 'name': 'SystemTimeToFileTime', 'libname': 'KERNEL32.dll', 'plt': 5506987120}
+{'ordinal': 72, 'bind': 'NONE', 'type': 'FUNC', 'name': 'FileTimeToSystemTime', 'libname': 'KERNEL32.dll', 'plt': 5506987160}
+{'ordinal': 79, 'bind': 'NONE', 'type': 'FUNC', 'name': 'FlushFileBuffers', 'libname': 'KERNEL32.dll', 'plt': 5506987216}
+{'ordinal': 81, 'bind': 'NONE', 'type': 'FUNC', 'name': 'MoveFileExW', 'libname': 'KERNEL32.dll', 'plt': 5506987232}
+{'ordinal': 82, 'bind': 'NONE', 'type': 'FUNC', 'name': 'SetFilePointerEx', 'libname': 'KERNEL32.dll', 'plt': 5506987240}
+{'ordinal': 86, 'bind': 'NONE', 'type': 'FUNC', 'name': 'DeleteFileW', 'libname': 'KERNEL32.dll', 'plt': 5506987272}
+{'ordinal': 87, 'bind': 'NONE', 'type': 'FUNC', 'name': 'GetFileAttributesExW', 'libname': 'KERNEL32.dll', 'plt': 5506987280}
+{'ordinal': 89, 'bind': 'NONE', 'type': 'FUNC', 'name': 'SetFileAttributesW', 'libname': 'KERNEL32.dll', 'plt': 5506987296}
+{'ordinal': 91, 'bind': 'NONE', 'type': 'FUNC', 'name': 'SetEndOfFile', 'libname': 'KERNEL32.dll', 'plt': 5506987312}
+{'ordinal': 95, 'bind': 'NONE', 'type': 'FUNC', 'name': 'WriteFile', 'libname': 'KERNEL32.dll', 'plt': 5506987344}
+{'ordinal': 96, 'bind': 'NONE', 'type': 'FUNC', 'name': 'FindNextFileW', 'libname': 'KERNEL32.dll', 'plt': 5506987352}
+{'ordinal': 97, 'bind': 'NONE', 'type': 'FUNC', 'name': 'FindFirstFileW', 'libname': 'KERNEL32.dll', 'plt': 5506987360}
+{'ordinal': 102, 'bind': 'NONE', 'type': 'FUNC', 'name': 'DosDateTimeToFileTime', 'libname': 'KERNEL32.dll', 'plt': 5506987400}
+{'ordinal': 107, 'bind': 'NONE', 'type': 'FUNC', 'name': 'GetModuleFileNameW', 'libname': 'KERNEL32.dll', 'plt': 5506987440}
+{'ordinal': 108, 'bind': 'NONE', 'type': 'FUNC', 'name': 'SetFileTime', 'libname': 'KERNEL32.dll', 'plt': 5506987448}
+{'ordinal': 155, 'bind': 'NONE', 'type': 'FUNC', 'name': 'GetSystemTimeAsFileTime', 'libname': 'KERNEL32.dll', 'plt': 5506987824}
+{'ordinal': 166, 'bind': 'NONE', 'type': 'FUNC', 'name': 'CreateFileA', 'libname': 'KERNEL32.dll', 'plt': 5506987912}
+{'ordinal': 167, 'bind': 'NONE', 'type': 'FUNC', 'name': 'GetFileInformationByHandleEx', 'libname': 'KERNEL32.dll', 'plt': 5506987920}
+{'ordinal': 168, 'bind': 'NONE', 'type': 'FUNC', 'name': 'UnmapViewOfFile', 'libname': 'KERNEL32.dll', 'plt': 5506987928}
+{'ordinal': 169, 'bind': 'NONE', 'type': 'FUNC', 'name': 'CreateFileMappingA', 'libname': 'KERNEL32.dll', 'plt': 5506987936}
+{'ordinal': 170, 'bind': 'NONE', 'type': 'FUNC', 'name': 'MapViewOfFile', 'libname': 'KERNEL32.dll', 'plt': 5506987944}
+{'ordinal': 176, 'bind': 'NONE', 'type': 'FUNC', 'name': 'GetModuleFileNameA', 'libname': 'KERNEL32.dll', 'plt': 5506987992}
+{'ordinal': 177, 'bind': 'NONE', 'type': 'FUNC', 'name': 'ReadFile', 'libname': 'KERNEL32.dll', 'plt': 5506988000}
+{'ordinal': 197, 'bind': 'NONE', 'type': 'FUNC', 'name': 'GetFileSizeEx', 'libname': 'KERNEL32.dll', 'plt': 5506988160}
+{'ordinal': 208, 'bind': 'NONE', 'type': 'FUNC', 'name': 'GetFileAttributesA', 'libname': 'KERNEL32.dll', 'plt': 5506988248}
+{'ordinal': 212, 'bind': 'NONE', 'type': 'FUNC', 'name': 'DeleteFileA', 'libname': 'KERNEL32.dll', 'plt': 5506988280}
+{'ordinal': 213, 'bind': 'NONE', 'type': 'FUNC', 'name': 'FindFirstFileA', 'libname': 'KERNEL32.dll', 'plt': 5506988288}
+{'ordinal': 215, 'bind': 'NONE', 'type': 'FUNC', 'name': 'GetFileInformationByHandle', 'libname': 'KERNEL32.dll', 'plt': 5506988304}
+{'ordinal': 224, 'bind': 'NONE', 'type': 'FUNC', 'name': 'CreateFileW', 'libname': 'KERNEL32.dll', 'plt': 5506988376}
+{'ordinal': 1, 'bind': 'NONE', 'type': 'FUNC', 'name': 'GetFileVersionInfoSizeA', 'libname': 'VERSION.dll', 'plt': 5506990536}
+{'ordinal': 2, 'bind': 'NONE', 'type': 'FUNC', 'name': 'GetFileVersionInfoW', 'libname': 'VERSION.dll', 'plt': 5506990544}
+{'ordinal': 4, 'bind': 'NONE', 'type': 'FUNC', 'name': 'GetFileVersionInfoSizeW', 'libname': 'VERSION.dll', 'plt': 5506990560}
+{'ordinal': 5, 'bind': 'NONE', 'type': 'FUNC', 'name': 'GetFileVersionInfoA', 'libname': 'VERSION.dll', 'plt': 5506990568}
+{'ordinal': 1, 'bind': 'NONE', 'type': 'FUNC', 'name': 'rename', 'libname': 'api-ms-win-crt-filesystem-l1-1-0.dll', 'plt': 5506991464}
+{'ordinal': 2, 'bind': 'NONE', 'type': 'FUNC', 'name': '_mkdir', 'libname': 'api-ms-win-crt-filesystem-l1-1-0.dll', 'plt': 5506991472}
+{'ordinal': 3, 'bind': 'NONE', 'type': 'FUNC', 'name': 'remove', 'libname': 'api-ms-win-crt-filesystem-l1-1-0.dll', 'plt': 5506991480}
+{'ordinal': 4, 'bind': 'NONE', 'type': 'FUNC', 'name': '_lock_file', 'libname': 'api-ms-win-crt-filesystem-l1-1-0.dll', 'plt': 5506991488}
+{'ordinal': 5, 'bind': 'NONE', 'type': 'FUNC', 'name': '_unlock_file', 'libname': 'api-ms-win-crt-filesystem-l1-1-0.dll', 'plt': 5506991496}
+{'ordinal': 6, 'bind': 'NONE', 'type': 'FUNC', 'name': '_waccess', 'libname': 'api-ms-win-crt-filesystem-l1-1-0.dll', 'plt': 5506991504}
+{'ordinal': 7, 'bind': 'NONE', 'type': 'FUNC', 'name': '_fullpath', 'libname': 'api-ms-win-crt-filesystem-l1-1-0.dll', 'plt': 5506991512}
+{'ordinal': 8, 'bind': 'NONE', 'type': 'FUNC', 'name': '_splitpath_s', 'libname': 'api-ms-win-crt-filesystem-l1-1-0.dll', 'plt': 5506991520}
+{'ordinal': 6, 'bind': 'NONE', 'type': 'FUNC', 'name': 'GetCurrentHwProfileA', 'libname': 'ADVAPI32.dll', 'plt': 5506986024}
+{'ordinal': 5, 'bind': 'NONE', 'type': 'FUNC', 'name': 'BCryptOpenAlgorithmProvider', 'libname': 'bcrypt.dll', 'plt': 5506993416}
+{'ordinal': 1, 'bind': 'NONE', 'type': 'FUNC', 'name': 'OodleLZ_Decompress', 'libname': 'oo2core_9_win64.dll', 'plt': 5506993896}
+{'ordinal': 2, 'bind': 'NONE', 'type': 'FUNC', 'name': 'OodleLZDecoder_MemorySizeNeeded', 'libname': 'oo2core_9_win64.dll', 'plt': 5506993904}
+
+==========================================================================================
+V6 FINISHED
+==========================================================================================
